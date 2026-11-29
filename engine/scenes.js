@@ -108,21 +108,21 @@ const SCENES = {
     const dots = el('g', {opacity: .22}, g); for (let y = 40; y < 1920; y += 60) for (let x = 30; x < 1080; x += 60) el('circle', {cx: x, cy: y, r: 2.5, fill: '#5b7bd5'}, dots);
     const cam = el('g', {}, g), all = {};
     Object.keys(P.states).forEach(id => { all[id] = el('path', {d: P.states[id], fill: '#1c2a52', stroke: '#4a63a8', 'stroke-width': 2, 'vector-effect': 'non-scaling-stroke', 'stroke-linejoin': 'round'}, cam); });
-    const tgt = all[b.state] || all.tg; const bb = tgt.getBBox(); const ex = Math.max(bb.width, bb.height) * 1.1;
-    Object.entries(all).forEach(([id, p]) => { const r = p.getBBox(); const ok = r.x < bb.x + bb.width + ex && r.x + r.width > bb.x - ex && r.y < bb.y + bb.height + ex && r.y + r.height > bb.y - ex; if (!ok) p.remove(); });
+    const tgt = all[b.state] || all.tg; const bb = tgt.getBBox(); const ex = Math.max(bb.width, bb.height) * .45, border = ['jk', 'la', 'ar', 'sk', 'hp', 'ut'];
+    Object.entries(all).forEach(([id, p]) => { if (p === tgt) return; const r = p.getBBox(); const ok = !border.includes(id) && r.x < bb.x + bb.width + ex && r.x + r.width > bb.x - ex && r.y < bb.y + bb.height + ex && r.y + r.height > bb.y - ex; if (!ok) p.remove(); });
     cam.appendChild(tgt); const bbAll = cam.getBBox();
     const fit = (r, w, h, cy) => { const s = Math.min(w / r.width, h / r.height); return [s, 540 - (r.x + r.width / 2) * s, cy - (r.y + r.height / 2) * s]; };
-    const A = fit(bbAll, 1040, 1200, 880), B = fit(bb, 760, 760, 860);
+    const A = fit(bbAll, 1180, 1300, 880), B = fit(bb, 760, 760, 860);
     const pin = el('g', {}, g); el('ellipse', {cx: 0, cy: 6, rx: 26, ry: 9, fill: 'rgba(0,0,0,.35)'}, pin);
     el('path', {d: 'M0 0 C -40 -50 -46 -80 -46 -100 A46 46 0 1 1 46 -100 C 46 -80 40 -50 0 0Z', fill: '#E8202A', stroke: '#fff', 'stroke-width': 6}, pin); el('circle', {cx: 0, cy: -100, r: 16, fill: '#fff'}, pin);
     const name = txt(g, 540, 1330, (b.label || '').toUpperCase(), {'font-family': 'InterTight', 'font-weight': 900, 'font-size': (b.label || '').length > 12 ? 84 : 110, 'letter-spacing': 3});
     const sub = txt(g, 540, 1400, (b.sublabel || '').toUpperCase(), {'font-size': 40, 'letter-spacing': 5, opacity: .8});
     const ring = el('circle', {r: 20, fill: 'none', stroke: b.color, 'stroke-width': 6}, g);
     return lt => { const k = eIO((lt - .1) / 1.5), s = lerp(A[0], B[0], k), x = lerp(A[1], B[1], k), y = lerp(A[2], B[2], k);
-      cam.setAttribute('transform', `translate(${x} ${y}) scale(${s})`); tgt.setAttribute('fill', k > .35 ? b.color : '#1c2a52'); tgt.setAttribute('fill-opacity', .25 + .75 * clamp((k - .35) / .4));
+      cam.setAttribute('transform', `translate(${x} ${y}) scale(${s})`); tgt.setAttribute('fill', k > .35 ? b.color : '#1c2a52'); tgt.setAttribute('fill-opacity', k > .35 ? .25 + .75 * clamp((k - .35) / .4) : 1);
       const cx = (bb.x + bb.width / 2) * B[0] + B[1], cy = (bb.y + bb.height / 2) * B[0] + B[2];
       pin.setAttribute('transform', `translate(${cx} ${cy - (1 - clamp((lt - 1.4) / .45)) * 300}) scale(${Math.max(.01, eBack((lt - 1.4) / .5))})`); pin.style.opacity = clamp((lt - 1.4) / .15);
-      const rp = ((lt - 1.8) % 1.2) / 1.2; ring.setAttribute('cx', cx); ring.setAttribute('cy', cy); ring.setAttribute('r', 20 + rp * 120); ring.setAttribute('opacity', lt > 1.8 ? 1 - rp : 0);
+      const rp = ((lt - 1.8) % 1.2) / 1.2; ring.setAttribute('cx', cx); ring.setAttribute('cy', cy); ring.setAttribute('r', 20 + Math.max(0, rp) * 120); ring.setAttribute('opacity', lt > 1.8 ? 1 - rp : 0);
       [name, sub].forEach((t, i) => { t.style.opacity = clamp((lt - 1.6 - i * .2) / .4); t.setAttribute('transform', `translate(0 ${(1 - eOut((lt - 1.6 - i * .2) / .5)) * 40})`); }); };
   },
   // Parliament building + seat hemicycle growing. {from, to, label}
@@ -283,7 +283,7 @@ const SCENES = {
       act = lt => { const sh = clamp((lt - .9) / .6); ball.setAttribute('cx', lerp(520, 470 + 90 * Math.sin(lt), eOut(sh))); ball.setAttribute('cy', lerp(1640, 800, eOut(sh))); ball.setAttribute('r', lerp(sp === 'hockey' ? 14 : 26, 8, sh));
         pl.armR.setAttribute('transform', `translate(24 -126) rotate(${lt < 1 ? -60 + lt * 60 : lerp(0, 40, clamp((lt - 1) / .2))})`); gk.p.setAttribute('transform', `translate(${540 + Math.sin(lt * 3) * 60 + (lt > 1.3 ? 120 : 0)} 1000) scale(1.1) rotate(${lt > 1.3 ? 30 : 0})`);
         const bulge = lt > 1.5 ? Math.exp(-(lt - 1.5) * 3) * 30 : 0; net.setAttribute('d', `M-170 0 Q 0 ${bulge} 170 0 L150 -140 Q 0 ${-140 - bulge} -150 -140 Z`);
-        flash.setAttribute('opacity', lt > 1.5 ? Math.max(0, 1 - (lt - 1.5) * 2) : 0); flash.setAttribute('r', 10 + (lt - 1.5) * 300); }; }
+        flash.setAttribute('opacity', lt > 1.5 ? Math.max(0, 1 - (lt - 1.5) * 2) : 0); flash.setAttribute('r', Math.max(0, 10 + (lt - 1.5) * 300)); }; }
     const sc = b.score ? el('g', {}, g) : null; if (sc) { el('rect', {x: 240, y: 330, width: 600, height: 140, rx: 30, fill: 'rgba(8,12,30,.8)', stroke: '#FFD23F', 'stroke-width': 4}, sc); txt(sc, 540, 425, b.score, {'font-family': 'InterTight', 'font-weight': 900, 'font-size': 76}); }
     return lt => { act(lt); if (sc) { sc.style.opacity = clamp((lt - 1.6) / .3); sc.setAttribute('transform', `translate(540 400) scale(${Math.max(.01, eBack((lt - 1.6) / .4))}) translate(-540 -400)`); } };
   },
