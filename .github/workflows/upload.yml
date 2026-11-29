@@ -1,0 +1,35 @@
+name: Upload episodes to YouTube
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to upload (leave empty to upload every pending one)"
+        required: false
+  schedule:
+    - cron: "17 */6 * * *"   # safety net: picks up any release still marked pending
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-upload
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload pending episodes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: python3 uploader/process_releases.py

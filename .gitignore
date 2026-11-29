@@ -1,0 +1,9 @@
+*.mp4
+*.wav
+channels/*/episodes/*/voice/
+channels/*/episodes/*/scenes/
+channels/*/episodes/*/stills/
+channels/*/episodes/*/metadata.json
+channels/*/episodes/*/timings.json
+__pycache__/
+.fp_config.json

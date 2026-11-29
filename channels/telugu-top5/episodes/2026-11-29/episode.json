@@ -1,0 +1,95 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-11-29",
+  "date_label": "SUN · 29 NOV 2026",
+  "intro": {
+    "narration": [
+      {"say": "నమస్కారం. ఇవాళ్టి టాప్ ఐదు వార్తలు ఇవే.", "caption": "Hello! Here are today's top 5 stories."}
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "Bill to raise Lok Sabha & Assembly seats by 50% cleared",
+      "visual": {"type": "seats", "from": 550, "to": 850, "label": "Max Lok Sabha seats", "badge": "+50%"},
+      "facts": ["Union Cabinet approval on Nov 27", "Lok Sabha cap rises to 850 seats", "Goal: women's quota in place by 2029"],
+      "narration": [
+        {"say": "లోక్ సభ, అసెంబ్లీల సీట్లను యాభై శాతం పెంచే కొత్త రాజ్యాంగ సవరణ బిల్లుకు కేంద్ర మంత్రివర్గం ఆమోదం తెలిపింది.", "caption": "The Union Cabinet has cleared a constitutional amendment bill to raise Lok Sabha and Assembly seats by 50%."},
+        {"say": "దీంతో లోక్ సభ గరిష్ఠ సీట్ల సంఖ్య ఎనిమిది వందల యాభైకి చేరుతుంది.", "caption": "The Lok Sabha's maximum strength would rise to 850 seats."},
+        {"say": "రెండు వేల ఇరవై తొమ్మిది నాటికి మహిళా రిజర్వేషన్ అమలు చేయడమే లక్ష్యం.", "caption": "The aim is to implement women's reservation by 2029."}
+      ],
+      "sources": [
+        {"name": "Legacy IAS – News Analysis, 28 Nov 2026", "url": "https://www.legacyias.com/current-affairs-28-november-2026/"},
+        {"name": "Bankers Adda – Current Affairs, 28 Nov 2026", "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-28th-november-2026/"}
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Andhra Pradesh MP seats would rise from 25 to 38",
+      "visual": {"type": "map", "state": "ap", "from": 25, "to": 38, "label": "AP Lok Sabha seats"},
+      "facts": ["CM Naidu urges all parties to back the bill", "Congress wants women's quota within current seats"],
+      "narration": [
+        {"say": "ఈ బిల్లుతో ఆంధ్రప్రదేశ్ లోక్ సభ సీట్లు ఇరవై ఐదు నుంచి ముప్పై ఎనిమిదికి పెరుగుతాయని ముఖ్యమంత్రి చంద్రబాబు నాయుడు చెప్పారు.", "caption": "CM Chandrababu Naidu says Andhra Pradesh's Lok Sabha seats will rise from 25 to 38 under the bill."},
+        {"say": "బిల్లుకు అన్ని పార్టీలు మద్దతు ఇవ్వాలని ఆయన కోరారు.", "caption": "He urged all parties to support it."},
+        {"say": "అయితే, ప్రస్తుత సీట్లలోనే మహిళా కోటా ఇవ్వాలని కాంగ్రెస్ డిమాండ్ చేస్తోంది.", "caption": "Congress, however, wants the women's quota within the existing seats."}
+      ],
+      "sources": [
+        {"name": "IANS via MENAFN – Naidu on the Delimitation Bill, 27 Nov 2026", "url": "https://menafn.com/1112031264/All-Parties-Must-Support-Delimitation-Bill-Womens-Reservation-Chandrababu-Naidu"},
+        {"name": "The Hawk – Naidu urges support; Congress stance", "url": "https://www.thehawk.in/news/india/all-parties-must-support-delimitation-bill-womens-reservation-chandrababu-naidu"}
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Telangana proposes ₹10,000 crore drought-proofing plan",
+      "visual": {"type": "map", "state": "tg", "from": 0, "to": 10000, "prefix": "₹", "label": "crore · El Niño & drought plan", "icon": "drop"},
+      "facts": ["Works to start after Sankranti", "₹2,000 crore a month for 5 months", "Focus on tanks and groundwater recharge"],
+      "narration": [
+        {"say": "తెలంగాణలో పది వేల కోట్ల రూపాయలతో ఎల్ నినో, కరువు నివారణ కార్యక్రమాన్ని ప్రతిపాదించారు.", "caption": "Telangana has proposed a ₹10,000 crore El Niño and drought mitigation programme."},
+        {"say": "సంక్రాంతి తర్వాత ఐదు నెలల పాటు, నెలకు రెండు వేల కోట్ల రూపాయల పనులు చేపడతామని మంత్రి ఉత్తమ్ కుమార్ రెడ్డి తెలిపారు.", "caption": "Minister Uttam Kumar Reddy said works worth ₹2,000 crore a month will run for five months after Sankranti."}
+      ],
+      "sources": [
+        {"name": "Telangana Today – Rs 10,000 crore El Nino plan", "url": "https://telanganatoday.com/telangana-announces-rs-10-000-crore-el-nino-drought"},
+        {"name": "UNI – Telangana plans Rs 10,000 crore programme", "url": "https://www.uniindia.com/south-india/climate-conclave-telangana-uttam/259497"}
+      ]
+    },
+    {
+      "category": "defence",
+      "headline": "Navy receives Vindhyagiri, last Nilgiri-class frigate",
+      "visual": {"type": "ship", "big": "7/7", "label": "Nilgiri-class stealth frigates delivered"},
+      "facts": ["Project 17A: 7th and final ship", "Built by GRSE, Kolkata", "About 75% indigenous content"],
+      "narration": [
+        {"say": "నీలగిరి శ్రేణిలో ఏడవది, చివరిదైన స్టెల్త్ యుద్ధనౌక వింధ్యగిరి భారత నౌకాదళానికి అందింది.", "caption": "Vindhyagiri, the seventh and final Nilgiri-class stealth frigate, has been delivered to the Indian Navy."},
+        {"say": "ఈ యుద్ధనౌకల్లో దాదాపు డెబ్బై ఐదు శాతం స్వదేశీ పరికరాలే ఉన్నాయి.", "caption": "About 75% of the content in these warships is indigenous."}
+      ],
+      "sources": [
+        {"name": "Bankers Adda – Vindhyagiri delivered, 28 Nov 2026", "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-28th-november-2026/"},
+        {"name": "Legacy IAS – Vindhyagiri (P17A)", "url": "https://www.legacyias.com/current-affairs-28-november-2026/"}
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "India's women win hockey Asian Champions Trophy",
+      "visual": {"type": "trophy", "big": "4th", "label": "Asian Champions Trophy title", "stars": 4},
+      "facts": ["Beat China in the final", "IPL 2027: Rohit back as Mumbai Indians captain"],
+      "narration": [
+        {"say": "హాకీలో భారత మహిళల జట్టు ఫైనల్లో చైనాను ఓడించి, ఆసియా ఛాంపియన్స్ ట్రోఫీని నాలుగోసారి గెలుచుకుంది.", "caption": "India's women's hockey team beat China in the final to win the Asian Champions Trophy for the fourth time."},
+        {"say": "క్రికెట్లో, ఐపీఎల్ రెండు వేల ఇరవై ఏడు సీజన్ కోసం ముంబై ఇండియన్స్ కెప్టెన్ గా రోహిత్ శర్మ మళ్లీ ఎంపికయ్యారు.", "caption": "In cricket, Rohit Sharma has been named Mumbai Indians captain again for IPL 2027."}
+      ],
+      "sources": [
+        {"name": "ESPN – Indian Sports LIVE, 28 Nov 2026", "url": "https://www.espn.in/espn/story/_/id/50612571/gukesh-vs-javokhir-sindarov-game-4-chess-world-championship-india-vs-china-womens-asian-champions-trophy-final-tanvi-vs-unnati-syed-modi-badminton-semifinals-indian-sports-live-november-28"},
+        {"name": "Newsonair (All India Radio) – Sports", "url": "https://newsonair.gov.in/category/sports/"},
+        {"name": "Bankers Adda – Rohit reappointed MI captain", "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-28th-november-2026/"}
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {"say": "ఇలాంటి వార్తల కోసం ప్రతిరోజూ మా ఛానెల్ ను సబ్ స్క్రైబ్ చేయండి.", "caption": "Subscribe for news like this every day."}
+    ]
+  },
+  "youtube": {
+    "title": "Telugu Top 5 News | 29 Nov 2026 | Lok Sabha Seats +50%, AP 25→38 #Shorts",
+    "description": "Today's top 5 Indian news stories in 90 seconds, narrated in Telugu.\n\n1. Union Cabinet clears a bill to raise Lok Sabha and Assembly seats by 50% (Lok Sabha cap: 850).\n2. Andhra Pradesh's Lok Sabha seats would rise from 25 to 38, says CM Naidu; Congress wants the women's quota within existing seats.\n3. Telangana proposes a ₹10,000 crore El Niño and drought mitigation programme.\n4. The Navy receives Vindhyagiri, the last Nilgiri-class stealth frigate.\n5. India's women win the hockey Asian Champions Trophy for the 4th time; Rohit Sharma back as Mumbai Indians captain for IPL 2027.",
+    "tags": ["Lok Sabha seats", "delimitation bill", "women's reservation", "Chandrababu Naidu", "Telangana El Nino plan", "Vindhyagiri", "Indian Navy", "women's hockey", "Asian Champions Trophy", "Rohit Sharma"]
+  }
+}
