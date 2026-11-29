@@ -20,24 +20,23 @@ If the Buffer channel already has a post for today's episode, stop: today is don
 - Never write that something "will" happen if the source says "proposed" or "expected" — keep the source's certainty.
 
 ## 2. Write `channels/CH/episodes/<today>/episode.json`
-Copy the structure of the most recent episode in `channels/CH/episodes/`. Rules:
+The video is **visual storytelling**: every sentence is acted out by an animated scene. Copy the structure of the most
+recent episode in `channels/CH/episodes/` (it shows every field). Rules:
 - `date_label`: e.g. `MON · 30 NOV 2026` (English, caps).
-- Per story: `category` (a key of channel.json categories), `headline` (English, ≤ 60 chars, punchy, no clickbait),
-  `facts` (2–3 English lines, ≤ 48 chars each), `visual`, `narration`, `sources` (name + url of pages you fetched).
-- `narration`: 1–3 sentences per story, each `{ "say": <voice language>, "caption": <English translation of that sentence> }`.
-  Total spoken time target 60–80 s (≈ 230–300 Telugu words overall).
-  **`say` must use only the voice language's script**: spell every number in words (850 → ఎనిమిది వందల యాభై,
-  2029 → రెండు వేల ఇరవై తొమ్మిది, 75% → డెబ్బై ఐదు శాతం), transliterate English terms (IPL → ఐపీఎల్, ISRO → ఇస్రో,
-  GDP → జీడీపీ). Only these punctuation marks: `. , ? ! ' : ;`. No digits, Latin letters, ₹, %, hyphens, quotes or ZWNJ.
-  Keep sentences short and in plain news Telugu (as a TV newsreader would say them).
-- `visual` — pick what shows the story's key number or idea:
-  - `{"type":"seats","from":A,"to":B,"label":"...","badge":"+50%"}` — seat counts / parliament (≤ 1200)
-  - `{"type":"map","state":"ap","from":A,"to":B,"label":"..."}` — a state + a number (small counts render as seat squares);
-    money: add `"prefix":"₹"`, optional `"icon":"drop"`. States: an ap ar as br ch ct dd dl dn ga gj hp hr jh jk ka kl ld mh ml mn mp mz nl or pb py rj sk tg tn tr up ut wb.
-    Never draw the whole map of India.
-  - `{"type":"stat","from":0,"to":N,"prefix":"₹","suffix":" cr","label":"...","icon":"rupee","bars":[3,5,4,8]}` —
-    any number; icons: rupee up down gavel rain rocket chip globe film ball health plane bolt. `"text":"7.3%"` shows fixed text instead of counting.
-  - `{"type":"ship","big":"7/7","label":"..."}` — navy/defence; `{"type":"trophy","big":"4th","stars":4,"label":"..."}` — wins/titles.
+- Per story: `category` (a key of channel.json categories), `headline` (English, ≤ 60 chars; used in the description),
+  `narration`, `sources` (name + url of pages you fetched today).
+- `narration`: 2–3 sentences per story. Each item:
+  `{ "say": <voice language>, "caption": <English>, "visual": {...} }` (or `"visuals": [{...}, {...}]` to show two scenes
+  across one long sentence, in the order the sentence mentions them).
+  - **`caption` follows the word order of `say`** (so the English on screen matches the picture and the voice).
+  - Total spoken time target 60–80 s (≈ 230–300 Telugu words overall).
+  - **`say` uses only the voice language's script**: spell every number in words (850 → ఎనిమిది వందల యాభై,
+    2029 → రెండు వేల ఇరవై తొమ్మిది, 75% → డెబ్బై ఐదు శాతం), transliterate English terms (IPL → ఐపీఎల్, ISRO → ఇస్రో).
+    Only `. , ? ! ' : ;` punctuation. No digits, Latin letters, ₹, %, hyphens, quotes or ZWNJ. Short, plain newsreader sentences.
+- `visual`: choose from **SCENES.md** the scene that *shows* what the sentence says (where → `map_zoom`, who said → `speaker`,
+  two sides → `debate`, money → `money`, a number → `stat`, a match → `sport`, a win → `trophy`, …). Vary scenes; avoid the
+  same scene twice in a row. Give the **first scene of every story a `kick`** (≤ 30 chars, caps, the story in a few words).
+  Never put a real person's likeness in a scene — figures are generic; names appear only as text (`who`, labels).
 - `youtube.title` (English, ≤ 95 chars, ends with `#Shorts`), `youtube.description` (English numbered summary of the 5 stories),
   `youtube.tags` (8–12 English tags for today's topics). Sources and the AI-voice note are added automatically.
 - Then: `python3 scripts/validate_episode.py channels/CH channels/CH/episodes/<today>` and fix anything it reports.
@@ -46,8 +45,9 @@ Copy the structure of the most recent episode in `channels/CH/episodes/`. Rules:
 ```
 scripts/make_episode.sh CH <today>
 ```
-(≈ 12–15 min). Then **look at every JPEG in `episodes/<today>/stills/`** with the Read tool. Fix and re-run if text overflows,
-overlaps, is cut off, or a visual is empty. Check the final duration is 50–120 s.
+(≈ 12–15 min). Then **look at every JPEG in `episodes/<today>/stills/`** (one per scene) with the Read tool — combine them into
+one contact sheet with PIL to save steps. Fix and re-run if text overflows, overlaps, is cut off, a scene is empty, or a scene
+doesn't match its sentence. Check the final duration is 50–120 s.
 
 ## 4. Fact check (before publishing)
 Re-read each `caption` and `fact` against the fetched pages. Remove or fix anything not supported. If you changed text, re-run step 3.

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:InterTight;font-weight:800;src:url(assets/fonts/inter-tight-latin-800-normal.woff2)}
+@font-face{font-family:InterTight;font-weight:900;src:url(assets/fonts/inter-tight-latin-900-normal.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(assets/fonts/inter-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(assets/fonts/inter-latin-800-normal.woff2)}
+@font-face{font-family:Inter;font-weight:900;src:url(assets/fonts/inter-latin-900-normal.woff2)}
+@font-face{font-family:NotoTe;font-weight:700;src:url(assets/fonts/noto-sans-telugu-telugu-700-normal.woff2)}
+@font-face{font-family:NotoTe;font-weight:800;src:url(assets/fonts/noto-sans-telugu-telugu-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Inter,NotoTe,"DejaVu Sans",sans-serif}
+svg#v{position:absolute;inset:0;width:1080px;height:1920px}
+.top{position:absolute;left:50px;right:50px;top:60px;display:flex;align-items:center;gap:18px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.logo{width:84px;height:84px;border-radius:22px;background:linear-gradient(145deg,#ff3b3b,#b30f1a);display:flex;align-items:center;justify-content:center;font:900 38px InterTight,NotoTe;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.brand{font:900 40px InterTight,NotoTe;letter-spacing:.5px}
+.ctr{margin-left:auto;display:flex;gap:12px;align-items:center}
+.ctr b{font:900 30px Inter;letter-spacing:2px;padding:12px 22px;border-radius:999px;color:#0b0f1c}
+.ctr i{font:900 32px Inter;font-style:normal;padding:12px 22px;border-radius:999px;background:rgba(0,0,0,.4)}
+.prog{position:absolute;left:50px;right:50px;top:166px;height:8px;display:flex;gap:8px}
+.prog div{flex:1;border-radius:6px;background:rgba(255,255,255,.25);overflow:hidden}
+.prog span{display:block;height:100%;width:0;background:#fff}
+.kick{position:absolute;left:50px;top:200px;max-width:980px;font:900 40px Inter,NotoTe;letter-spacing:2px;color:#0b0f1c;background:#FFD23F;padding:14px 26px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.cap{position:absolute;left:46px;right:46px;top:1470px;display:flex;justify-content:center;text-align:center}
+.cap span{font:800 50px/1.25 Inter,NotoTe;color:#fff;padding:14px 28px;border-radius:18px;background:rgba(0,0,0,.62)}
+</style></head><body>
+<svg id="v" viewBox="0 0 1080 1920"><defs id="defs"></defs></svg>
+<div class="top"><div class="logo" id="logo"></div><div class="brand" id="brand"></div><div class="ctr"><b id="chip"></b><i id="ctr"></i></div></div>
+<div class="prog" id="prog"></div>
+<div class="kick" id="kick"></div>
+<div class="cap"><span id="cap"></span></div>
+<script>window.P = window.__PLAN__;</script>
+<script src="scenes.js"></script>
+<script>
+/* P = {channel:{logo,brand}, beats:[{scene,start,dur,story,kick,color,...params}], caps:[[t0,t1,text]], stories:[{start,end,label,color}], states:{}} */
+DEFS = document.getElementById('defs');
+const V = document.getElementById('v');
+document.getElementById('logo').textContent = P.channel.logo; document.getElementById('brand').textContent = P.channel.brand;
+const prog = document.getElementById('prog'); prog.innerHTML = P.stories.map((_, i) => `<div><span id="pg${i}"></span></div>`).join('');
+const beats = P.beats.map(b => { const g = el('g', {}, V); let upd; try { upd = (SCENES[b.scene] || SCENES.stat)(g, b); } catch (e) { console.error(b.scene, e); g.innerHTML = ''; upd = SCENES.stat(g, Object.assign({}, b, {text: '', label: ''})); } return {b, g, upd}; });
+const capEl = document.getElementById('cap'), kick = document.getElementById('kick'), chip = document.getElementById('chip'), ctr = document.getElementById('ctr');
+window.renderAt = function (t) {
+  beats.forEach(({b, g, upd}, i) => {
+    const lt = t - b.start, inT = i === 0 ? 0 : .35;
+    const vis = lt > -inT && lt < b.dur; g.style.display = vis ? '' : 'none'; if (!vis) return;
+    g.setAttribute('opacity', i === 0 ? 1 : eOut((lt + inT) / inT));
+    const z = 1 + .05 * clamp(lt / Math.max(1, b.dur));
+    g.setAttribute('transform', `translate(540 960) scale(${z}) translate(-540 -960)`);
+    upd(Math.max(0, lt));
+  });
+  const cur = (beats.filter(x => t >= x.b.start - .2).pop() || beats[0]).b;
+  kick.textContent = cur.kick || ''; kick.style.display = cur.kick ? '' : 'none';
+  const kp = eOut((t - cur.start) / .4); kick.style.transform = `translateX(${(1 - kp) * -60}px)`; kick.style.opacity = kp;
+  const st = P.stories.findIndex(s => t >= s.start && t < s.end);
+  if (st >= 0) { chip.style.display = ''; ctr.style.display = ''; chip.textContent = P.stories[st].label; chip.style.background = P.stories[st].color; ctr.textContent = `${st + 1}/${P.stories.length}`; }
+  else { chip.style.display = 'none'; ctr.style.display = 'none'; }
+  P.stories.forEach((s, i) => { const e = document.getElementById('pg' + i); e.style.width = (t >= s.end ? 100 : t < s.start ? 0 : (t - s.start) / (s.end - s.start) * 100) + '%'; e.style.background = i === st ? s.color : '#fff'; });
+  const c = P.caps.find(c => t >= c[0] - .05 && t < c[1] + .05); capEl.textContent = c ? c[2] : ''; capEl.style.visibility = c ? 'visible' : 'hidden';
+  return true;
+};
+window.__ready = document.fonts.ready.then(() => true);
+</script></body></html>

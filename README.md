@@ -15,7 +15,8 @@ Scheduled Claude run (cloud, daily)                      GitHub release         
 | `channels/<id>/channel.json` | One file per channel: name, niche, research brief, voice language, colours, YouTube settings |
 | `channels/<id>/episodes/<date>/episode.json` | That day's script (written by Claude) |
 | `engine/tts.py` | Voice: AI4Bharat Indic-TTS (Telugu, Hindi, Tamil, Kannada, Malayalam, Bengali, Marathi, Gujarati, Odia, Assamese…) |
-| `engine/template.html`, `engine/render.py` | 1080×1920 animated scenes (seat charts, state maps, counters, ship, trophy, stats), captions, original music bed |
+| `engine/scenes.js`, `engine/story.html`, `engine/render.py` | Visual storytelling: 26 animated illustrated scenes (maps, parliament, speaker, debate, money, weather, sports, markets, transport, …), English captions, original music bed |
+| `SCENES.md` | Scene catalogue: which scene to use for what, and its parameters |
 | `scripts/` | `setup.sh`, `validate_episode.py`, `make_episode.sh`, `publish.sh` (public video link for Buffer) |
 | `PLAYBOOK.md` | The exact daily procedure the scheduled Claude run follows |
 | `SETUP.md` | One-time setup (3 clicks) |
