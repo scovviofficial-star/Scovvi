@@ -7,34 +7,91 @@
   "niche": "Indian news, all categories (politics, economy & business, sports, tech, science, defence, weather, entertainment), with at least one Andhra Pradesh or Telangana story every day.",
   "research_brief": "Pick the 5 most important Indian stories of the last 24 hours. Mix categories (no more than 2 politics stories). Include at least one Andhra Pradesh or Telangana story. Prefer stories with a clear number or outcome that can be shown visually. Avoid crime, deaths, accidents with victims, and anything graphic. On contested political topics, give both the government and opposition position in one line each.",
   "stories_per_episode": 5,
-  "voice": {"engine": "indic-tts", "lang": "te", "speaker": "male", "pace": 0.9},
+  "voice": {
+    "engine": "indic-tts",
+    "lang": "te",
+    "speaker": "male",
+    "pace": 0.9
+  },
   "screen_language": "en",
   "intro_title": "Today's Top 5",
   "outro_title": "New stories every day. Subscribe!",
   "categories": {
-    "national":  {"label": "NATIONAL",  "color": "#FF8A1F"},
-    "andhra":    {"label": "ANDHRA PRADESH", "color": "#FFC531"},
-    "telangana": {"label": "TELANGANA", "color": "#FF3D7F"},
-    "defence":   {"label": "DEFENCE",   "color": "#22C7D6"},
-    "sports":    {"label": "SPORTS",    "color": "#35D07F"},
-    "business":  {"label": "BUSINESS",  "color": "#7C8CFF"},
-    "tech":      {"label": "TECH",      "color": "#9B6BFF"},
-    "science":   {"label": "SCIENCE",   "color": "#4DD4FF"},
-    "world":     {"label": "WORLD",     "color": "#4DA3FF"},
-    "weather":   {"label": "WEATHER",   "color": "#5BC8FF"},
-    "entertainment": {"label": "ENTERTAINMENT", "color": "#FF6AD5"},
-    "health":    {"label": "HEALTH",    "color": "#3EE0B5"},
-    "default":   {"label": "NEWS",      "color": "#FF8A1F"}
+    "national": {
+      "label": "NATIONAL",
+      "color": "#FF8A1F"
+    },
+    "andhra": {
+      "label": "ANDHRA PRADESH",
+      "color": "#FFC531"
+    },
+    "telangana": {
+      "label": "TELANGANA",
+      "color": "#FF3D7F"
+    },
+    "defence": {
+      "label": "DEFENCE",
+      "color": "#22C7D6"
+    },
+    "sports": {
+      "label": "SPORTS",
+      "color": "#35D07F"
+    },
+    "business": {
+      "label": "BUSINESS",
+      "color": "#7C8CFF"
+    },
+    "tech": {
+      "label": "TECH",
+      "color": "#9B6BFF"
+    },
+    "science": {
+      "label": "SCIENCE",
+      "color": "#4DD4FF"
+    },
+    "world": {
+      "label": "WORLD",
+      "color": "#4DA3FF"
+    },
+    "weather": {
+      "label": "WEATHER",
+      "color": "#5BC8FF"
+    },
+    "entertainment": {
+      "label": "ENTERTAINMENT",
+      "color": "#FF6AD5"
+    },
+    "health": {
+      "label": "HEALTH",
+      "color": "#3EE0B5"
+    },
+    "default": {
+      "label": "NEWS",
+      "color": "#FF8A1F"
+    }
   },
   "youtube": {
-    "refresh_token_secret": "YT_REFRESH_TOKEN_TELUGU_TOP5",
-    "privacy_status": "public",
-    "category_id": "25",
-    "default_language": "en",
-    "default_audio_language": "te",
-    "made_for_kids": false,
-    "contains_synthetic_media": true,
-    "base_tags": ["Telugu news", "Telugu news today", "తెలుగు వార్తలు", "India news", "Andhra Pradesh news", "Telangana news", "Shorts"]
+    "base_tags": [
+      "Telugu news",
+      "Telugu news today",
+      "తెలుగు వార్తలు",
+      "India news",
+      "Andhra Pradesh news",
+      "Telangana news",
+      "Shorts"
+    ]
   },
-  "schedule": {"daily_time_ist": "07:00"}
+  "schedule": {
+    "daily_time_ist": "07:00"
+  },
+  "posting": {
+    "via": "buffer",
+    "buffer_channels": [
+      "YouTube: Telugu Top 5"
+    ],
+    "also_post_to": [],
+    "storage_repo": "scovviofficial-star/scovvi",
+    "storage_branch": "youtube-autopilot",
+    "keep_days": 7
+  }
 }

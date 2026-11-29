@@ -8,7 +8,7 @@ Today's date = the current date in Asia/Kolkata (IST). `CH` = the channel id you
 scripts/setup.sh CH
 ```
 Read `channels/CH/channel.json`: niche, research_brief, voice language, categories, stories_per_episode.
-If `channels/CH/episodes/<today>/short.mp4` already has a release (`gh release view ep-CH-<today>`), stop: today is done.
+If the Buffer channel already has a post for today's episode, stop: today is done.
 
 ## 1. Research (about 10–15 searches)
 - Use WebSearch in **extended** mode with dated queries ("India news <Month D, YYYY>", "<state> news <date>", "India sports <date>",
@@ -52,12 +52,18 @@ overlaps, is cut off, or a visual is empty. Check the final duration is 50–120
 ## 4. Fact check (before publishing)
 Re-read each `caption` and `fact` against the fetched pages. Remove or fix anything not supported. If you changed text, re-run step 3.
 
-## 5. Publish
+## 5. Publish (Buffer)
 ```
-git add channels/CH/episodes/<today>/episode.json && git commit -m "CH <today>" && git push
-scripts/publish.sh CH <today>
+git add channels/CH/episodes/<today>/episode.json && git commit -m "CH <today>" && git push origin HEAD:youtube-autopilot
+scripts/publish.sh CH <today>        # prints the public video URL (must say HTTP 200)
 ```
-The GitHub Action uploads it to YouTube. Do not commit mp4/wav files (they are git-ignored).
+Then post with the **Buffer** connector tools (load them with ToolSearch "buffer" if they are deferred):
+1. List Buffer channels and pick the one(s) named in `channel.json → posting.buffer_channels` (the YouTube channel; plus any in `also_post_to`).
+2. Create a post that is **shared now** (not queued) with: the video URL from `video_url.txt`;
+   YouTube title = `metadata.json → title`; text/description = `metadata.json → description`. If the tool has a tags field, pass `metadata.json → tags`.
+3. Read the post back and confirm its status is sent/published (or scheduled within minutes). If Buffer rejects the video URL, wait 2 minutes and retry once.
+Never commit mp4/wav files (they are git-ignored). Never post anything except the episode you just made and checked.
 
 ## 6. Report
-Send the user one short message: the 5 headlines, video length, and the release link. If anything failed, say what and where.
+Send the user one short message (SendUserMessage): the 5 headlines, video length, and the YouTube/Buffer post link.
+If anything failed, say what and where, and include the public video URL so they can post it by hand.

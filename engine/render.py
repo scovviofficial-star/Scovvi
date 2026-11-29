@@ -253,7 +253,7 @@ def write_metadata(ch, ep, ep_dir, total):
             seen.add(src["url"])
             lines.append(f"- {src['name']}: {src['url']}")
     lines += ["", "Narration is an AI-generated voice. Script researched and written with AI from the sources above; "
-              "visuals are illustrative graphics, not footage.", "", "#Shorts"]
+              "visuals are illustrative graphics, not footage."]
     desc = "\n".join(lines)[:4900]
     tags, n = [], 0
     for tg in list(yt.get("tags", [])) + list(cy.get("base_tags", [])):
@@ -264,10 +264,6 @@ def write_metadata(ch, ep, ep_dir, total):
     meta = {
         "channel": ch["id"], "date": ep["date"], "file": "short.mp4", "duration_s": round(total, 2),
         "title": yt.get("title", "")[:100], "description": desc, "tags": tags,
-        "category_id": cy.get("category_id", "25"), "privacy_status": cy.get("privacy_status", "public"),
-        "default_language": cy.get("default_language", "en"), "default_audio_language": cy.get("default_audio_language", "en"),
-        "made_for_kids": cy.get("made_for_kids", False), "contains_synthetic_media": cy.get("contains_synthetic_media", True),
-        "refresh_token_secret": cy.get("refresh_token_secret", ""),
     }
     json.dump(meta, open(os.path.join(ep_dir, "metadata.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return meta

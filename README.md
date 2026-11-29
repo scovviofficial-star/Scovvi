@@ -4,9 +4,9 @@ Daily, fully automatic YouTube Shorts: Claude researches the news, writes the sc
 animates it, and posts it. One engine, any number of channels.
 
 ```
-Scheduled Claude run (cloud, daily)                 GitHub (this repo)                 YouTube
- research → episode.json → voice → render  ──►  release ep-<channel>-<date>  ──►  Action uploads Short
- (PLAYBOOK.md)                                   short.mp4 + metadata.json         (uploader/, workflow)
+Scheduled Claude run (cloud, daily)                      GitHub release              Buffer        YouTube
+ research → episode.json → voice → render → check  ──►  public video link  ──►  post now  ──►  Short
+ (PLAYBOOK.md)
 ```
 
 ## Layout
@@ -16,16 +16,15 @@ Scheduled Claude run (cloud, daily)                 GitHub (this repo)          
 | `channels/<id>/episodes/<date>/episode.json` | That day's script (written by Claude) |
 | `engine/tts.py` | Voice: AI4Bharat Indic-TTS (Telugu, Hindi, Tamil, Kannada, Malayalam, Bengali, Marathi, Gujarati, Odia, Assamese…) |
 | `engine/template.html`, `engine/render.py` | 1080×1920 animated scenes (seat charts, state maps, counters, ship, trophy, stats), captions, original music bed |
-| `scripts/` | `setup.sh`, `validate_episode.py`, `make_episode.sh`, `publish.sh` |
-| `uploader/`, `.github/workflows/upload.yml` | Uploads each new release to the right YouTube channel |
+| `scripts/` | `setup.sh`, `validate_episode.py`, `make_episode.sh`, `publish.sh` (public video link for Buffer) |
 | `PLAYBOOK.md` | The exact daily procedure the scheduled Claude run follows |
-| `SETUP.md` | One-time Google + GitHub setup (for you) |
+| `SETUP.md` | One-time setup (3 clicks) |
 
 ## Add a new channel
 1. Copy `channels/telugu-top5` to `channels/<new-id>` and delete its `episodes/` folder contents except one example.
 2. Edit `channel.json`: `display_name`, `logo_text`, `niche`, `research_brief`, `voice.lang` (te, hi, ta, kn, ml, bn, mr, gu, or, as…),
-   `categories` (labels + colours), `youtube.refresh_token_secret` → `YT_REFRESH_TOKEN_<NEW_ID>`, `default_audio_language`.
-3. Create the YouTube channel, get its refresh token (SETUP.md part C) and add the secret.
+   `categories` (labels + colours), `posting.buffer_channels` (the new channel's name in Buffer).
+3. Create the YouTube channel and add it in Buffer (Add channel → YouTube).
 4. Ask Claude to create the daily scheduled task for the new channel.
 
 Notes
