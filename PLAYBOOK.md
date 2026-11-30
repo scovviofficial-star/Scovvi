@@ -32,7 +32,9 @@ recent episode in `channels/CH/episodes/` (it shows every field). Rules:
   - Total spoken time target 60–80 s (≈ 230–300 Telugu words overall).
   - **`say` uses only the voice language's script**: spell every number in words (850 → ఎనిమిది వందల యాభై,
     2029 → రెండు వేల ఇరవై తొమ్మిది, 75% → డెబ్బై ఐదు శాతం), transliterate English terms (IPL → ఐపీఎల్, ISRO → ఇస్రో).
-    Only `. , ? ! ' : ;` punctuation. No digits, Latin letters, ₹, %, hyphens, quotes or ZWNJ. Short, plain newsreader sentences.
+    Only `. , ? ! ' : ;` punctuation. No digits, Latin letters, ₹, %, hyphens or quotes. Short, plain newsreader sentences.
+    Kannada examples: 850 → ಎಂಟು ನೂರ ಐವತ್ತು, 2029 → ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೊಂಬತ್ತು, 33% → ಶೇಕಡಾ ಮೂವತ್ತಮೂರು, ₹2,000 → ಎರಡು ಸಾವಿರ ರೂಪಾಯಿ,
+    3–2 → ಮೂರಕ್ಕೆ ಎರಡು, IT → ಐಟಿ, Sensex → ಸೆನ್ಸೆಕ್ಸ್. Kannada reads slower: aim for ≈ 200–240 words in total.
 - `visual`: choose from **SCENES.md** the scene that *shows* what the sentence says (where → `map_zoom`, who said → `speaker`,
   two sides → `debate`, money → `money`, a number → `stat`, a match → `sport`, a win → `trophy`, …). Vary scenes; avoid the
   same scene twice in a row. Give the **first scene of every story a `kick`** (≤ 30 chars, caps, the story in a few words).

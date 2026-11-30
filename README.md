@@ -21,6 +21,12 @@ Scheduled Claude run (cloud, daily)                      GitHub release         
 | `PLAYBOOK.md` | The exact daily procedure the scheduled Claude run follows |
 | `SETUP.md` | One-time setup (3 clicks) |
 
+## Channels
+| id | language | schedule |
+|---|---|---|
+| `telugu-top5` | Telugu voice, English text | daily ~6:21 AM IST |
+| `kannada-top5` | Kannada voice, English text | daily ~6:33 AM IST |
+
 ## Add a new channel
 1. Copy `channels/telugu-top5` to `channels/<new-id>` and delete its `episodes/` folder contents except one example.
 2. Edit `channel.json`: `display_name`, `logo_text`, `niche`, `research_brief`, `voice.lang` (te, hi, ta, kn, ml, bn, mr, gu, or, as…),

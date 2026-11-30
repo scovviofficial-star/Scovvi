@@ -1,0 +1,97 @@
+{
+  "id": "kannada-top5",
+  "display_name": "KANNADA TOP 5",
+  "brand_line": "DAILY NEWS IN KANNADA",
+  "logo_text": "K5",
+  "accent": "#E8202A",
+  "niche": "Indian news, all categories (politics, economy & business, sports, tech, science, defence, weather, entertainment), with at least one Karnataka story every day (Bengaluru and North Karnataka welcome).",
+  "research_brief": "Pick the 5 most important Indian stories of the last 24 hours. Mix categories (no more than 2 politics stories). Include at least one Karnataka story, ideally two. Prefer stories with a clear number or outcome that can be shown visually. Avoid crime, deaths, accidents with victims, and anything graphic. On contested political topics, give both the government and opposition position in one line each. Karnataka's Chief Minister is D K Shivakumar (since June 2026) - always verify names and posts from today's sources.",
+  "stories_per_episode": 5,
+  "voice": {
+    "engine": "indic-tts",
+    "lang": "kn",
+    "speaker": "male",
+    "pace": 0.86
+  },
+  "screen_language": "en",
+  "intro_title": "Today's Top 5",
+  "outro_title": "New stories every day. Subscribe!",
+  "categories": {
+    "national": {
+      "label": "NATIONAL",
+      "color": "#FF8A1F"
+    },
+    "karnataka": {
+      "label": "KARNATAKA",
+      "color": "#FFD23F"
+    },
+    "bengaluru": {
+      "label": "BENGALURU",
+      "color": "#FF5A5F"
+    },
+    "defence": {
+      "label": "DEFENCE",
+      "color": "#22C7D6"
+    },
+    "sports": {
+      "label": "SPORTS",
+      "color": "#35D07F"
+    },
+    "business": {
+      "label": "BUSINESS",
+      "color": "#7C8CFF"
+    },
+    "tech": {
+      "label": "TECH",
+      "color": "#9B6BFF"
+    },
+    "science": {
+      "label": "SCIENCE",
+      "color": "#4DD4FF"
+    },
+    "world": {
+      "label": "WORLD",
+      "color": "#4DA3FF"
+    },
+    "weather": {
+      "label": "WEATHER",
+      "color": "#5BC8FF"
+    },
+    "entertainment": {
+      "label": "ENTERTAINMENT",
+      "color": "#FF6AD5"
+    },
+    "health": {
+      "label": "HEALTH",
+      "color": "#3EE0B5"
+    },
+    "default": {
+      "label": "NEWS",
+      "color": "#FF8A1F"
+    }
+  },
+  "youtube": {
+    "base_tags": [
+      "Kannada news",
+      "Kannada news today",
+      "ಕನ್ನಡ ಸುದ್ದಿ",
+      "Karnataka news",
+      "Bengaluru news",
+      "India news",
+      "Shorts"
+    ]
+  },
+  "schedule": {
+    "daily_time_ist": "07:00"
+  },
+  "posting": {
+    "via": "buffer",
+    "buffer_channels": [
+      "YouTube: Kannada Top 5"
+    ],
+    "also_post_to": [],
+    "storage_repo": "scovviofficial-star/scovvi",
+    "storage_branch": "youtube-autopilot",
+    "keep_days": 7
+  }
+}

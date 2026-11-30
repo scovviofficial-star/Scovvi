@@ -1,0 +1,296 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-11-30",
+  "date_label": "MON · 30 NOV 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ಸುದ್ದಿಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Hello! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "Lok Sabha debates delimitation and women's quota bills",
+      "narration": [
+        {
+          "say": "ಲೋಕಸಭೆಯ ವಿಶೇಷ ಅಧಿವೇಶನದಲ್ಲಿ ಇಂದು ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ಮತ್ತು ಮಹಿಳಾ ಮೀಸಲಾತಿ ಮಸೂದೆಗಳ ಮೇಲೆ ಚರ್ಚೆ ಆರಂಭವಾಯಿತು.",
+          "caption": "In the Lok Sabha's special session today, debate began on the delimitation and women's reservation bills.",
+          "visual": {
+            "scene": "parliament",
+            "from": 0,
+            "to": 543,
+            "label": "MPs in the Lok Sabha",
+            "kick": "DELIMITATION DEBATE BEGINS"
+          }
+        },
+        {
+          "say": "ಸದನದ ಸದಸ್ಯ ಬಲವನ್ನು ಶೇಕಡಾ ಐವತ್ತರಷ್ಟು ಹೆಚ್ಚಿಸಿ, ಮಹಿಳೆಯರಿಗೆ ಶೇಕಡಾ ಮೂವತ್ತಮೂರರಷ್ಟು ಮೀಸಲಾತಿ ನೀಡುವುದು ಈ ಮಸೂದೆಗಳ ಉದ್ದೇಶ.",
+          "caption": "The bills aim to raise the House's strength by 50% and give women 33% reservation.",
+          "visual": {
+            "scene": "stat",
+            "value": 33,
+            "suffix": "%",
+            "label": "seats reserved for women",
+            "icon": "people",
+            "kick": "+50% SEATS · 33% FOR WOMEN"
+          }
+        },
+        {
+          "say": "ಮುನ್ನೂರ ಎಪ್ಪತ್ತೊಂದು ಸಂಸದರ ಬೆಂಬಲ ಇದೆ ಎಂದು ಸರ್ಕಾರ ಹೇಳಿದರೆ, ವಿರೋಧ ಪಕ್ಷಗಳು ಸರ್ಕಾರದ ಉದ್ದೇಶವನ್ನು ಪ್ರಶ್ನಿಸಿವೆ. ನಾಳೆ ಮತದಾನ ನಡೆಯುವ ನಿರೀಕ್ಷೆ ಇದೆ.",
+          "caption": "The government says it has the support of 371 MPs, while the Opposition questions its intent. A vote is expected tomorrow.",
+          "visuals": [
+            {
+              "scene": "debate",
+              "left": "Govt",
+              "left_quote": "371 MPs are with us",
+              "right": "Opposition",
+              "right_quote": "We question the intent",
+              "kick": "GOVT vs OPPOSITION"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "1",
+              "event": "Lok Sabha vote",
+              "kick": "VOTE EXPECTED TOMORROW"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Federal – Delimitation LIVE, 30 Nov 2026",
+          "url": "https://thefederal.com/the-federal-focus/government-eyes-371-votes-delimitation-bill-womens-reservation-264482"
+        },
+        {
+          "name": "Dainik Jagran English – Parliament special session, 30 Nov 2026",
+          "url": "https://english.dainikjagranmpcg.com/top-stories/parliament-session-delimitation-and-womens-reservation-bills/article-47515"
+        },
+        {
+          "name": "The Tribune – Parliament special session LIVE",
+          "url": "https://www.tribuneindia.com/india/parliament-special-session-live-ready-for-long-debate-hope-proceedings-remain-peaceful-says-rijiju"
+        },
+        {
+          "name": "IndToday – Lok Sabha begins debate",
+          "url": "https://indtoday.com/lok-sabha-begins-debate-on-delimitation-and-womens-bills/"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "ASHA workers end 13-day protest after ₹2,000 hike",
+      "narration": [
+        {
+          "say": "ರಾಜ್ಯದ ಆಶಾ ಕಾರ್ಯಕರ್ತೆಯರು ಹದಿಮೂರು ದಿನಗಳ ಪ್ರತಿಭಟನೆಯನ್ನು ಹಿಂತೆಗೆದುಕೊಂಡಿದ್ದಾರೆ.",
+          "caption": "Karnataka's ASHA workers have called off their 13-day protest.",
+          "visual": {
+            "scene": "health",
+            "kick": "ASHA PROTEST CALLED OFF"
+          }
+        },
+        {
+          "say": "ರಾಜ್ಯ ಸರ್ಕಾರ ಅವರ ಮಾಸಿಕ ಗೌರವಧನವನ್ನು ಎರಡು ಸಾವಿರ ರೂಪಾಯಿ ಹೆಚ್ಚಿಸುವುದಾಗಿ ಭರವಸೆ ನೀಡಿದೆ.",
+          "caption": "The state government has assured a ₹2,000 rise in their monthly honorarium.",
+          "visual": {
+            "scene": "stat",
+            "from": 5000,
+            "value": 7000,
+            "prefix": "₹",
+            "label": "state's monthly share",
+            "icon": "rupee",
+            "bars": [
+              5000,
+              7000
+            ],
+            "kick": "+₹2,000 A MONTH"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Oneindia – Karnataka ASHA workers call off 13-day protest, 30 Nov 2026",
+          "url": "https://www.oneindia.com/bengaluru/karnataka-asha-workers-call-off-13-day-protest-after-2-000-monthly-hike-assurance-8274389.html"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex jumps 1,682 points to 85,021",
+      "narration": [
+        {
+          "say": "ಷೇರು ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ಇಂದು ಭರ್ಜರಿ ಏರಿಕೆ ಕಂಡುಬಂದಿದೆ.",
+          "caption": "The stock market saw a big rally today.",
+          "visual": {
+            "scene": "market",
+            "direction": "up",
+            "index": "SENSEX",
+            "value": "85,021",
+            "change": "+1,682 pts",
+            "kick": "BIG RALLY ON DALAL STREET"
+          }
+        },
+        {
+          "say": "ಬ್ಯಾಂಕ್ ಮತ್ತು ಐಟಿ ಷೇರುಗಳ ನೇತೃತ್ವದಲ್ಲಿ ಸೆನ್ಸೆಕ್ಸ್ ಒಂದು ಸಾವಿರದ ಆರುನೂರ ಎಂಬತ್ತೆರಡು ಅಂಶ ಏರಿ, ಎಂಬತ್ತೈದು ಸಾವಿರದ ಇಪ್ಪತ್ತೊಂದರಲ್ಲಿ ಮುಕ್ತಾಯವಾಯಿತು.",
+          "caption": "Led by bank and IT shares, Sensex rose 1,682 points to close at 85,021.",
+          "visuals": [
+            {
+              "scene": "tech",
+              "kick": "BANKS & IT LEAD"
+            },
+            {
+              "scene": "stat",
+              "from": 83339,
+              "value": 85021,
+              "label": "Sensex close",
+              "icon": "up",
+              "kick": "SENSEX +2.02%"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Hawk (IANS) – Sensex and Nifty on 30 November 2026",
+          "url": "https://www.thehawk.in/share-market-today/2026-11-30"
+        },
+        {
+          "name": "Business Standard – Stock Market Close, 30 Nov 2026",
+          "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+        },
+        {
+          "name": "Finology Ticker – Stock Market Today, 30 Nov 2026",
+          "url": "https://ticker.finology.in/discover/market-update/stock-market-today-30-november-2026"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Drought: Karnataka seeks 175 days of rural work",
+      "narration": [
+        {
+          "say": "ರಾಜ್ಯದ ಇನ್ನೂರ ಇಪ್ಪತ್ತಾರು ತಾಲ್ಲೂಕುಗಳು ಬರಪೀಡಿತವಾಗಿವೆ.",
+          "caption": "226 taluks in the state are drought-hit.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Karnataka",
+            "sublabel": "226 taluks in drought",
+            "kick": "KARNATAKA DROUGHT"
+          }
+        },
+        {
+          "say": "ಹೀಗಾಗಿ, ವಿಬಿ ಜಿ ರಾಮ್ ಜಿ ಯೋಜನೆಯಡಿ ಕೆಲಸದ ದಿನಗಳನ್ನು ನೂರ ಇಪ್ಪತ್ತೈದರಿಂದ ನೂರ ಎಪ್ಪತ್ತೈದಕ್ಕೆ ಹೆಚ್ಚಿಸುವಂತೆ ಸಚಿವ ಈಶ್ವರ ಖಂಡ್ರೆ ಕೇಂದ್ರಕ್ಕೆ ಪತ್ರ ಬರೆದಿದ್ದಾರೆ.",
+          "caption": "So, under the VB-G RAM G scheme, workdays should rise from 125 to 175, Minister Eshwar Khandre has written to the Centre.",
+          "visuals": [
+            {
+              "scene": "drought",
+              "kick": "DROUGHT IN 226 TALUKS"
+            },
+            {
+              "scene": "stat",
+              "from": 125,
+              "value": 175,
+              "label": "workdays per job card",
+              "icon": "people",
+              "bars": [
+                125,
+                175
+              ],
+              "kick": "125 → 175 DAYS"
+            }
+          ]
+        },
+        {
+          "say": "ಕೆಲಸ ಹುಡುಕಿ ಗ್ರಾಮೀಣ ಜನರು ವಲಸೆ ಹೋಗುವುದನ್ನು ತಡೆಯುವುದು ಇದರ ಉದ್ದೇಶ.",
+          "caption": "The aim is to stop rural people migrating in search of work.",
+          "visual": {
+            "scene": "farm",
+            "mood": "harvest",
+            "kick": "WORK IN THE VILLAGE"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle – Karnataka seeks 50 more days under VB-G RAM G",
+          "url": "https://www.deccanchronicle.com/southern-states/karnataka/drought-ktaka-minister-seek-50-additional-days-of-employment-under-vb-g-ram-g-2008228"
+        },
+        {
+          "name": "The Hans India – Khandre seeks 50 additional employment days",
+          "url": "https://www.thehansindia.com/news/cities/bengaluru/khandre-seeks-50-additional-employment-days-under-v-bg-ram-g-1146085"
+        },
+        {
+          "name": "ThePrint (PTI) – Karnataka asks Centre to raise job guarantee to 175 days",
+          "url": "https://theprint.in/india/karnataka-asks-centre-to-raise-vb-g-ram-g-job-guarantee-to-175-days-in-view-of-drought/3105212/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Sindarov beats Gukesh, leads World Chess final 3–2",
+      "narration": [
+        {
+          "say": "ವಿಶ್ವ ಚೆಸ್ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನ ಐದನೇ ಪಂದ್ಯದಲ್ಲಿ ಉಜ್ಬೇಕಿಸ್ತಾನದ ಜಾವೋಖಿರ್ ಸಿಂದರೋವ್, ಭಾರತದ ಗುಕೇಶ್ ಅವರನ್ನು ಸೋಲಿಸಿದ್ದಾರೆ.",
+          "caption": "In Game 5 of the World Chess Championship, Uzbekistan's Javokhir Sindarov defeated India's Gukesh.",
+          "visual": {
+            "scene": "sport",
+            "sport": "chess",
+            "kick": "GAME 5: SINDAROV BEATS GUKESH"
+          }
+        },
+        {
+          "say": "ಈ ಗೆಲುವಿನೊಂದಿಗೆ ಹದಿನಾಲ್ಕು ಪಂದ್ಯಗಳ ಸರಣಿಯಲ್ಲಿ ಸಿಂದರೋವ್ ಮೂರಕ್ಕೆ ಎರಡು ಅಂತರದ ಮುನ್ನಡೆ ಸಾಧಿಸಿದ್ದಾರೆ.",
+          "caption": "With this win, Sindarov leads the 14-game match 3–2.",
+          "visual": {
+            "scene": "stat",
+            "text": "3 – 2",
+            "label": "Sindarov leads the match",
+            "icon": "globe",
+            "kick": "14-GAME MATCH"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ESPN – Gukesh loses game 5 as Sindarov takes lead",
+          "url": "https://www.espn.com/chess/story/_/id/50630903/gukesh-sindarov-live-fide-world-chess-championship-2026-game-5-latest-updates"
+        },
+        {
+          "name": "myKhel – Sindarov beats Gukesh in Game 5",
+          "url": "https://www.mykhel.com/more-sports/javokhir-sindarov-beats-d-gukesh-in-game-5-to-take-lead-in-world-chess-championship-460429.html"
+        },
+        {
+          "name": "World Chess – Gukesh vs Sindarov guide",
+          "url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಸುದ್ದಿಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ನಮ್ಮ ಚಾನೆಲ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe for news like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Kannada Top 5 News | 30 Nov 2026 | Delimitation Debate, Sensex +1,682, ASHA Protest Ends #Shorts",
+    "description": "Today's top 5 Indian news stories, narrated in Kannada.\n\n1. Lok Sabha begins debate on the delimitation and 33% women's reservation bills; vote expected on Tuesday.\n2. Karnataka's ASHA workers end their 13-day protest after the state assures a ₹2,000 monthly hike.\n3. Sensex jumps 1,682 points to close at 85,021, led by bank and IT shares.\n4. With 226 taluks drought-hit, Karnataka asks the Centre to raise VB-G RAM G workdays from 125 to 175.\n5. Javokhir Sindarov beats Gukesh in Game 5 to lead the World Chess Championship 3–2.",
+    "tags": [
+      "delimitation bill",
+      "women's reservation",
+      "Lok Sabha",
+      "ASHA workers Karnataka",
+      "Sensex today",
+      "Nifty",
+      "Karnataka drought",
+      "VB-G RAM G",
+      "Gukesh",
+      "World Chess Championship"
+    ]
+  }
+}
