@@ -1,8 +1,8 @@
 {
   "id": "telugu-top5",
-  "display_name": "TELUGU TOP 5",
-  "brand_line": "DAILY NEWS IN TELUGU",
-  "logo_text": "T5",
+  "display_name": "STORYSPHERE",
+  "brand_line": "TELUGU",
+  "logo_text": "SS",
   "accent": "#E8202A",
   "niche": "Indian news, all categories (politics, economy & business, sports, tech, science, defence, weather, entertainment), with at least one Andhra Pradesh or Telangana story every day.",
   "research_brief": "Pick the 5 most important Indian stories of the last 24 hours. Mix categories (no more than 2 politics stories). Include at least one Andhra Pradesh or Telangana story. Prefer stories with a clear number or outcome that can be shown visually. Avoid crime, deaths, accidents with victims, and anything graphic. On contested political topics, give both the government and opposition position in one line each.",
@@ -72,14 +72,16 @@
   },
   "youtube": {
     "base_tags": [
-      "Telugu news",
-      "Telugu news today",
-      "తెలుగు వార్తలు",
-      "India news",
-      "Andhra Pradesh news",
-      "Telangana news",
+      "StorySphere Telugu",
+      "Telugu",
+      "Andhra Pradesh",
+      "Telangana",
+      "India today",
       "Shorts"
-    ]
+    ],
+    "category_id": "25",
+    "made_for_kids": false,
+    "is_ai_generated": true
   },
   "schedule": {
     "daily_time_ist": "07:00"
@@ -87,11 +89,12 @@
   "posting": {
     "via": "buffer",
     "buffer_channels": [
-      "YouTube: Telugu Top 5"
+      "StorySphere Telugu"
     ],
     "also_post_to": [],
     "storage_repo": "scovviofficial-star/scovvi",
     "storage_branch": "youtube-autopilot",
     "keep_days": 7
-  }
+  },
+  "youtube_display_name": "StorySphere Telugu"
 }

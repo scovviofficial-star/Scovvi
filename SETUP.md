@@ -1,7 +1,7 @@
 # One-time setup (about 5 minutes, only clicks)
 
-1. **YouTube channel** — youtube.com → profile picture → Settings → *Add or manage your channels* → **Create a channel** → name it *Telugu Top 5*.
-2. **Buffer** — sign up free at buffer.com → **Add channel → YouTube** → choose *Telugu Top 5* → Allow.
+1. **YouTube channel** — youtube.com → profile picture → Settings → *Add or manage your channels* → **Create a channel** → name it *StorySphere Telugu*.
+2. **Buffer** — sign up free at buffer.com → **Add channel → YouTube** → choose *StorySphere Telugu* → Allow.
    (Optional: also add Instagram / Facebook to post the same video as Reels.)
 3. **Connect Buffer to Claude** — use the Buffer card in the chat (or claude.ai → Settings → Connectors → Buffer → Connect).
 4. **Let Claude store videos in your GitHub repo** — open github.com/apps/claude/installations/select_target →

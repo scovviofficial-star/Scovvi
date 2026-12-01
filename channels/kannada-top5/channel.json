@@ -1,8 +1,8 @@
 {
   "id": "kannada-top5",
-  "display_name": "KANNADA TOP 5",
-  "brand_line": "DAILY NEWS IN KANNADA",
-  "logo_text": "K5",
+  "display_name": "STORYSPHERE",
+  "brand_line": "KANNADA",
+  "logo_text": "SS",
   "accent": "#E8202A",
   "niche": "Indian news, all categories (politics, economy & business, sports, tech, science, defence, weather, entertainment), with at least one Karnataka story every day (Bengaluru and North Karnataka welcome).",
   "research_brief": "Pick the 5 most important Indian stories of the last 24 hours. Mix categories (no more than 2 politics stories). Include at least one Karnataka story, ideally two. Prefer stories with a clear number or outcome that can be shown visually. Avoid crime, deaths, accidents with victims, and anything graphic. On contested political topics, give both the government and opposition position in one line each. Karnataka's Chief Minister is D K Shivakumar (since June 2026) - always verify names and posts from today's sources.",
@@ -72,14 +72,16 @@
   },
   "youtube": {
     "base_tags": [
-      "Kannada news",
-      "Kannada news today",
-      "ಕನ್ನಡ ಸುದ್ದಿ",
-      "Karnataka news",
-      "Bengaluru news",
-      "India news",
+      "StorySphere Kannada",
+      "Kannada",
+      "Karnataka",
+      "Bengaluru",
+      "India today",
       "Shorts"
-    ]
+    ],
+    "category_id": "25",
+    "made_for_kids": false,
+    "is_ai_generated": true
   },
   "schedule": {
     "daily_time_ist": "07:00"
@@ -87,11 +89,12 @@
   "posting": {
     "via": "buffer",
     "buffer_channels": [
-      "YouTube: Kannada Top 5"
+      "StorySphere Kannada"
     ],
     "also_post_to": [],
     "storage_repo": "scovviofficial-star/scovvi",
     "storage_branch": "youtube-autopilot",
     "keep_days": 7
-  }
+  },
+  "youtube_display_name": "StorySphere Kannada"
 }

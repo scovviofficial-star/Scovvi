@@ -5,55 +5,62 @@
   "intro": {
     "narration": [
       {
-        "say": "ನಮಸ್ಕಾರ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ಸುದ್ದಿಗಳು ಇಲ್ಲಿವೆ.",
-        "caption": "Hello! Here are today's top 5 stories."
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
       }
     ]
   },
   "stories": [
     {
       "category": "national",
-      "headline": "Lok Sabha to vote today on 850-seat delimitation bill",
+      "headline": "Lok Sabha passes delimitation bill, 363–166",
       "narration": [
         {
-          "say": "ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ಮಸೂದೆಗಳ ಮೇಲೆ ಲೋಕಸಭೆಯಲ್ಲಿ ಇಂದು ಸಂಜೆ ನಾಲ್ಕು ಗಂಟೆಗೆ ಮತದಾನ ನಿಗದಿಯಾಗಿದೆ.",
-          "caption": "On the delimitation bills, the Lok Sabha vote is scheduled for 4 pm today.",
+          "say": "ಮಹಿಳಾ ಮೀಸಲಾತಿಗೆ ಸಂಬಂಧಿಸಿದ ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ಮಸೂದೆಯನ್ನು ಲೋಕಸಭೆ ಇಂದು ಅಂಗೀಕರಿಸಿದೆ.",
+          "caption": "The Lok Sabha today passed the delimitation bill linked to women's reservation.",
           "visual": {
-            "scene": "calendar",
-            "month": "December",
-            "day": "1",
-            "event": "Lok Sabha vote · 4 PM",
-            "kick": "DELIMITATION VOTE TODAY"
+            "scene": "election",
+            "value": 363,
+            "suffix": "",
+            "label": "MPs voted in favour",
+            "kick": "DELIMITATION BILL PASSED"
           }
         },
         {
-          "say": "ಲೋಕಸಭೆಯ ಗರಿಷ್ಠ ಸದಸ್ಯ ಬಲವನ್ನು ಎಂಟು ನೂರ ಐವತ್ತಕ್ಕೆ ಏರಿಸುವ ಪ್ರಸ್ತಾವ ಈ ಮಸೂದೆಯಲ್ಲಿದೆ.",
-          "caption": "The bill proposes raising the Lok Sabha's maximum strength to 850.",
+          "say": "ಮಸೂದೆಯ ಪರವಾಗಿ ಮುನ್ನೂರ ಅರವತ್ತಮೂರು, ವಿರುದ್ಧವಾಗಿ ನೂರ ಅರವತ್ತಾರು ಮತಗಳು ಬಿದ್ದವು.",
+          "caption": "363 votes were cast in favour of the bill and 166 against.",
+          "visual": {
+            "scene": "stat",
+            "text": "363 – 166",
+            "label": "votes for vs against",
+            "icon": "people",
+            "kick": "TWO-THIRDS MAJORITY"
+          }
+        },
+        {
+          "say": "ಈ ಮಸೂದೆಗಳು ಲೋಕಸಭೆಯ ಗರಿಷ್ಠ ಸದಸ್ಯ ಬಲವನ್ನು ಎಂಟು ನೂರ ಐವತ್ತಕ್ಕೆ ಏರಿಸುವ ಗುರಿ ಹೊಂದಿವೆ.",
+          "caption": "The bills aim to raise the Lok Sabha's maximum strength to 850.",
           "visual": {
             "scene": "parliament",
-            "from": 0,
+            "from": 543,
             "to": 850,
-            "label": "proposed maximum Lok Sabha strength",
+            "label": "maximum Lok Sabha strength",
             "kick": "UP TO 850 MPs"
-          }
-        },
-        {
-          "say": "ಮಸೂದೆಯಲ್ಲಿ ಅಸಾಂವಿಧಾನಿಕವಾದದ್ದು ಏನೂ ಇಲ್ಲ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದರೆ, ಶೇಕಡಾ ಐವತ್ತು ಏರಿಕೆ ಮನಬಂದಂತಿದೆ ಎಂದು ಕಾಂಗ್ರೆಸ್ ಹೇಳಿದೆ.",
-          "caption": "Amit Shah said nothing in the bill is unconstitutional, while Congress said the 50% increase is random.",
-          "visual": {
-            "scene": "debate",
-            "left": "Amit Shah",
-            "left_quote": "Nothing unconstitutional in it",
-            "right": "Congress",
-            "right_quote": "The 50% seat hike is random",
-            "kick": "GOVT vs OPPOSITION"
           }
         }
       ],
       "sources": [
         {
-          "name": "Mint via MENAFN – Amit Shah counters Opposition on 50% seat increase, 30 Nov 2026",
-          "url": "https://menafn.com/1112040118/Lok-Sabha-Delimitation-Bill-Amit-Shah-Counters-Opposition-Asks-Why-Questioning-50-Seat-Increase-Now"
+          "name": "Daily Excelsior – Lok Sabha passes Delimitation (Second) Bill, 2026 with 363 votes",
+          "url": "https://www.dailyexcelsior.com/constitution-132nd-amendment-bill-passed-with-363-votes-166-mps-voted-against-it"
+        },
+        {
+          "name": "Business Today – Delimitation Bill passed in Lok Sabha, 363 for, 166 against",
+          "url": "https://www.businesstoday.in/india/story/delimitation-bill-passed-in-lok-sabha-with-363-votes-in-favour-166-mps-vote-in-against-570585-2026-12-01"
+        },
+        {
+          "name": "The South First – 363 ayes, 166 noes: Lok Sabha passes Delimitation Bill",
+          "url": "https://thesouthfirst.com/beyond-south/delimitation-bill-debate-live-today-is-test-of-courage-says-rahul-gandhi-ahead-of-crucial-vote/"
         }
       ]
     },
@@ -259,21 +266,20 @@
   "outro": {
     "narration": [
       {
-        "say": "ಇಂತಹ ಸುದ್ದಿಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ನಮ್ಮ ಚಾನೆಲ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
-        "caption": "Subscribe for news like this every day."
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
       }
     ]
   },
   "youtube": {
-    "title": "Kannada Top 5 News | 1 Dec 2026 | Delimitation Vote, GDP 7.9%, Melukote Jewels #Shorts",
-    "description": "Today's top 5 Indian news stories, narrated in Kannada.\n\n1. The Lok Sabha vote on the delimitation bills, which propose raising the House's maximum strength to 850, is scheduled for 4 pm today. Amit Shah says nothing in the bill is unconstitutional; Congress says the 50% increase is random.\n2. Jewellery reported missing nearly ten years ago is found in three boxes in the strong room of Melukote's Cheluvanarayanaswamy temple in Mandya.\n3. India's GDP grows 7.9% in the July–September quarter, up from 7.8%, with manufacturing at 9.3%; PM Modi calls India a global bright spot, Congress points to price rise.\n4. Luxury cruise ship Silver Muse opens the 2026-27 cruise season at New Mangalore Port with 375 passengers and 417 crew.\n5. Javokhir Sindarov beats D Gukesh in Game 6 to lead the 14-game World Chess Championship 4–2.",
+    "title": "StorySphere Kannada | Top 5 Today · 1 Dec 2026 | Delimitation Bill Passed, GDP 7.9% #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. The Lok Sabha passes the Delimitation (Second) Bill, 2026 by 363 votes to 166; the package of bills aims to raise the House's maximum strength to 850.\n2. Jewellery reported missing nearly ten years ago is found in three boxes in the strong room of Melukote's Cheluvanarayanaswamy temple in Mandya.\n3. India's GDP grows 7.9% in the July–September quarter, up from 7.8%, with manufacturing at 9.3%; PM Modi calls India a global bright spot, Congress points to price rise.\n4. Luxury cruise ship Silver Muse opens the 2026-27 cruise season at New Mangalore Port with 375 passengers and 417 crew.\n5. Javokhir Sindarov beats D Gukesh in Game 6 to lead the 14-game World Chess Championship 4–2.",
     "tags": [
       "delimitation bill",
       "Lok Sabha vote",
       "India GDP",
       "GDP 7.9%",
       "Melukote temple",
-      "Mandya news",
       "Mangaluru cruise",
       "New Mangalore Port",
       "Gukesh",

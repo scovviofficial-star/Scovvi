@@ -59,7 +59,7 @@ const H = {
     return lt => cs.forEach(o => { const tt = lt - o.t; if (tt < 0) { o.c.style.opacity = 0; return; } o.c.style.opacity = 1; let y = -80 + 1300 * tt * tt; const land = Math.sqrt((o.rest + 80) / 1300);
       if (tt > land) { const tb = tt - land; y = o.rest - Math.abs(Math.sin(tb * 9)) * 50 * Math.exp(-tb * 6); } o.c.setAttribute('transform', `translate(${o.x} ${y}) rotate(${o.rot + Math.min(tt, land) * 60})`); }); },
   // big number panel; v: {value|to, from, prefix, suffix, label, decimals}
-  counter(g, y, v, col = '#FFD23F', t0 = .5, d = 1.8, size = 120) { const p = el('g', {}, g); el('rect', {x: 120, y, width: 840, height: size + 110, rx: 34, fill: 'rgba(8,12,30,.62)'}, p);
+  counter(g, y, v, col = '#FFD23F', t0 = .5, d = 1.8, size = 120) { const bd = window.__BEAT_DUR__ || 99; t0 = Math.min(t0, Math.max(.2, bd * .15)); d = Math.max(.5, Math.min(d, bd - t0 - 1.0)); const p = el('g', {}, g); el('rect', {x: 120, y, width: 840, height: size + 110, rx: 34, fill: 'rgba(8,12,30,.62)'}, p);
     const num = txt(p, 540, y + size + 10, '', {'font-family': 'InterTight', 'font-weight': 900, 'font-size': size, fill: col}); const lab = txt(p, 540, y + size + 70, (v.label || '').toUpperCase(), {'font-size': 34, 'letter-spacing': 5});
     const to = Number(v.to ?? v.value ?? 0), from = Number(v.from ?? 0), dec = v.decimals || (String(v.to ?? v.value ?? '').includes('.') ? String(v.to ?? v.value).split('.')[1].length : 0);
     return lt => { p.style.opacity = clamp((lt - t0 + .2) / .3); p.setAttribute('transform', `translate(0 ${(1 - eOut((lt - t0 + .2) / .5)) * 30})`);

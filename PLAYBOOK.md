@@ -8,7 +8,11 @@ Today's date = the current date in Asia/Kolkata (IST). `CH` = the channel id you
 scripts/setup.sh CH
 ```
 Read `channels/CH/channel.json`: niche, research_brief, voice language, categories, stories_per_episode.
-If the Buffer channel already has a post for today's episode, stop: today is done.
+If the Buffer channel already has a post created today (list posts for that channel, created since 00:00 IST), stop: today is done.
+
+**Branding.** The channels are **StorySphere Telugu** and **StorySphere Kannada** (logo "SS"). They are story channels, not
+news brands: never call the channel or the video "news" (no "News" in titles, descriptions, tags, intro or outro). The stories
+themselves are today's events from India, told as short visual stories.
 
 ## 1. Research (about 10–15 searches)
 - Use WebSearch in **extended** mode with dated queries ("India news <Month D, YYYY>", "<state> news <date>", "India sports <date>",
@@ -23,6 +27,8 @@ If the Buffer channel already has a post for today's episode, stop: today is don
 The video is **visual storytelling**: every sentence is acted out by an animated scene. Copy the structure of the most
 recent episode in `channels/CH/episodes/` (it shows every field). Rules:
 - `date_label`: e.g. `MON · 30 NOV 2026` (English, caps).
+- `intro` / `outro`: copy them from the most recent episode of this channel (they carry the StorySphere welcome and
+  "Subscribe to StorySphere for stories like this every day."). Don't change their wording.
 - Per story: `category` (a key of channel.json categories), `headline` (English, ≤ 60 chars; used in the description),
   `narration`, `sources` (name + url of pages you fetched today).
 - `narration`: 2–3 sentences per story. Each item:
@@ -39,8 +45,11 @@ recent episode in `channels/CH/episodes/` (it shows every field). Rules:
   two sides → `debate`, money → `money`, a number → `stat`, a match → `sport`, a win → `trophy`, …). Vary scenes; avoid the
   same scene twice in a row. Give the **first scene of every story a `kick`** (≤ 30 chars, caps, the story in a few words).
   Never put a real person's likeness in a scene — figures are generic; names appear only as text (`who`, labels).
-- `youtube.title` (English, ≤ 95 chars, ends with `#Shorts`), `youtube.description` (English numbered summary of the 5 stories),
-  `youtube.tags` (8–12 English tags for today's topics). Sources and the AI-voice note are added automatically.
+- `youtube.title` (English, ≤ 95 chars): `StorySphere Telugu | 1 Dec 2026 | <hook>, <hook> #Shorts` (use the channel's own name).
+  `youtube.description`: first line `Today's top 5 stories from India, told in <Language>.`, then a numbered summary of the 5 stories.
+  `youtube.tags`: 8–12 English tags for today's topics. Sources and the AI-voice note are added automatically.
+- If a story is about something scheduled for later today (a vote, a match), say it is scheduled; if it has already
+  happened when you write, report the result.
 - Then: `python3 scripts/validate_episode.py channels/CH channels/CH/episodes/<today>` and fix anything it reports.
 
 ## 3. Make the video
@@ -57,13 +66,17 @@ Re-read each `caption` and `fact` against the fetched pages. Remove or fix anyth
 ## 5. Publish (Buffer)
 ```
 git add channels/CH/episodes/<today>/episode.json && git commit -m "CH <today>" && git push origin HEAD:youtube-autopilot
-scripts/publish.sh CH <today>        # prints the public video URL (must say HTTP 200)
+scripts/publish.sh CH <today>        # pushes the video to branch media/CH and prints its public URL (must say HTTP 200 or 206)
 ```
-Then post with the **Buffer** connector tools (load them with ToolSearch "buffer" if they are deferred):
-1. List Buffer channels and pick the one(s) named in `channel.json → posting.buffer_channels` (the YouTube channel; plus any in `also_post_to`).
-2. Create a post that is **shared now** (not queued) with: the video URL from `video_url.txt`;
-   YouTube title = `metadata.json → title`; text/description = `metadata.json → description`. If the tool has a tags field, pass `metadata.json → tags`.
-3. Read the post back and confirm its status is sent/published (or scheduled within minutes). If Buffer rejects the video URL, wait 2 minutes and retry once.
+(GitHub releases can't be created from Claude cloud sessions; publish.sh uses a media branch instead. If the push fails,
+say so in the report.) Then post with the **Buffer** connector tools (load them with ToolSearch "buffer" if deferred):
+1. `get_account` → organization; `list_channels` → the YouTube channel whose name matches `channel.json → posting.buffer_channels`.
+2. `create_post` with: `channelId`, `schedulingType: "automatic"`, `mode: "shareNow"`, `text` = `metadata.json → description`,
+   `assets: [{"video": {"url": <video_url.txt>}}]`, and
+   `metadata.youtube = {type: "short", title: metadata.json → title, categoryId: channel.json → youtube.category_id,
+   privacy: "public", madeForKids: false, isAiGenerated: true, notifySubscribers: true}`.
+3. Wait about 2 minutes, then `get_post` and confirm `status` is `sent` with no `error`; the YouTube link is `externalLink`.
+   If Buffer rejects the video URL, wait 2 minutes and retry once.
 Never commit mp4/wav files (they are git-ignored). Never post anything except the episode you just made and checked.
 
 ## 6. Report

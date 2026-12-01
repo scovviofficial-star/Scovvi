@@ -24,8 +24,8 @@ Scheduled Claude run (cloud, daily)                      GitHub release         
 ## Channels
 | id | language | schedule |
 |---|---|---|
-| `telugu-top5` | Telugu voice, English text | daily ~6:21 AM IST |
-| `kannada-top5` | Kannada voice, English text | daily ~6:33 AM IST |
+| `telugu-top5` | StorySphere Telugu — Telugu voice, English text | daily ~6:21 AM IST |
+| `kannada-top5` | StorySphere Kannada — Kannada voice, English text | daily ~6:33 AM IST |
 
 ## Add a new channel
 1. Copy `channels/telugu-top5` to `channels/<new-id>` and delete its `episodes/` folder contents except one example.

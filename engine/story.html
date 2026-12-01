@@ -37,7 +37,7 @@ DEFS = document.getElementById('defs');
 const V = document.getElementById('v');
 document.getElementById('logo').textContent = P.channel.logo; document.getElementById('brand').textContent = P.channel.brand;
 const prog = document.getElementById('prog'); prog.innerHTML = P.stories.map((_, i) => `<div><span id="pg${i}"></span></div>`).join('');
-const beats = P.beats.map(b => { const g = el('g', {}, V); let upd; try { upd = (SCENES[b.scene] || SCENES.stat)(g, b); } catch (e) { console.error(b.scene, e); g.innerHTML = ''; upd = SCENES.stat(g, Object.assign({}, b, {text: '', label: ''})); } return {b, g, upd}; });
+const beats = P.beats.map(b => { const g = el('g', {}, V); window.__BEAT_DUR__ = b.dur || 99; let upd; try { upd = (SCENES[b.scene] || SCENES.stat)(g, b); } catch (e) { console.error(b.scene, e); g.innerHTML = ''; upd = SCENES.stat(g, Object.assign({}, b, {text: '', label: ''})); } return {b, g, upd}; });
 const capEl = document.getElementById('cap'), kick = document.getElementById('kick'), chip = document.getElementById('chip'), ctr = document.getElementById('ctr');
 window.renderAt = function (t) {
   beats.forEach(({b, g, upd}, i) => {

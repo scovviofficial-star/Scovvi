@@ -1,0 +1,321 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-01",
+  "date_label": "TUE · 1 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "Lok Sabha passes delimitation bill, 363–166",
+      "narration": [
+        {
+          "say": "మహిళా రిజర్వేషన్ కు సంబంధించిన నియోజకవర్గాల పునర్విభజన బిల్లును లోక్ సభ ఇవాళ ఆమోదించింది.",
+          "caption": "The Lok Sabha today passed the delimitation bill linked to women's reservation.",
+          "visual": {
+            "scene": "election",
+            "value": 363,
+            "suffix": "",
+            "label": "MPs voted in favour",
+            "kick": "DELIMITATION BILL PASSED"
+          }
+        },
+        {
+          "say": "బిల్లుకు అనుకూలంగా మూడు వందల అరవై మూడు, వ్యతిరేకంగా నూట అరవై ఆరు ఓట్లు పడ్డాయి.",
+          "caption": "363 votes were cast in favour of the bill and 166 against.",
+          "visual": {
+            "scene": "stat",
+            "text": "363 – 166",
+            "label": "votes for vs against",
+            "icon": "people",
+            "kick": "TWO-THIRDS MAJORITY"
+          }
+        },
+        {
+          "say": "ఈ బిల్లులు లోక్ సభ గరిష్ఠ సభ్యుల సంఖ్యను ఎనిమిది వందల యాభైకి పెంచాలని లక్ష్యంగా పెట్టుకున్నాయి.",
+          "caption": "The bills aim to raise the Lok Sabha's maximum strength to 850.",
+          "visual": {
+            "scene": "parliament",
+            "from": 543,
+            "to": 850,
+            "label": "maximum Lok Sabha strength",
+            "kick": "UP TO 850 MPs"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daily Excelsior – Lok Sabha passes Delimitation (Second) Bill, 2026 with 363 votes",
+          "url": "https://www.dailyexcelsior.com/constitution-132nd-amendment-bill-passed-with-363-votes-166-mps-voted-against-it"
+        },
+        {
+          "name": "Business Today – Delimitation Bill passed in Lok Sabha, 363 for, 166 against",
+          "url": "https://www.businesstoday.in/india/story/delimitation-bill-passed-in-lok-sabha-with-363-votes-in-favour-166-mps-vote-in-against-570585-2026-12-01"
+        },
+        {
+          "name": "The South First – 363 ayes, 166 noes: Lok Sabha passes Delimitation Bill",
+          "url": "https://thesouthfirst.com/beyond-south/delimitation-bill-debate-live-today-is-test-of-courage-says-rahul-gandhi-ahead-of-crucial-vote/"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "NDA wins all 4 corporations in AP civic polls",
+      "narration": [
+        {
+          "say": "ఆంధ్రప్రదేశ్ మున్సిపల్ ఎన్నికల రెండో విడతలో నాలుగు కార్పొరేషన్లనూ ఎన్డీఏ కూటమి గెలుచుకుంది.",
+          "caption": "In the second phase of Andhra Pradesh's municipal elections, the NDA alliance won all four corporations.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Andhra Pradesh",
+              "sublabel": "Municipal polls · phase 2",
+              "kick": "NDA WINS ALL 4 CORPORATIONS"
+            },
+            {
+              "scene": "election",
+              "value": 4,
+              "suffix": " / 4",
+              "label": "corporations won by the NDA",
+              "kick": "4 OUT OF 4"
+            }
+          ]
+        },
+        {
+          "say": "శ్రీకాకుళం, కాకినాడ, మంగళగిరి తాడేపల్లి, రాజమహేంద్రవరం మేయర్ పదవులు కూటమి పార్టీలకే దక్కాయి.",
+          "caption": "The mayor posts of Srikakulam, Kakinada, Mangalagiri–Tadepalli and Rajamahendravaram went to alliance parties.",
+          "visual": {
+            "scene": "city",
+            "label": "Srikakulam · Kakinada · Mangalagiri–Tadepalli · Rajamahendravaram",
+            "kick": "4 NEW MAYORS"
+          }
+        },
+        {
+          "say": "పందొమ్మిది మున్సిపాలిటీల్లో పదిహేడు కూటమికి దక్కగా, వైఎస్సార్సీపీ రెండు గెలుచుకుంది.",
+          "caption": "Of 19 municipalities, the alliance won 17, while the YSRCP won 2.",
+          "visual": {
+            "scene": "stat",
+            "value": 17,
+            "label": "of 19 municipalities · YSRCP 2, NDA 17",
+            "icon": "home",
+            "bars": [
+              2,
+              17
+            ],
+            "kick": "17 OF 19 MUNICIPALITIES"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Hans India – NDA sweeps all four municipal corporations, 1 Dec 2026",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/nda-sweeps-all-four-municipal-corporations-1147306"
+        },
+        {
+          "name": "India TV – AP municipal election results, phase 2, 30 Nov 2026",
+          "url": "https://www.indiatvnews.com/news/india/andhra-pradesh-municipal-election-results-live-updates-counting-begins-at-8-am-for-23-pending-urban-local-bodies-2026-11-30-1060702"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "India's GDP grows 7.9% in July–September quarter",
+      "narration": [
+        {
+          "say": "జులై నుంచి సెప్టెంబర్ త్రైమాసికంలో భారత ఆర్థిక వ్యవస్థ ఏడు పాయింట్ తొమ్మిది శాతం వృద్ధి సాధించింది.",
+          "caption": "In the July–September quarter, India's economy grew 7.9%.",
+          "visual": {
+            "scene": "stat",
+            "value": 7.9,
+            "decimals": 1,
+            "suffix": "%",
+            "label": "GDP growth · 7.8% last quarter",
+            "icon": "up",
+            "kick": "GDP GROWS 7.9%"
+          }
+        },
+        {
+          "say": "తయారీ రంగం తొమ్మిది పాయింట్ మూడు శాతం పెరిగింది.",
+          "caption": "Manufacturing grew 9.3%.",
+          "visual": {
+            "scene": "factory",
+            "value": 9.3,
+            "prefix": "",
+            "suffix": "%",
+            "label": "manufacturing growth",
+            "kick": "MANUFACTURING +9.3%"
+          }
+        },
+        {
+          "say": "ప్రపంచంలో భారత్ ఒక వెలుగు అని ప్రధాని మోదీ అనగా, ధరల పెరుగుదల, ఉద్యోగాల కొరతను కాంగ్రెస్ ప్రస్తావించింది.",
+          "caption": "PM Modi said India remains a global bright spot, while Congress pointed to rising prices and a lack of jobs.",
+          "visual": {
+            "scene": "debate",
+            "left": "PM Modi",
+            "left_quote": "India a global bright spot",
+            "right": "Congress",
+            "right_quote": "Prices rising, jobs lacking",
+            "kick": "TWO VIEWS ON GROWTH"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "IBTimes India – India's GDP grows 7.9% in Q2 FY27, 30 Nov 2026",
+          "url": "https://www.ibtimes.co.in/indias-gdp-grows-7-9-q2-fy27-fm-nirmala-sitharaman-says-economy-growing-despite-global-908815"
+        },
+        {
+          "name": "NationPress – GDP grows 7.9%; Congress flags price rise, 30 Nov 2026",
+          "url": "https://www.nationpress.com/all/gdp-grows-79percent-congress-flags-price-rise"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Telangana releases its 2027 holiday list",
+      "narration": [
+        {
+          "say": "రెండు వేల ఇరవై ఏడు సంవత్సరానికి సెలవుల జాబితాను తెలంగాణ ప్రభుత్వం విడుదల చేసింది.",
+          "caption": "The Telangana government has released its holiday list for 2027.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "tg",
+              "label": "Telangana",
+              "sublabel": "Holiday list 2027",
+              "kick": "2027 HOLIDAY LIST"
+            },
+            {
+              "scene": "calendar",
+              "month": "2027",
+              "day": "JAN",
+              "event": "Holiday list out",
+              "kick": "2027 HOLIDAY LIST"
+            }
+          ]
+        },
+        {
+          "say": "జనవరి పద్నాలుగున భోగి, పదిహేనున సంక్రాంతి సెలవులు ఉంటాయి.",
+          "caption": "Bhogi falls on January 14 and Sankranti on January 15.",
+          "visual": {
+            "scene": "calendar",
+            "month": "January",
+            "day": "15",
+            "event": "Sankranti",
+            "decor": "kites",
+            "kick": "SANKRANTI: 15 JAN"
+          }
+        },
+        {
+          "say": "ఉద్యోగులు ఇరవై ఐదు ఐచ్ఛిక సెలవుల్లో ఐదు వరకు వాడుకోవచ్చు.",
+          "caption": "Employees can take up to 5 of the 25 optional holidays.",
+          "visual": {
+            "scene": "stat",
+            "value": 25,
+            "label": "optional holidays · up to 5 can be taken",
+            "icon": "people",
+            "kick": "UP TO 5 OPTIONAL"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today – Government holiday list for 2027, 30 Nov 2026",
+          "url": "https://telanganatoday.com/here-is-the-government-holiday-list-for-2027"
+        },
+        {
+          "name": "The Hans India – Telangana announces 2027 holiday list",
+          "url": "https://www.thehansindia.com/telangana/telangana-announces-2027-holiday-list-1147426"
+        },
+        {
+          "name": "Deccan Chronicle – Telangana notifies 2027 general, optional holidays",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-govt-releases-general-and-optional-holiday-calendar-for-2027-2009441"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Sindarov beats Gukesh again, leads World Chess final 4–2",
+      "narration": [
+        {
+          "say": "ప్రపంచ చెస్ ఛాంపియన్ షిప్ ఆరో గేమ్ లోనూ సిందరోవ్, భారత ఆటగాడు గుకేశ్ ను ఓడించారు.",
+          "caption": "In Game 6 of the World Chess Championship too, Sindarov defeated India's Gukesh.",
+          "visual": {
+            "scene": "sport",
+            "sport": "chess",
+            "kick": "GAME 6: SINDAROV WINS AGAIN"
+          }
+        },
+        {
+          "say": "సమయ ఒత్తిడిలో ఉన్న గుకేశ్ ఇరవై ఐదో ఎత్తులో ఓటమిని అంగీకరించారు.",
+          "caption": "Under time pressure, Gukesh resigned on move 25.",
+          "visual": {
+            "scene": "stat",
+            "text": "MOVE 25",
+            "label": "Gukesh resigns under time pressure",
+            "icon": "down",
+            "kick": "TIME PRESSURE"
+          }
+        },
+        {
+          "say": "పద్నాలుగు గేమ్ ల ఈ మ్యాచ్ లో సిందరోవ్ ఇప్పుడు నాలుగు రెండు తేడాతో ముందంజలో ఉన్నారు.",
+          "caption": "Sindarov now leads the 14-game match 4–2.",
+          "visual": {
+            "scene": "trophy",
+            "big": "4–2",
+            "label": "Sindarov leads the match",
+            "kick": "14-GAME MATCH"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune (ANI) – Sindarov takes commanding 4-2 lead, 1 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/chess-match/world-chess-championship-sindarov-strikes-again-takes-commanding-4-2-lead-as-gukesh-crumbles-under-time-pressure"
+        },
+        {
+          "name": "NationPress – Sindarov beats Gukesh in Game 6, leads 4-2, 30 Nov 2026",
+          "url": "https://www.nationpress.com/sports/sindarov-stuns-gukesh-leads-4-2-in-geneva"
+        },
+        {
+          "name": "Asianet Newsable (ANI) – Sindarov defeats Gukesh to take 4-2 lead, 1 Dec 2026",
+          "url": "https://newsable.asianetnews.com/sports/javokhir-sindarov-defeats-d-gukesh-to-take-4-2-lead-in-chess-match-articleshow-i3sphdr"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 1 Dec 2026 | Delimitation Bill Passed, NDA Sweeps AP Civic Polls #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. The Lok Sabha passes the Delimitation (Second) Bill, 2026 by 363 votes to 166; the package of bills aims to raise the House's maximum strength to 850.\n2. In phase 2 of Andhra Pradesh's municipal polls, the NDA wins all four corporations (Srikakulam, Kakinada, Mangalagiri–Tadepalli, Rajamahendravaram) and 17 of 19 municipalities; the YSRCP wins 2.\n3. India's GDP grows 7.9% in the July–September quarter, with manufacturing at 9.3%; PM Modi calls India a global bright spot, Congress points to price rise and jobs.\n4. Telangana releases its 2027 holiday list: Bhogi on 14 Jan, Sankranti on 15 Jan, and up to 5 of 25 optional holidays for employees.\n5. Javokhir Sindarov beats D Gukesh in Game 6 to lead the 14-game World Chess Championship 4–2.",
+    "tags": [
+      "delimitation bill",
+      "Lok Sabha vote",
+      "AP municipal elections",
+      "NDA",
+      "TDP",
+      "Jana Sena",
+      "India GDP",
+      "GDP 7.9%",
+      "Telangana holidays 2027",
+      "Sankranti 2027",
+      "Gukesh",
+      "Sindarov",
+      "World Chess Championship"
+    ]
+  }
+}
