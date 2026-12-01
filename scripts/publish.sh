@@ -12,9 +12,9 @@ TAG="ytauto-$CH-$DATE"
 ASSET="$CH-$DATE.mp4"
 cp "$E/short.mp4" "/tmp/$ASSET"
 # REST only (gh release view/list/create use GraphQL, which Claude cloud sessions cannot reach)
-RID=$(gh api "repos/$REPO/releases/tags/$TAG" --jq .id 2>/dev/null || true)
+RID=$(gh api "repos/$REPO/releases/tags/$TAG" --jq .id 2>/dev/null) || RID=""
 if [ -z "$RID" ]; then
-  RID=$(gh api "repos/$REPO/releases" -f tag_name="$TAG" -f target_commitish="$BRANCH" -f make_latest=false \
+  RID=$(gh api "repos/$REPO/releases" -H "Content-Type: application/json" -f tag_name="$TAG" -f target_commitish="$BRANCH" -f make_latest=false \
     -f name="YouTube Short: $CH $DATE" -f body="Auto-generated video for YouTube (posted via Buffer). Safe to delete after $KEEP days." --jq .id)
 fi
 if ! gh api "repos/$REPO/releases/$RID/assets" --jq '.[].name' | grep -qx "$ASSET"; then
