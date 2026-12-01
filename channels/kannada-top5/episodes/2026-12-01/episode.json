@@ -1,0 +1,284 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-01",
+  "date_label": "TUE · 1 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ಸುದ್ದಿಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Hello! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "Lok Sabha to vote today on 850-seat delimitation bill",
+      "narration": [
+        {
+          "say": "ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ಮಸೂದೆಗಳ ಮೇಲೆ ಲೋಕಸಭೆಯಲ್ಲಿ ಇಂದು ಸಂಜೆ ನಾಲ್ಕು ಗಂಟೆಗೆ ಮತದಾನ ನಿಗದಿಯಾಗಿದೆ.",
+          "caption": "On the delimitation bills, the Lok Sabha vote is scheduled for 4 pm today.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "1",
+            "event": "Lok Sabha vote · 4 PM",
+            "kick": "DELIMITATION VOTE TODAY"
+          }
+        },
+        {
+          "say": "ಲೋಕಸಭೆಯ ಗರಿಷ್ಠ ಸದಸ್ಯ ಬಲವನ್ನು ಎಂಟು ನೂರ ಐವತ್ತಕ್ಕೆ ಏರಿಸುವ ಪ್ರಸ್ತಾವ ಈ ಮಸೂದೆಯಲ್ಲಿದೆ.",
+          "caption": "The bill proposes raising the Lok Sabha's maximum strength to 850.",
+          "visual": {
+            "scene": "parliament",
+            "from": 0,
+            "to": 850,
+            "label": "proposed maximum Lok Sabha strength",
+            "kick": "UP TO 850 MPs"
+          }
+        },
+        {
+          "say": "ಮಸೂದೆಯಲ್ಲಿ ಅಸಾಂವಿಧಾನಿಕವಾದದ್ದು ಏನೂ ಇಲ್ಲ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದರೆ, ಶೇಕಡಾ ಐವತ್ತು ಏರಿಕೆ ಮನಬಂದಂತಿದೆ ಎಂದು ಕಾಂಗ್ರೆಸ್ ಹೇಳಿದೆ.",
+          "caption": "Amit Shah said nothing in the bill is unconstitutional, while Congress said the 50% increase is random.",
+          "visual": {
+            "scene": "debate",
+            "left": "Amit Shah",
+            "left_quote": "Nothing unconstitutional in it",
+            "right": "Congress",
+            "right_quote": "The 50% seat hike is random",
+            "kick": "GOVT vs OPPOSITION"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Mint via MENAFN – Amit Shah counters Opposition on 50% seat increase, 30 Nov 2026",
+          "url": "https://menafn.com/1112040118/Lok-Sabha-Delimitation-Bill-Amit-Shah-Counters-Opposition-Asks-Why-Questioning-50-Seat-Increase-Now"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Melukote temple jewels missing for a decade found",
+      "narration": [
+        {
+          "say": "ಮಂಡ್ಯ ಜಿಲ್ಲೆಯ ಮೇಲುಕೋಟೆ ಚೆಲುವನಾರಾಯಣಸ್ವಾಮಿ ದೇವಾಲಯದ ಭದ್ರತಾ ಕೊಠಡಿಯಲ್ಲಿ, ಮೂರು ಪೆಟ್ಟಿಗೆಗಳಲ್ಲಿ ಆಭರಣಗಳು ಪತ್ತೆಯಾಗಿವೆ.",
+          "caption": "At Melukote's Cheluvanarayanaswamy temple in Mandya district, jewellery has been found in three boxes in the strong room.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Melukote, Mandya",
+              "sublabel": "Cheluvanarayanaswamy temple",
+              "kick": "MELUKOTE TEMPLE"
+            },
+            {
+              "scene": "temple",
+              "kick": "3 BOXES IN STRONG ROOM"
+            }
+          ]
+        },
+        {
+          "say": "ಸುಮಾರು ಹತ್ತು ವರ್ಷಗಳ ಹಿಂದೆ ನಾಪತ್ತೆಯಾಗಿವೆ ಎಂದು ವರದಿಯಾಗಿದ್ದ ಆಭರಣಗಳು ಇವು.",
+          "caption": "This is jewellery reported missing nearly ten years ago.",
+          "visual": {
+            "scene": "stat",
+            "text": "~10 YEARS",
+            "label": "jewels were missing",
+            "icon": "home",
+            "kick": "MISSING SINCE 2015"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI) – Missing jewellery found in 3 boxes at Melukote temple, 30 Nov 2026",
+          "url": "https://theprint.in/india/missing-jewellery-found-in-3-boxes-at-melukote-temple-in-karnatakas-mandya-after-10-years/3112858/"
+        },
+        {
+          "name": "Vartha Bharati – Jewellery missing for nearly a decade found at Melukote temple, 30 Nov 2026",
+          "url": "https://english.varthabharati.in/karnataka/jewellery-missing-for-nearly-a-decade-found-in-three-boxes-at-melukote-temple-in-karnataka-2294755"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "India's GDP grows 7.9% in July–September quarter",
+      "narration": [
+        {
+          "say": "ಜುಲೈನಿಂದ ಸೆಪ್ಟೆಂಬರ್ ತ್ರೈಮಾಸಿಕದಲ್ಲಿ ಭಾರತದ ಆರ್ಥಿಕತೆ ಶೇಕಡಾ ಏಳು ದಶಮಾಂಶ ಒಂಬತ್ತರಷ್ಟು ಬೆಳೆದಿದೆ.",
+          "caption": "In the July–September quarter, India's economy grew 7.9%.",
+          "visual": {
+            "scene": "stat",
+            "value": 7.9,
+            "decimals": 1,
+            "suffix": "%",
+            "label": "GDP growth · 7.8% last quarter",
+            "icon": "up",
+            "kick": "GDP GROWS 7.9%"
+          }
+        },
+        {
+          "say": "ಉತ್ಪಾದನಾ ವಲಯ ಶೇಕಡಾ ಒಂಬತ್ತು ದಶಮಾಂಶ ಮೂರರಷ್ಟು ಬೆಳೆದಿದೆ.",
+          "caption": "Manufacturing grew 9.3%.",
+          "visual": {
+            "scene": "factory",
+            "value": 9.3,
+            "prefix": "",
+            "suffix": "%",
+            "label": "manufacturing growth",
+            "kick": "MANUFACTURING +9.3%"
+          }
+        },
+        {
+          "say": "ಭಾರತ ಜಗತ್ತಿನ ಉಜ್ವಲ ತಾಣವಾಗಿ ಉಳಿದಿದೆ ಎಂದು ಪ್ರಧಾನಿ ಮೋದಿ ಹೇಳಿದರೆ, ಬೆಲೆ ಏರಿಕೆ ಮತ್ತು ಉದ್ಯೋಗದ ಕೊರತೆಯನ್ನು ಕಾಂಗ್ರೆಸ್ ಪ್ರಸ್ತಾಪಿಸಿದೆ.",
+          "caption": "PM Modi said India remains a global bright spot, while Congress pointed to rising prices and a lack of jobs.",
+          "visual": {
+            "scene": "debate",
+            "left": "PM Modi",
+            "left_quote": "India a global bright spot",
+            "right": "Congress",
+            "right_quote": "Prices rising, jobs lacking",
+            "kick": "TWO VIEWS ON GROWTH"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "IBTimes India – India's GDP grows 7.9% in Q2 FY27, 30 Nov 2026",
+          "url": "https://www.ibtimes.co.in/indias-gdp-grows-7-9-q2-fy27-fm-nirmala-sitharaman-says-economy-growing-despite-global-908815"
+        },
+        {
+          "name": "NationPress – GDP grows 7.9%; Congress flags price rise, 30 Nov 2026",
+          "url": "https://www.nationpress.com/all/gdp-grows-79percent-congress-flags-price-rise"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Silver Muse opens Mangaluru's 2026-27 cruise season",
+      "narration": [
+        {
+          "say": "ಐಷಾರಾಮಿ ಹಡಗು ಸಿಲ್ವರ್ ಮ್ಯೂಸ್ ನವ ಮಂಗಳೂರು ಬಂದರಿಗೆ ಆಗಮಿಸುವುದರೊಂದಿಗೆ, ರಾಜ್ಯದ ಕರಾವಳಿಯಲ್ಲಿ ಕ್ರೂಸ್ ಋತು ಆರಂಭವಾಗಿದೆ.",
+          "caption": "With the luxury ship Silver Muse arriving at New Mangalore Port, the cruise season has begun on the state's coast.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Mangaluru",
+              "sublabel": "New Mangalore Port",
+              "kick": "CRUISE SEASON BEGINS"
+            },
+            {
+              "scene": "warship",
+              "big": "",
+              "pennant": "SILVER MUSE",
+              "label": "first cruise of 2026-27",
+              "kick": "LUXURY SHIP'S MAIDEN CALL"
+            }
+          ]
+        },
+        {
+          "say": "ಕೊಚ್ಚಿಯಿಂದ ಬಂದ ಈ ಹಡಗಿನಲ್ಲಿ ಮುನ್ನೂರ ಎಪ್ಪತ್ತೈದು ಪ್ರಯಾಣಿಕರು ಮತ್ತು ನಾನೂರ ಹದಿನೇಳು ಸಿಬ್ಬಂದಿ ಇದ್ದರು.",
+          "caption": "Arriving from Kochi, the ship had 375 passengers and 417 crew on board.",
+          "visual": {
+            "scene": "stat",
+            "value": 375,
+            "label": "passengers, plus 417 crew",
+            "icon": "people",
+            "kick": "375 PASSENGERS · 417 CREW"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI) – Cruise season begins on Karnataka coast, 30 Nov 2026",
+          "url": "https://theprint.in/india/cruise-season-begins-on-karnataka-coast-with-luxury-ships-maiden-call/3113690/"
+        },
+        {
+          "name": "Daijiworld – Silver Muse makes maiden call at NMPA, 30 Nov 2026",
+          "url": "https://daijiworld.com/news/newsDisplay?newsID=1336756"
+        },
+        {
+          "name": "Mangalorean.com – M.S. Silver Muse arrives at New Mangalore Port, 30 Nov 2026",
+          "url": "https://www.mangalorean.com/m-s-silver-muse-arrives-at-new-mangalore-port-marking-the-first-cruise-vessel-of-the-2026-27-season/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Sindarov beats Gukesh again, leads World Chess final 4–2",
+      "narration": [
+        {
+          "say": "ವಿಶ್ವ ಚೆಸ್ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನ ಆರನೇ ಪಂದ್ಯದಲ್ಲೂ ಸಿಂದರೋವ್, ಭಾರತದ ಗುಕೇಶ್ ಅವರನ್ನು ಸೋಲಿಸಿದ್ದಾರೆ.",
+          "caption": "In Game 6 of the World Chess Championship too, Sindarov defeated India's Gukesh.",
+          "visual": {
+            "scene": "sport",
+            "sport": "chess",
+            "kick": "GAME 6: SINDAROV WINS AGAIN"
+          }
+        },
+        {
+          "say": "ಸಮಯದ ಒತ್ತಡದಲ್ಲಿದ್ದ ಗುಕೇಶ್ ಇಪ್ಪತ್ತೈದನೇ ನಡೆಯಲ್ಲಿ ಸೋಲೊಪ್ಪಿಕೊಂಡರು.",
+          "caption": "Under time pressure, Gukesh resigned on move 25.",
+          "visual": {
+            "scene": "stat",
+            "text": "MOVE 25",
+            "label": "Gukesh resigns under time pressure",
+            "icon": "down",
+            "kick": "TIME PRESSURE"
+          }
+        },
+        {
+          "say": "ಹದಿನಾಲ್ಕು ಪಂದ್ಯಗಳ ಸರಣಿಯಲ್ಲಿ ಸಿಂದರೋವ್ ಈಗ ನಾಲ್ಕಕ್ಕೆ ಎರಡು ಅಂತರದ ಮುನ್ನಡೆಯಲ್ಲಿದ್ದಾರೆ.",
+          "caption": "Sindarov now leads the 14-game match 4–2.",
+          "visual": {
+            "scene": "trophy",
+            "big": "4–2",
+            "label": "Sindarov leads the match",
+            "kick": "14-GAME MATCH"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune (ANI) – Sindarov takes commanding 4-2 lead, 1 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/chess-match/world-chess-championship-sindarov-strikes-again-takes-commanding-4-2-lead-as-gukesh-crumbles-under-time-pressure"
+        },
+        {
+          "name": "NationPress – Sindarov beats Gukesh in Game 6, leads 4-2, 30 Nov 2026",
+          "url": "https://www.nationpress.com/sports/sindarov-stuns-gukesh-leads-4-2-in-geneva"
+        },
+        {
+          "name": "Asianet Newsable (ANI) – Sindarov defeats Gukesh to take 4-2 lead, 1 Dec 2026",
+          "url": "https://newsable.asianetnews.com/sports/javokhir-sindarov-defeats-d-gukesh-to-take-4-2-lead-in-chess-match-articleshow-i3sphdr"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಸುದ್ದಿಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ನಮ್ಮ ಚಾನೆಲ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe for news like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Kannada Top 5 News | 1 Dec 2026 | Delimitation Vote, GDP 7.9%, Melukote Jewels #Shorts",
+    "description": "Today's top 5 Indian news stories, narrated in Kannada.\n\n1. The Lok Sabha vote on the delimitation bills, which propose raising the House's maximum strength to 850, is scheduled for 4 pm today. Amit Shah says nothing in the bill is unconstitutional; Congress says the 50% increase is random.\n2. Jewellery reported missing nearly ten years ago is found in three boxes in the strong room of Melukote's Cheluvanarayanaswamy temple in Mandya.\n3. India's GDP grows 7.9% in the July–September quarter, up from 7.8%, with manufacturing at 9.3%; PM Modi calls India a global bright spot, Congress points to price rise.\n4. Luxury cruise ship Silver Muse opens the 2026-27 cruise season at New Mangalore Port with 375 passengers and 417 crew.\n5. Javokhir Sindarov beats D Gukesh in Game 6 to lead the 14-game World Chess Championship 4–2.",
+    "tags": [
+      "delimitation bill",
+      "Lok Sabha vote",
+      "India GDP",
+      "GDP 7.9%",
+      "Melukote temple",
+      "Mandya news",
+      "Mangaluru cruise",
+      "New Mangalore Port",
+      "Gukesh",
+      "Sindarov",
+      "World Chess Championship"
+    ]
+  }
+}
