@@ -11,19 +11,25 @@ read -r REPO BRANCH KEEP < <(python3 -c "import json;p=json.load(open('channels/
 TAG="ytauto-$CH-$DATE"
 ASSET="$CH-$DATE.mp4"
 cp "$E/short.mp4" "/tmp/$ASSET"
-if ! gh release view "$TAG" -R "$REPO" >/dev/null 2>&1; then
-  gh release create "$TAG" "/tmp/$ASSET" -R "$REPO" --target "$BRANCH" --latest=false \
-    --title "YouTube Short: $CH $DATE" --notes "Auto-generated video for YouTube (posted via Buffer). Safe to delete after $KEEP days."
+# REST only (gh release view/list/create use GraphQL, which Claude cloud sessions cannot reach)
+RID=$(gh api "repos/$REPO/releases/tags/$TAG" --jq .id 2>/dev/null || true)
+if [ -z "$RID" ]; then
+  RID=$(gh api "repos/$REPO/releases" -f tag_name="$TAG" -f target_commitish="$BRANCH" -f make_latest=false \
+    -f name="YouTube Short: $CH $DATE" -f body="Auto-generated video for YouTube (posted via Buffer). Safe to delete after $KEEP days." --jq .id)
+fi
+if ! gh api "repos/$REPO/releases/$RID/assets" --jq '.[].name' | grep -qx "$ASSET"; then
+  gh api -X POST "https://uploads.github.com/repos/$REPO/releases/$RID/assets?name=$ASSET" \
+    -H "Content-Type: video/mp4" --input "/tmp/$ASSET" --jq .browser_download_url
 fi
 URL="https://github.com/$REPO/releases/download/$TAG/$ASSET"
 # Buffer must be able to fetch it without logging in
 code=$(curl -s -o /dev/null -L -r 0-1023 -w "%{http_code}" "$URL" || true)
 echo "public video URL: $URL (HTTP $code)"
 # tidy up: delete this channel's releases older than KEEP days
-gh release list -R "$REPO" --limit 100 --json tagName,createdAt -q '.[] | "\(.tagName) \(.createdAt)"' | while read -r t c; do
+gh api "repos/$REPO/releases?per_page=100" --jq '.[] | "\(.tag_name) \(.created_at) \(.id)"' | while read -r t c id; do
   case "$t" in ytauto-$CH-*) ;; *) continue ;; esac
   if [ "$(python3 -c "from datetime import datetime,timezone,timedelta;print(int(datetime.fromisoformat('$c'.replace('Z','+00:00'))<datetime.now(timezone.utc)-timedelta(days=$KEEP)))")" = 1 ]; then
-    gh release delete "$t" -R "$REPO" --yes --cleanup-tag && echo "deleted old release $t"
+    gh api -X DELETE "repos/$REPO/releases/$id" && gh api -X DELETE "repos/$REPO/git/refs/tags/$t" && echo "deleted old release $t"
   fi
 done
 echo "$URL" > "$E/video_url.txt"
