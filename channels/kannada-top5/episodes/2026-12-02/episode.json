@@ -1,0 +1,285 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-02",
+  "date_label": "WED · 2 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "Delimitation bills scheduled in Rajya Sabha today",
+      "narration": [
+        {
+          "say": "ಲೋಕಸಭೆಯಲ್ಲಿ ಅಂಗೀಕಾರಗೊಂಡ ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ಮಸೂದೆಗಳು ಇಂದು ರಾಜ್ಯಸಭೆಯಲ್ಲಿ ಪರಿಗಣನೆಗೆ ಬರಲಿವೆ.",
+          "caption": "The delimitation bills passed by the Lok Sabha are scheduled to come up in the Rajya Sabha today.",
+          "visual": {
+            "scene": "parliament",
+            "from": 0,
+            "to": 244,
+            "label": "Rajya Sabha members",
+            "kick": "BILLS IN RAJYA SABHA TODAY"
+          }
+        },
+        {
+          "say": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೊಂಬತ್ತರ ಚುನಾವಣೆಗೆ ಮುನ್ನ ಮಹಿಳಾ ಮೀಸಲಾತಿ ಜಾರಿಗೆ ತರುವುದು ಕೇಂದ್ರದ ಉದ್ದೇಶ, ಆದರೆ ಲೋಕಸಭೆಯ ಅಂಗೀಕಾರ ಪ್ರಜಾಪ್ರಭುತ್ವದ ಸೋಲು ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಡಿ ಕೆ ಶಿವಕುಮಾರ್ ಹೇಳಿದ್ದಾರೆ.",
+          "caption": "The Centre wants women's reservation in place before the 2029 election, but CM D K Shivakumar called the Lok Sabha passage a defeat for democracy.",
+          "visual": {
+            "scene": "debate",
+            "left": "Centre",
+            "left_quote": "Women's quota before 2029",
+            "right": "CM Shivakumar",
+            "right_quote": "A defeat for democracy",
+            "kick": "TWO VIEWS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Outlook India – Delimitation Bills clear Lok Sabha: what happens next in Rajya Sabha, 1 Dec 2026",
+          "url": "https://www.outlookindia.com/national/delimitation-bill-passes-lok-sabha-rajya-sabha-what-happens-next-in-rajya-sabha-and-beyond"
+        },
+        {
+          "name": "The Researchers – Delimitation Bills to be tabled in Rajya Sabha on December 2, 1 Dec 2026",
+          "url": "https://www.theresearchers.us/delimitation-bills-rajya-sabha-dec-2/"
+        },
+        {
+          "name": "IANS – Delimitation bill's passage a defeat for democracy: Karnataka CM Shivakumar, 1 Dec 2026",
+          "url": "https://ianslive.in/delimitation-bills-passage-a-defeat-for-democracy-not-congress-karnataka-cm-shivakumar--20261201212242"
+        }
+      ]
+    },
+    {
+      "category": "bengaluru",
+      "headline": "Bengaluru road plan: roads over approved buildings dropped",
+      "narration": [
+        {
+          "say": "ಬೆಂಗಳೂರಿನ ಉದ್ದೇಶಿತ ರಸ್ತೆ ಜಾಲದಲ್ಲಿ, ಮಂಜೂರಾದ ಕಟ್ಟಡ ನಕ್ಷೆಗಳ ಮೇಲೆ ಹಾದುಹೋಗುವ ರಸ್ತೆಗಳನ್ನು ಕೈಬಿಡಲು ಅಥವಾ ಬದಲಿಸಲು ಸರ್ಕಾರ ನಿರ್ಧರಿಸಿದೆ.",
+          "caption": "In Bengaluru's proposed road network, roads that cut across approved building plans will be dropped or modified, the government has decided.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Bengaluru",
+              "sublabel": "Proposed road network",
+              "kick": "RELIEF FOR PROPERTY OWNERS"
+            },
+            {
+              "scene": "city",
+              "kick": "ROADS OVER BUILDINGS DROPPED"
+            }
+          ]
+        },
+        {
+          "say": "ಒಂಬತ್ತು ಮೀಟರ್‌ಗಿಂತ ಕಿರಿದಾದ ಉದ್ದೇಶಿತ ರಸ್ತೆಗಳನ್ನೂ ಕೈಬಿಡಲಾಗುತ್ತದೆ.",
+          "caption": "Proposed roads narrower than 9 metres will also be dropped.",
+          "visual": {
+            "scene": "transport",
+            "mode": "road",
+            "kick": "ROADS UNDER 9 M DROPPED"
+          }
+        },
+        {
+          "say": "ಈ ಕರಡು ರಸ್ತೆ ಜಾಲಕ್ಕೆ ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಲು ಡಿಸೆಂಬರ್ ಹನ್ನೊಂದು ಕೊನೆಯ ದಿನ.",
+          "caption": "For this draft road network, December 11 is the last day to file objections.",
+          "visual": {
+            "scene": "calendar",
+            "month": "DEC",
+            "day": 11,
+            "event": "OBJECTIONS CLOSE",
+            "decor": "none",
+            "kick": "LAST DATE: DEC 11"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald – Karnataka government offers relief to property owners affected by proposed road network, 1 Dec 2026",
+          "url": "https://www.deccanherald.com/india/karnataka/bengaluru/karnataka-government-offers-relief-to-property-owners-affected-by-proposed-road-network-4237076"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "GST hits ₹2.16 lakh crore, up 27.2%; Karnataka 2nd",
+      "narration": [
+        {
+          "say": "ನವೆಂಬರ್‌ನಲ್ಲಿ ದೇಶದ ಒಟ್ಟು ಜಿಎಸ್ಟಿ ಸಂಗ್ರಹ ಸುಮಾರು ಎರಡು ಲಕ್ಷದ ಹದಿನಾರು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿ ತಲುಪಿದೆ.",
+          "caption": "In November, India's gross GST collection reached about ₹2.16 lakh crore.",
+          "visual": {
+            "scene": "money",
+            "amount": 216548,
+            "suffix": " cr",
+            "label": "gross GST, November 2026",
+            "backdrop": "city",
+            "kick": "GST: ₹2.16 LAKH CRORE"
+          }
+        },
+        {
+          "say": "ಇದು ಕಳೆದ ವರ್ಷದ ನವೆಂಬರ್‌ಗಿಂತ ಶೇಕಡಾ ಇಪ್ಪತ್ತೇಳು ದಶಮಾಂಶ ಎರಡರಷ್ಟು ಹೆಚ್ಚು.",
+          "caption": "That is 27.2% more than last November.",
+          "visual": {
+            "scene": "stat",
+            "text": "+27.2%",
+            "label": "vs ₹1.70 lakh cr in Nov 2025",
+            "icon": "up",
+            "kick": "UP 27.2% IN A YEAR"
+          }
+        },
+        {
+          "say": "ರಾಜ್ಯಗಳ ಪೈಕಿ, ಹದಿನಾರು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳು ಕೋಟಿ ರೂಪಾಯಿ ಸಂಗ್ರಹದೊಂದಿಗೆ ಕರ್ನಾಟಕ, ಮಹಾರಾಷ್ಟ್ರದ ನಂತರ ಎರಡನೇ ಸ್ಥಾನದಲ್ಲಿದೆ.",
+          "caption": "Among states, with ₹16,027 crore collected, Karnataka is second after Maharashtra.",
+          "visual": {
+            "scene": "trophy",
+            "big": "2nd",
+            "label": "Karnataka · ₹16,027 cr",
+            "kick": "KARNATAKA RANKS 2ND"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Adda247 – India's November 2026 GST collections rise 27.2% to ₹2.16 lakh crore (with state-wise table), 1 Dec 2026",
+          "url": "https://currentaffairs.adda247.com/indias-november-2026-gst-collections-rise-27-2-to-%E2%82%B92-16-lakh-crore/"
+        },
+        {
+          "name": "Angel One – India records ₹2.16 lakh crore gross GST revenue in November 2026, 1 Dec 2026",
+          "url": "https://www.angelone.in/news/taxation/gst-collection-data-india-records-2-16-lakh-crore-in-gross-gst-revenue-in-november-2026"
+        },
+        {
+          "name": "KhanList (Hindustan Times) – Gross GST collections rise 27% to ₹2.16 lakh cr in Nov, 1 Dec 2026",
+          "url": "https://khanlist.com/story/gross-gst-collections-rise-27-to-216-lakh-cr-in-nov-govt-8bfe9974"
+        }
+      ]
+    },
+    {
+      "category": "weather",
+      "headline": "Low pressure area: rain alert for Tamil Nadu, Puducherry",
+      "narration": [
+        {
+          "say": "ದಕ್ಷಿಣ ಅಂಡಮಾನ್ ಸಮುದ್ರದ ಮೇಲೆ ಕಡಿಮೆ ಒತ್ತಡದ ಪ್ರದೇಶವಿದೆ ಎಂದು ಭಾರತೀಯ ಹವಾಮಾನ ಇಲಾಖೆ ತಿಳಿಸಿದೆ.",
+          "caption": "Over the south Andaman Sea there is a low pressure area, the India Meteorological Department said.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "an",
+            "label": "South Andaman Sea",
+            "sublabel": "Low pressure area",
+            "kick": "LOW PRESSURE AREA"
+          }
+        },
+        {
+          "say": "ಡಿಸೆಂಬರ್ ಎರಡರಿಂದ ಆರರವರೆಗೆ ತಮಿಳುನಾಡು ಮತ್ತು ಪುದುಚೇರಿಯ ಕೆಲವೆಡೆ ಭಾರಿ ಮಳೆಯಾಗುವ ಸಾಧ್ಯತೆಯಿದೆ.",
+          "caption": "From December 2 to 6, isolated heavy rain is likely in Tamil Nadu and Puducherry.",
+          "visual": {
+            "scene": "weather",
+            "kind": "rain",
+            "label": "Tamil Nadu, Puducherry · Dec 2–6",
+            "kick": "HEAVY RAIN: TN, PUDUCHERRY"
+          }
+        },
+        {
+          "say": "ದಕ್ಷಿಣ ಒಳನಾಡು ಕರ್ನಾಟಕದಲ್ಲೂ ಇಂದು ಮತ್ತು ನಾಳೆ ಅಲ್ಲಲ್ಲಿ ಮಳೆಯಾಗುವ ಸಾಧ್ಯತೆಯಿದೆ.",
+          "caption": "South Interior Karnataka may also get scattered rain today and tomorrow.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Karnataka",
+            "sublabel": "South Interior · rain Dec 2–3",
+            "kick": "RAIN IN KARNATAKA TOO"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "India Meteorological Department – Press release, 1 Dec 2026",
+          "url": "https://internal.imd.gov.in/press_release/20261201_pr_5538.pdf"
+        },
+        {
+          "name": "India.com – Weather December 2: IMD heavy rain alert for Tamil Nadu, dense fog warning, 1 Dec 2026",
+          "url": "https://www.india.com/news/india/weather-tomorrow-december-2-forecast-imd-issues-heavy-rain-alert-for-tamil-nadu-j-dense-fog-warning-for-punjab-delhi-ncr-up-8549602/"
+        },
+        {
+          "name": "The Week – IMD weather update: heavy rain alert in southern states, dense fog in north, 1 Dec 2026",
+          "url": "https://www.theweek.in/news/india/2026/12/01/imd-weather-update-heavy-rain-alert-in-these-southern-states-dense-fog-warning-in-north.html"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Rain forces draw in Christchurch; series ends 0–0",
+      "narration": [
+        {
+          "say": "ಕ್ರೈಸ್ಟ್‌ಚರ್ಚ್‌ನಲ್ಲಿ ನಡೆದ ಭಾರತ ಮತ್ತು ನ್ಯೂಜಿಲೆಂಡ್ ನಡುವಿನ ಎರಡನೇ ಟೆಸ್ಟ್, ಮಳೆಯಿಂದಾಗಿ ಡ್ರಾ ಆಗಿದೆ.",
+          "caption": "In Christchurch, the second Test between India and New Zealand ended in a draw because of rain.",
+          "visual": {
+            "scene": "sport",
+            "sport": "cricket",
+            "score": "IND 150/1",
+            "kick": "RAIN FORCES A DRAW"
+          }
+        },
+        {
+          "say": "ನಾನೂರ ಹದಿನೆಂಟು ರನ್ ಗುರಿ ಬೆನ್ನಟ್ಟಿದ್ದ ಭಾರತ, ಒಂದು ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ ನೂರ ಐವತ್ತು ರನ್ ಗಳಿಸಿದ್ದಾಗ ಮಳೆ ಆಟ ನಿಲ್ಲಿಸಿತು.",
+          "caption": "Chasing a 418-run target, India were 150 for 1 when rain stopped play.",
+          "visual": {
+            "scene": "stat",
+            "text": "150/1",
+            "label": "chasing 418 when rain stopped play",
+            "icon": "water",
+            "kick": "418 TO WIN"
+          }
+        },
+        {
+          "say": "ಎರಡೂ ಟೆಸ್ಟ್ ಪಂದ್ಯಗಳು ಡ್ರಾ ಆಗಿದ್ದು, ಕೆ ಎಲ್ ರಾಹುಲ್ ಸರಣಿಶ್ರೇಷ್ಠ ಆಟಗಾರನಾಗಿ ಆಯ್ಕೆಯಾದರು.",
+          "caption": "Both Tests were drawn, and KL Rahul was named player of the series.",
+          "visual": {
+            "scene": "trophy",
+            "big": "0–0",
+            "label": "KL Rahul: player of the series",
+            "kick": "SERIES ENDS LEVEL"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera (Reuters) – New Zealand-India series drawn as rain washes out second Test, 1 Dec 2026",
+          "url": "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test"
+        },
+        {
+          "name": "Onmanorama – Rain wipes out India's hopes as second Test ends in draw, 1 Dec 2026",
+          "url": "https://www.onmanorama.com/sports/cricket/2026/12/01/ind-vs-nz-rain-wipes-out-india-s-hopes-as-second-test-ends-in-draw.html"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 2 Dec 2026 | GST ₹2.16 Lakh Cr, Rain Ends NZ Test #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. The delimitation bills passed by the Lok Sabha are scheduled to come up in the Rajya Sabha today. The Centre wants women's reservation before 2029, while Karnataka CM D K Shivakumar called the Lok Sabha passage a defeat for democracy.\n2. Bengaluru: the Urban Development Department will drop or modify proposed roads that cut across approved building plans, and drop proposed roads narrower than 9 metres; objections to the draft road network close on December 11.\n3. India's gross GST collection for November 2026 is ₹2.16 lakh crore, up 27.2% from a year ago; Karnataka is second among states with ₹16,027 crore, after Maharashtra.\n4. IMD: a low pressure area over the south Andaman Sea; isolated heavy rain likely in Tamil Nadu and Puducherry from December 2 to 6, scattered rain in South Interior Karnataka on December 2–3.\n5. Rain forces a draw in the second Test in Christchurch with India 150/1 chasing 418; the two-Test series ends 0–0 and KL Rahul is player of the series.",
+    "tags": [
+      "delimitation bill",
+      "Rajya Sabha",
+      "women's reservation",
+      "GST collection",
+      "GST November 2026",
+      "Karnataka GST",
+      "Bengaluru roads",
+      "IMD rain alert",
+      "Tamil Nadu rain",
+      "India vs New Zealand",
+      "KL Rahul"
+    ]
+  }
+}
