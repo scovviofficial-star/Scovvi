@@ -1,0 +1,325 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-02",
+  "date_label": "WED · 2 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "Delimitation bills come up in Rajya Sabha today",
+      "narration": [
+        {
+          "say": "లోక్ సభ ఆమోదించిన నియోజకవర్గాల పునర్విభజన బిల్లులు, షెడ్యూల్ ప్రకారం ఇవాళ రాజ్య సభలో చర్చకు రానున్నాయి.",
+          "caption": "The delimitation bills passed by the Lok Sabha are scheduled to come up in the Rajya Sabha today.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "2",
+            "event": "Rajya Sabha debate",
+            "kick": "BILLS REACH RAJYA SABHA"
+          }
+        },
+        {
+          "say": "ఇది రాజ్యాంగ సవరణ కాబట్టి, సభలో హాజరై ఓటు వేసే సభ్యుల్లో మూడింట రెండు వంతుల మద్దతు అవసరం.",
+          "caption": "As it is a constitutional amendment, it needs the support of two-thirds of members present and voting.",
+          "visual": {
+            "scene": "stat",
+            "text": "2/3",
+            "label": "of members present and voting",
+            "icon": "people",
+            "kick": "SPECIAL MAJORITY NEEDED"
+          }
+        },
+        {
+          "say": "మహిళా రిజర్వేషన్ ఆలస్యం కాకుండా ఇది అవసరమని ప్రభుత్వం అంటుండగా, ఆ రిజర్వేషన్ కు పునర్విభజనతో ముడి అవసరం లేదని కాంగ్రెస్ వాదిస్తోంది.",
+          "caption": "The government says it is needed so women's reservation is not delayed, while Congress argues the quota need not be tied to delimitation.",
+          "visual": {
+            "scene": "debate",
+            "left": "Government",
+            "left_quote": "Women's quota must not be delayed",
+            "right": "Congress",
+            "right_quote": "Quota need not wait for delimitation",
+            "kick": "TWO VIEWS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The News Minute – Delimitation Bills clear Lok Sabha hurdle, head to Rajya Sabha, 1 Dec 2026",
+          "url": "https://www.thenewsminute.com/news/delimitation-bills-clear-lok-sabha-hurdle-head-to-rajya-sabha"
+        },
+        {
+          "name": "Outlook India – Delimitation Bills clear Lok Sabha: what happens next in Rajya Sabha, 1 Dec 2026",
+          "url": "https://www.outlookindia.com/national/delimitation-bill-passes-lok-sabha-rajya-sabha-what-happens-next-in-rajya-sabha-and-beyond"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Tirumala e-DIP opens for Vaikunta Dwara Darshan",
+      "narration": [
+        {
+          "say": "తిరుమలలో డిసెంబర్ ఇరవై నుంచి ఇరవై తొమ్మిది వరకు వైకుంఠ ద్వార దర్శనం జరగనుంది.",
+          "caption": "At Tirumala, Vaikunta Dwara Darshan will be held from December 20 to 29.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Tirumala",
+              "sublabel": "Vaikunta Dwara Darshan",
+              "kick": "TIRUMALA E-DIP OPEN"
+            },
+            {
+              "scene": "temple",
+              "kick": "DARSHAN: 20–29 DEC"
+            }
+          ]
+        },
+        {
+          "say": "ఇరవై, ఇరవై ఒకటో తేదీల సర్వ దర్శనం టోకెన్ల కోసం ఈ డిప్ నమోదు, డిసెంబర్ ఐదు సాయంత్రం ఐదు గంటల వరకు ఉంటుంది.",
+          "caption": "For free darshan tokens on the 20th and 21st, e-DIP registration is open until 5 PM on December 5.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "5",
+            "event": "e-DIP closes 5 PM",
+            "kick": "REGISTER BY 5 DEC"
+          }
+        },
+        {
+          "say": "ఎలక్ట్రానిక్ డ్రా ద్వారా ఒక లక్ష అరవై వేల టోకెన్లు ఇస్తారు, ఫలితాలు డిసెంబర్ ఏడున వెల్లడిస్తారు.",
+          "caption": "1.6 lakh tokens will be given through an electronic draw, with results on December 7.",
+          "visual": {
+            "scene": "stat",
+            "value": 1.6,
+            "decimals": 1,
+            "suffix": " lakh",
+            "label": "tokens by e-draw · results 7 Dec",
+            "icon": "people",
+            "kick": "1.6 LAKH TOKENS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ETV Bharat – AP live updates, 1 Dec 2026 (TTD e-dip for Vaikunta Dwara Darshan)",
+          "url": "https://www.etvbharat.com/te/state/live-blog--1st-december-2026-ap-news-today-live-news-updates-telugu-breaking-news-aps26120100455"
+        },
+        {
+          "name": "Hindu Dayashankar – Tirumala Vaikunta Dwara Darshan tickets and tokens schedule, 27 Nov 2026",
+          "url": "https://hindudayashankar.com/devotional/tirumala-vaikunta-dwara-darshan-tickets-and-tokens-will-be-released-from-november-28-onwards/"
+        },
+        {
+          "name": "TTD Darshan Autofill – Vaikunta Dwara Darshan 2026 ticket dates",
+          "url": "https://www.ttddarshanautofill.com/vaikunta-dwara-darshan-2026-tickets.html"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "November GST collections jump 27.2% to ₹2.16 lakh crore",
+      "narration": [
+        {
+          "say": "నవంబర్ నెలలో జీఎస్టీ వసూళ్లు రెండు లక్షల పదహారు వేల కోట్ల రూపాయలకు చేరాయి.",
+          "caption": "In November, GST collections reached ₹2.16 lakh crore.",
+          "visual": {
+            "scene": "money",
+            "amount": 2.16,
+            "suffix": " lakh cr",
+            "label": "gross GST · November 2026",
+            "backdrop": "city",
+            "kick": "GST: ₹2.16 LAKH CRORE"
+          }
+        },
+        {
+          "say": "ఇది గత ఏడాది నవంబర్ తో పోలిస్తే ఇరవై ఏడు పాయింట్ రెండు శాతం ఎక్కువ.",
+          "caption": "That is 27.2% more than November last year.",
+          "visual": {
+            "scene": "stat",
+            "value": 27.2,
+            "decimals": 1,
+            "suffix": "%",
+            "label": "growth over November 2025",
+            "icon": "up",
+            "kick": "UP 27.2%"
+          }
+        },
+        {
+          "say": "రాష్ట్రాల వారీగా చూస్తే, ఆంధ్రప్రదేశ్ లో ముప్పై మూడు శాతం, తెలంగాణలో ఇరవై ఎనిమిది శాతం వృద్ధి నమోదైంది.",
+          "caption": "State-wise, Andhra Pradesh recorded 33% growth and Telangana 28%.",
+          "visual": {
+            "scene": "stat",
+            "value": 33,
+            "suffix": "%",
+            "label": "AP growth · Telangana 28%",
+            "icon": "rupee",
+            "kick": "AP & TELANGANA GROW"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo – GST collection November 2026: gross up 27.2% to ₹2.16 lakh crore, 1 Dec 2026",
+          "url": "https://www.kotakneo.com/news/tax/gst-collection-november-2026-indias-gross-gst-collections-jump-27-2-percent-to-2-16-lakh-crore/"
+        },
+        {
+          "name": "Daily Jagran (PTI) – Gross GST revenue crosses ₹2.16 lakh crore, up 27%, 1 Dec 2026",
+          "url": "https://www.thedailyjagran.com/business/news/gst-collection-november-2026-gross-gst-revenue-crosses-rs-2-16-lakh-crore-up-27pc-10338296"
+        },
+        {
+          "name": "Indian Masterminds – GST collection November 2026, state-wise figures, 1 Dec 2026",
+          "url": "https://indianmasterminds.com/news/gst-collection-november-2026-india-gujarat-uttar-pradesh-growth-254713/"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Telangana SIR form deadline extended to December 5",
+      "narration": [
+        {
+          "say": "తెలంగాణలో ఓటర్ల జాబితా ప్రత్యేక సవరణ ఫారాల గడువును, ఎన్నికల సంఘం డిసెంబర్ ఐదు వరకు పొడిగించింది.",
+          "caption": "In Telangana, the deadline for voter-list special revision forms has been extended by the Election Commission to December 5.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "tg",
+              "label": "Telangana",
+              "sublabel": "Voter list revision (SIR)",
+              "kick": "SIR DEADLINE EXTENDED"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "5",
+              "event": "New SIR deadline",
+              "kick": "NEW DEADLINE: 5 DEC"
+            }
+          ]
+        },
+        {
+          "say": "పాత గడువు నవంబర్ ముప్పైతో ముగిసింది, అప్పటికి దాదాపు యాభై తొమ్మిది వేల మంది ఓటర్లు ఫారాలు తిరిగి ఇచ్చారు.",
+          "caption": "The old deadline ended on November 30; by then, about 59,000 voters had returned their forms.",
+          "visual": {
+            "scene": "stat",
+            "value": 59000,
+            "label": "forms returned by 30 Nov",
+            "icon": "people",
+            "kick": "OLD DEADLINE: 30 NOV"
+          }
+        },
+        {
+          "say": "తుది ఓటర్ల జాబితా డిసెంబర్ ఇరవై రెండున విడుదల కానుంది.",
+          "caption": "The final voter list is set to be published on December 22.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "22",
+            "event": "Final voter list",
+            "kick": "FINAL LIST: 22 DEC"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today – Telangana SIR: ECI extends enumeration form deadline to December 5, 1 Dec 2026",
+          "url": "https://telanganatoday.com/telangana-sir"
+        },
+        {
+          "name": "Siasat – ECI extends Telangana SIR enumeration form deadline to December 5, 1 Dec 2026",
+          "url": "https://www.siasat.com/eci-extends-telangana-sir-enumeration-form-deadline-to-december-5-3591377/"
+        },
+        {
+          "name": "Deccan Chronicle – EC extends Telangana electoral roll enumeration deadline to December 5, 1 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/ec-extends-telangana-electoral-roll-enumeration-deadline-to-december-5-2009849"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Rain forces draw in Christchurch; India–NZ series ends 0–0",
+      "narration": [
+        {
+          "say": "క్రైస్ట్ చర్చ్ లో భారత్, న్యూజిలాండ్ రెండో టెస్టు వర్షం కారణంగా డ్రాగా ముగిసింది.",
+          "caption": "In Christchurch, the second Test between India and New Zealand ended in a draw because of rain.",
+          "visuals": [
+            {
+              "scene": "sport",
+              "sport": "cricket",
+              "score": "IND 150/1",
+              "kick": "2ND TEST DRAWN"
+            },
+            {
+              "scene": "weather",
+              "kind": "rain",
+              "kick": "RAIN STOPS PLAY"
+            }
+          ]
+        },
+        {
+          "say": "నాలుగు వందల పద్దెనిమిది పరుగుల లక్ష్యాన్ని ఛేదిస్తూ, భారత్ ఒక వికెట్ కు నూట యాభై పరుగుల వద్ద ఉండగా ఆట నిలిచిపోయింది.",
+          "caption": "Chasing 418, India were 150 for 1 when play stopped.",
+          "visual": {
+            "scene": "stat",
+            "text": "150/1",
+            "label": "India chasing 418",
+            "icon": "people",
+            "kick": "TARGET 418"
+          }
+        },
+        {
+          "say": "రెండు టెస్టుల సిరీస్ సున్నా సున్నాతో సమమైంది, కేఎల్ రాహుల్ ప్లేయర్ ఆఫ్ ది సిరీస్ గా నిలిచారు.",
+          "caption": "The two-Test series ended 0–0, and KL Rahul was named player of the series.",
+          "visual": {
+            "scene": "trophy",
+            "big": "0–0",
+            "label": "KL Rahul: player of the series",
+            "kick": "SERIES LEVEL"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera (Reuters) – New Zealand-India series drawn as rain washes out second Test, 1 Dec 2026",
+          "url": "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test"
+        },
+        {
+          "name": "Onmanorama – Rain wipes out India's hopes as second Test ends in draw, 1 Dec 2026",
+          "url": "https://www.onmanorama.com/sports/cricket/2026/12/01/ind-vs-nz-rain-wipes-out-india-s-hopes-as-second-test-ends-in-draw.html"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 2 Dec 2026 | GST Hits ₹2.16 Lakh Crore, Tirumala e-DIP Opens #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. The delimitation bills passed by the Lok Sabha are scheduled to come up in the Rajya Sabha today; as a constitutional amendment, the main bill needs a two-thirds majority of members present and voting. The government says it avoids delaying women's reservation; Congress says the quota need not be tied to delimitation.\n2. Tirumala: Vaikunta Dwara Darshan runs 20–29 December. e-DIP registration for free (SSD) darshan tokens on 20 and 21 December is open until 5 PM on 5 December, with 1.6 lakh tokens through an electronic draw and results on 7 December.\n3. India's gross GST collections rise 27.2% to ₹2.16 lakh crore in November 2026; domestic GST grows 33% in Andhra Pradesh and 28% in Telangana.\n4. Telangana: the Election Commission extends the SIR enumeration form deadline from 30 November to 5 December; about 59,000 voters had returned forms by the old deadline, and the final voter list is due on 22 December.\n5. Rain forces a draw in the second Test in Christchurch with India 150/1 chasing 418; the two-Test series ends 0–0 and KL Rahul is player of the series.",
+    "tags": [
+      "Rajya Sabha",
+      "delimitation bill",
+      "women's reservation",
+      "Tirumala",
+      "Vaikunta Dwara Darshan",
+      "TTD e-DIP",
+      "GST collection",
+      "GST November 2026",
+      "Telangana SIR",
+      "voter list",
+      "India vs New Zealand",
+      "KL Rahul"
+    ]
+  }
+}
