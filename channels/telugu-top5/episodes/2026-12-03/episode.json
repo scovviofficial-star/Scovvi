@@ -1,0 +1,304 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-03",
+  "date_label": "THU · 3 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "India enters 'high human development' category, HDI 0.700",
+      "narration": [
+        {
+          "say": "ఐక్యరాజ్యసమితి మానవాభివృద్ధి నివేదిక ప్రకారం, భారత్ తొలిసారిగా అధిక మానవాభివృద్ధి విభాగంలోకి చేరింది.",
+          "caption": "According to the UN Human Development Report, India has entered the high human development category for the first time.",
+          "visual": {
+            "scene": "trophy",
+            "big": "HIGH",
+            "label": "Human development category",
+            "kick": "INDIA REACHES HIGH HDI"
+          }
+        },
+        {
+          "say": "రెండు వేల ఇరవై ఐదుకు భారత్ సూచీ విలువ సున్నా పాయింట్ ఏడు సున్నా సున్నా, ఇది వెయ్యి తొమ్మిది వందల తొంభైలో సున్నా పాయింట్ నాలుగు మూడు ఆరు మాత్రమే.",
+          "caption": "For 2025, India's index value is 0.700; in 1990 it was only 0.436.",
+          "visual": {
+            "scene": "stat",
+            "text": "0.700",
+            "label": "HDI 2025 · was 0.436 in 1990",
+            "icon": "up",
+            "kick": "HDI SCORE: 0.700"
+          }
+        },
+        {
+          "say": "దేశంలో సగటు ఆయుర్దాయం డెబ్బై రెండున్నర సంవత్సరాలకు పెరిగిందని నివేదిక పేర్కొంది.",
+          "caption": "The report says average life expectancy in India has risen to 72.5 years.",
+          "visual": {
+            "scene": "health",
+            "kick": "LIFE EXPECTANCY: 72.5 YRS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ETV Bharat – India enters high human development category for first time; Nadda hails milestone, 2 Dec 2026",
+          "url": "https://www.etvbharat.com/en/bharat/india-enters-high-human-development-category-for-first-time-union-minister-nadda-hails-viksit-bharat-vision-enn26120201192"
+        },
+        {
+          "name": "CrackTarget – Current Affairs 3 December 2026 (UNDP HDR 2026: India HDI 0.700)",
+          "url": "https://cracktarget.com/current-affairs-3-december-2026/"
+        }
+      ]
+    },
+    {
+      "category": "national",
+      "headline": "Rajya Sabha vote on delimitation bills scheduled today",
+      "narration": [
+        {
+          "say": "నియోజకవర్గాల పునర్విభజన, మహిళా రిజర్వేషన్ బిల్లులపై రాజ్య సభలో రెండు రోజుల పాటు పదహారు గంటల చర్చ జరుగుతోంది, షెడ్యూల్ ప్రకారం ఓటింగ్ ఇవాళ.",
+          "caption": "On the delimitation and women's reservation bills, the Rajya Sabha is holding a 16-hour debate over two days, with voting scheduled for today.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "3",
+            "event": "Rajya Sabha vote",
+            "kick": "RAJYA SABHA VOTE TODAY"
+          }
+        },
+        {
+          "say": "పార్టీలను చీల్చి మెజారిటీ సృష్టిస్తున్నారని ఖర్గే ఆరోపించగా, ఇది చట్టబద్ధమైన ప్రక్రియ, చారిత్రక క్షణం అని న్యాయ మంత్రి మేఘ్వాల్ అన్నారు.",
+          "caption": "Kharge alleged that parties were split to manufacture a majority, while Law Minister Meghwal called it a statutory process and a historic moment.",
+          "visual": {
+            "scene": "debate",
+            "left": "Kharge, Congress",
+            "left_quote": "Parties split to manufacture numbers",
+            "right": "Law Minister Meghwal",
+            "right_quote": "A statutory process, a historic moment",
+            "kick": "TWO VIEWS"
+          }
+        },
+        {
+          "say": "సభ్యులందరూ ఓటు వేస్తే, ఆమోదానికి నూట అరవై మూడు ఓట్లు అవసరం.",
+          "caption": "If all members vote, 163 votes are needed for it to pass.",
+          "visual": {
+            "scene": "parliament",
+            "from": 0,
+            "to": 163,
+            "label": "votes needed if all 244 vote",
+            "kick": "TWO-THIRDS = 163"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Dainik Jagran English – Rajya Sabha takes up delimitation bills; Kharge targets Modi, 2 Dec 2026",
+          "url": "https://english.dainikjagranmpcg.com/top-stories/rajya-sabha-delimitation-debate-kharge-targets-modi/article-48192"
+        },
+        {
+          "name": "India.com – Kharge, Amit Shah clash in Rajya Sabha over delimitation, 2 Dec 2026",
+          "url": "https://www.india.com/news/india/got-no-response-from-pm-lop-kharge-amit-shah-clash-in-rajya-sabha-over-delimitation-live-updates-8549825/"
+        },
+        {
+          "name": "The Tribune – Delimitation Bill live: Rajya Sabha to hold 16-hour debate, 2 Dec 2026",
+          "url": "https://www.tribuneindia.com/liveblog/constitution-amendment-bill/delimitation-bill-live-updates-rajya-sabha-to-hold-16-hour-debate-today-after-lok-sabha-nod"
+        },
+        {
+          "name": "The Week – Delimitation Bill's next test in Rajya Sabha: how numbers stack up, 2 Dec 2026",
+          "url": "https://www.theweek.in/news/india/2026/12/02/delimitation-bill-rajya-sabha-numbers.html"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Telangana Global Summit Dec 7–9; 3,786 police on duty",
+      "narration": [
+        {
+          "say": "తెలంగాణ గ్లోబల్ సమ్మిట్, డిసెంబర్ ఏడు నుంచి తొమ్మిది వరకు భారత్ ఫ్యూచర్ సిటీలో జరగనుంది.",
+          "caption": "The Telangana Global Summit is set to be held from December 7 to 9 at Bharat Future City.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "tg",
+              "label": "Bharat Future City",
+              "sublabel": "Telangana Global Summit",
+              "kick": "TELANGANA GLOBAL SUMMIT"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "7",
+              "event": "Summit: 7–9 Dec",
+              "kick": "7–9 DECEMBER"
+            }
+          ]
+        },
+        {
+          "say": "భద్రత కోసం మూడు వేల ఏడు వందల ఎనభై ఆరు మంది పోలీసులను, ఇరవై ఆరు సాయుధ రిజర్వ్ ప్లటూన్లను మోహరించనున్నారు.",
+          "caption": "For security, 3,786 police personnel and 26 armed reserve platoons will be deployed.",
+          "visual": {
+            "scene": "stat",
+            "value": 3786,
+            "label": "police · plus 26 AR platoons",
+            "icon": "people",
+            "kick": "3,786 POLICE ON DUTY"
+          }
+        },
+        {
+          "say": "డీజీపీ సీవీ ఆనంద్ వేదికను పరిశీలించి, పోలీసులు, ఇతర శాఖలు సమన్వయంతో పని చేయాలని సూచించారు.",
+          "caption": "DGP C.V. Anand inspected the venue and asked the police and other departments to work in coordination.",
+          "visual": {
+            "scene": "speaker",
+            "who": "DGP Anand",
+            "quote": "Police and departments must work together",
+            "kick": "VENUE INSPECTED"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle – DGP reviews security for Telangana Global Summit; over 3,700 cops to be deployed, 2 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/dgp-reviews-security-for-telangana-global-summit-over-3700-cops-to-be-deployed-2009903"
+        },
+        {
+          "name": "Invest Telangana – Telangana Global Summit 2026 (7–9 December 2026, Bharat Future City)",
+          "url": "https://invest.telangana.gov.in/global-summit-2026/"
+        }
+      ]
+    },
+    {
+      "category": "defence",
+      "headline": "Navy plans a 230-ship fleet with about 500 aircraft",
+      "narration": [
+        {
+          "say": "నేవీ డేకు ముందు, నౌకాదళ అధిపతి అడ్మిరల్ కృష్ణ స్వామినాథన్, రెండు వందల ముప్పై నౌకల నౌకాదళం నిర్మించడమే ప్రణాళిక అని చెప్పారు.",
+          "caption": "Ahead of Navy Day, Navy Chief Admiral Krishna Swaminathan said the plan is to build a 230-ship Navy.",
+          "visuals": [
+            {
+              "scene": "speaker",
+              "who": "Navy Chief",
+              "quote": "Our plan: a 230-ship Navy",
+              "kick": "NAVY'S BIG PLAN"
+            },
+            {
+              "scene": "warship",
+              "big": "230",
+              "label": "ships planned",
+              "kick": "230-SHIP NAVY"
+            }
+          ]
+        },
+        {
+          "say": "ఆ ప్రణాళికలో దాదాపు ఐదు వందల విమానాలు ఉంటాయి, ప్రస్తుతం నౌకాదళం వద్ద నూట యాభై నాలుగు నౌకలు, రెండు వందల అరవై తొమ్మిది విమానాలు ఉన్నాయి.",
+          "caption": "The plan includes around 500 aircraft; today the Navy has 154 ships and 269 aircraft.",
+          "visual": {
+            "scene": "stat",
+            "value": 154,
+            "label": "ships today · 269 aircraft",
+            "icon": "plane",
+            "kick": "TARGET: ~500 AIRCRAFT"
+          }
+        },
+        {
+          "say": "ప్రస్తుతం నలభై ఆరు ప్లాట్ ఫామ్ లు నిర్మాణంలో ఉన్నాయి.",
+          "caption": "Currently, 46 platforms are under construction.",
+          "visual": {
+            "scene": "factory",
+            "value": 46,
+            "label": "platforms under construction",
+            "kick": "46 BEING BUILT"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Assam Tribune – 230-warship Navy, 500 aircraft: Navy Chief lays out expansion plan, 2 Dec 2026",
+          "url": "https://assamtribune.com/national/230-warship-navy-500-aircraft-navy-chief-lays-out-indian-navys-expansion-plan-1623508"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex falls 852 points as oil prices rise",
+      "narration": [
+        {
+          "say": "బుధవారం సెన్సెక్స్ ఎనిమిది వందల యాభై రెండు పాయింట్లు పడిపోయి, ఎనభై మూడు వేల ఆరు వందల ముప్పై ఒకటి వద్ద ముగిసింది.",
+          "caption": "On Wednesday, the Sensex fell 852 points to close at 83,631.",
+          "visual": {
+            "scene": "stat",
+            "value": 852,
+            "prefix": "−",
+            "label": "Sensex points · close 83,630.69",
+            "icon": "down",
+            "kick": "SENSEX SLIPS 852 POINTS"
+          }
+        },
+        {
+          "say": "నిఫ్టీ రెండు వందల ఇరవై మూడు పాయింట్లు తగ్గి, ఇరవై ఐదు వేల ఆరు వందల డెబ్బై వద్ద స్థిరపడింది.",
+          "caption": "The Nifty fell 223 points to settle at 25,670.",
+          "visual": {
+            "scene": "market",
+            "direction": "down",
+            "index": "NIFTY 50",
+            "value": "25,670",
+            "change": "−223 (−0.86%)",
+            "kick": "NIFTY: 25,670"
+          }
+        },
+        {
+          "say": "గల్ఫ్ లో ట్యాంకర్లపై దాడుల వల్ల ముడి చమురు ధరలు పెరగడం, ఐటీ షేర్లలో అమ్మకాలు మార్కెట్ పై ఒత్తిడి తెచ్చాయి.",
+          "caption": "Attacks on tankers in the Gulf pushed up crude oil prices, and selling in IT stocks put pressure on the market.",
+          "visual": {
+            "scene": "stat",
+            "value": 96.31,
+            "prefix": "$",
+            "label": "Brent crude per barrel",
+            "icon": "up",
+            "kick": "OIL NEAR $96"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo via WellsTrack – Closing Bell, 2 December 2026: Sensex and Nifty fall for second straight day",
+          "url": "https://wellstrack.com/news/article/165141/closing-bell-2-december-2026-sensex-and-nifty-fall-for-second-straight-day-broad"
+        },
+        {
+          "name": "The Open Press – Sensex plunges 852 points, Nifty falls, 2 Dec 2026",
+          "url": "https://theopenpress.in/article/stock-market-crash-sensex-nifty-fall-december-2-2026"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 3 Dec 2026 | India Enters High HDI, Navy Plans 230 Ships #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. India enters the UN's high human development category for the first time: its HDI is 0.700 for 2025, up from 0.436 in 1990, and life expectancy has risen to 72.5 years.\n2. The Rajya Sabha holds a 16-hour debate over two days on the delimitation and women's reservation bills, with voting scheduled for 3 December. LoP Kharge alleged parties were split to manufacture a majority; Law Minister Meghwal called it a statutory process and a historic moment. 163 votes are needed if all 244 members vote.\n3. Telangana: the Telangana Global Summit is set for 7–9 December at Bharat Future City; 3,786 police personnel and 26 armed reserve platoons will be deployed, and DGP C.V. Anand inspected the venue.\n4. Ahead of Navy Day, Navy Chief Admiral Krishna Swaminathan says the plan is a 230-ship Navy with around 500 aircraft; the Navy has 154 ships and about 269 aircraft today, and 46 platforms are under construction.\n5. The Sensex falls 852 points (1.01%) to 83,630.69 and the Nifty 223 points to 25,670 on 2 December, as attacks on tankers in the Gulf push up crude prices and IT stocks see selling.",
+    "tags": [
+      "Human Development Index",
+      "UNDP report India",
+      "Rajya Sabha",
+      "delimitation bill",
+      "women's reservation",
+      "Telangana Global Summit",
+      "Bharat Future City",
+      "Indian Navy",
+      "Navy Day",
+      "Sensex",
+      "Nifty",
+      "crude oil"
+    ]
+  }
+}
