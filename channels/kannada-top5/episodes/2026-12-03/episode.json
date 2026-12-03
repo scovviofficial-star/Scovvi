@@ -1,0 +1,343 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-03",
+  "date_label": "THU · 3 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "Women's quota bills: Rajya Sabha vote scheduled today",
+      "narration": [
+        {
+          "say": "ಮಹಿಳಾ ಮೀಸಲಾತಿ ಮಸೂದೆಗಳನ್ನು ಸರ್ವಾನುಮತದಿಂದ ಅಂಗೀಕರಿಸುವಂತೆ, ಪ್ರಧಾನಿ ಮೋದಿ ರಾಜ್ಯಸಭೆಯಲ್ಲಿ ಮನವಿ ಮಾಡಿದರು.",
+          "caption": "Pass the women's reservation bills unanimously, PM Modi appealed in the Rajya Sabha.",
+          "visual": {
+            "scene": "speaker",
+            "who": "PM Modi",
+            "quote": "Pass these bills unanimously",
+            "kick": "MODI'S APPEAL IN RAJYA SABHA"
+          }
+        },
+        {
+          "say": "ಇದು ಹಳೆಯ ಭಾಷಣ, ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆಯ ಹಾನಿಯ ಬಗ್ಗೆ ಏನೂ ಹೇಳಿಲ್ಲ ಎಂದು ಕಾಂಗ್ರೆಸ್‌ನ ಖರ್ಗೆ ಟೀಕಿಸಿದರು.",
+          "caption": "An old speech, with nothing on the harm from delimitation, Congress's Kharge said.",
+          "visual": {
+            "scene": "debate",
+            "left": "PM Modi",
+            "left_quote": "Pass it unanimously",
+            "right": "Kharge",
+            "right_quote": "Old speech, silent on delimitation",
+            "kick": "TWO VIEWS"
+          }
+        },
+        {
+          "say": "ಇಂದಿನ ಮತದಾನದಲ್ಲಿ ನೂರ ಅರವತ್ತಮೂರು ಮತಗಳು ಬೇಕು, ನೂರ ಎಪ್ಪತ್ತೈದು ಸದಸ್ಯರ ಬೆಂಬಲವಿದೆ ಎಂದು ಸರ್ಕಾರ ಹೇಳಿದೆ.",
+          "caption": "Today's scheduled vote needs 163 votes, and the government says it has the backing of 175 members.",
+          "visual": {
+            "scene": "parliament",
+            "from": 0,
+            "to": 175,
+            "label": "Govt claims 175 · 163 needed",
+            "kick": "VOTE TODAY: 163 NEEDED"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune – Heed your conscience: Modi to Opposition on women's Bill, seeks RS consensus, 3 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/india/heed-your-conscience-modi-to-oppn-on-womens-bill-seeks-rs-consensus/"
+        },
+        {
+          "name": "PTC News – PM Modi Rajya Sabha speech: 'Biggest women's empowerment decision since Independence', 2 Dec 2026",
+          "url": "https://www.ptcnews.tv/nation/narendra-modi-rajya-sabha-women-reservation-delimitation-bill-4432401"
+        },
+        {
+          "name": "KhanList (The Hindu) – Delimitation Bills: Modi appeals for unanimous vote in Rajya Sabha, 2 Dec 2026",
+          "url": "https://khanlist.com/story/delimitation-bills-modi-appeals-for-unanimous-vote-in-rajya-2dd83d73"
+        },
+        {
+          "name": "NDTV (via KioskNews) – PM Modi didn't mention 'Delimitation' once in Rajya Sabha, M Kharge says 'Old Speech, Real Issue Missing', 2 Dec 2026",
+          "url": "https://kiosknews.app/article/6085f15ed4495d02"
+        },
+        {
+          "name": "UNI – Kharge accuses Modi of dodging key questions on delimitation, 2 Dec 2026",
+          "url": "https://www.uniindia.com/national/politics-delimitation-modi-kharge/264791"
+        },
+        {
+          "name": "The Week – Delimitation Bill's next test in Rajya Sabha: how numbers stack up, 2 Dec 2026",
+          "url": "https://www.theweek.in/news/india/2026/12/02/delimitation-bill-rajya-sabha-numbers.html"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Belagavi session to decide on official Kannada flag status",
+      "narration": [
+        {
+          "say": "ಬೆಳಗಾವಿಯಲ್ಲಿ ಬುಧವಾರ ಆರಂಭವಾದ ಚಳಿಗಾಲದ ಅಧಿವೇಶನ, ಡಿಸೆಂಬರ್ ಹನ್ನೊಂದರವರೆಗೆ ನಡೆಯಲಿದೆ.",
+          "caption": "In Belagavi, the winter session began on Wednesday and runs until December 11.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Belagavi",
+              "sublabel": "Winter session · Dec 2–11",
+              "kick": "BELAGAVI SESSION BEGINS"
+            },
+            {
+              "scene": "calendar",
+              "month": "DEC",
+              "day": 11,
+              "event": "SESSION ENDS",
+              "decor": "none",
+              "kick": "RUNS TILL DEC 11"
+            }
+          ]
+        },
+        {
+          "say": "ಕೆಂಪು ಹಳದಿ ಕನ್ನಡ ಧ್ವಜಕ್ಕೆ ಅಧಿಕೃತ ಸ್ಥಾನಮಾನ ನೀಡುವ ಐತಿಹಾಸಿಕ ನಿರ್ಧಾರ ಈ ಅಧಿವೇಶನದಲ್ಲಿ ಆಗಲಿದೆ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಶಿವಕುಮಾರ್ ಹೇಳಿದರು.",
+          "caption": "Official status for the red-and-yellow Kannada flag: a historic decision will come in this session, CM Shivakumar said.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Shivakumar",
+            "quote": "A historic decision on the Kannada flag",
+            "kick": "KANNADA FLAG: OFFICIAL STATUS?"
+          }
+        },
+        {
+          "say": "ಪ್ರತಿಪಕ್ಷಗಳೊಂದಿಗೆ ಚರ್ಚಿಸಿದ ಬಳಿಕ, ಮಾನ್ಯತೆಗಾಗಿ ಕೇಂದ್ರಕ್ಕೆ ಕಳುಹಿಸಲಾಗುವುದು.",
+          "caption": "After talks with the opposition, it will be sent to the Centre for recognition.",
+          "visual": {
+            "scene": "stat",
+            "text": "→ CENTRE",
+            "label": "seeking recognition",
+            "icon": "people",
+            "kick": "THEN TO THE CENTRE"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Mangalorean.com (IANS) – Belagavi Winter Session to take historic decision on granting state standard status to Kannada flag, 2 Dec 2026",
+          "url": "https://www.mangalorean.com/belagavi-winter-session-to-take-historic-decision-on-granting-state-standard-status-to-kannada-flag-karnataka-govt/"
+        },
+        {
+          "name": "Public TV English (ANI) – 'Kannada be future of all of us': DK Shivakumar seeks regional unity ahead of talks on state flag display, 2 Dec 2026",
+          "url": "https://english.publictv.in/kannada-be-future-of-all-of-us-dk-shivakumar-seeks-regional-unity-ahead-of-talks-on-state-flag-display/"
+        },
+        {
+          "name": "The Week – Karnataka assembly winter session begins today, 2 Dec 2026",
+          "url": "https://www.theweek.in/news/india/2026/12/02/belagavi-session-as-karnataka-assembly-winter-session-begins-today.html"
+        },
+        {
+          "name": "All About Belgaum – Karnataka Assembly session in Belagavi from December 2 to 11",
+          "url": "https://allaboutbelgaum.com/news/karnataka-assembly-session-in-belagavi-from-december-2-to-11/"
+        },
+        {
+          "name": "Just Kannada – Winter session of the legislature from today in Belagavi, 2 Dec 2026",
+          "url": "https://www.justkannada.in/legislative-assembly-winter-session-today-belgaum/"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex falls 852 points; RBI rate decision on Friday",
+      "narration": [
+        {
+          "say": "ಬುಧವಾರ ಸೆನ್ಸೆಕ್ಸ್ ಎಂಟು ನೂರ ಐವತ್ತೆರಡು ಅಂಕ ಕುಸಿದರೆ, ನಿಫ್ಟಿ ಇಪ್ಪತ್ತೈದು ಸಾವಿರದ ಆರು ನೂರ ಎಪ್ಪತ್ತಕ್ಕೆ ಇಳಿಯಿತು.",
+          "caption": "On Wednesday the Sensex fell 852 points, and the Nifty slipped to 25,670.",
+          "visual": {
+            "scene": "market",
+            "direction": "down",
+            "index": "SENSEX",
+            "value": "83,630.69",
+            "change": "−852 pts (−1.01%)",
+            "kick": "SENSEX DOWN 852 POINTS"
+          }
+        },
+        {
+          "say": "ಕಚ್ಚಾ ತೈಲ ಬೆಲೆ ಏರಿಕೆಯ ನಡುವೆ, ಐಟಿ ಷೇರುಗಳು ಹೆಚ್ಚು ಕುಸಿತ ಕಂಡವು.",
+          "caption": "Amid rising crude oil prices, IT shares fell the most.",
+          "visual": {
+            "scene": "stat",
+            "text": "−2.24%",
+            "label": "Nifty IT · Brent near $96",
+            "icon": "down",
+            "kick": "IT SHARES HIT HARDEST"
+          }
+        },
+        {
+          "say": "ಶುಕ್ರವಾರದ ಆರ್‌ಬಿಐ ನಿರ್ಧಾರದಲ್ಲಿ, ರೆಪೊ ದರ ಶೇಕಡಾ ಐದು ದಶಮಾಂಶ ಏಳು ಐದಕ್ಕೆ ಏರುವ ನಿರೀಕ್ಷೆಯಿದೆ.",
+          "caption": "In Friday's RBI decision, the repo rate is expected to rise to 5.75%.",
+          "visual": {
+            "scene": "calendar",
+            "month": "DEC",
+            "day": 4,
+            "event": "RBI RATE DECISION",
+            "decor": "none",
+            "kick": "5.5% → 5.75% EXPECTED"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Open Press – Sensex plunges 852 points, Nifty falls below 25,700, 2 Dec 2026",
+          "url": "https://theopenpress.in/article/stock-market-crash-sensex-nifty-fall-december-2-2026"
+        },
+        {
+          "name": "Kotak Neo (WellsTrack) – Closing Bell, 2 December 2026: Sensex and Nifty fall for second straight day, 2 Dec 2026",
+          "url": "https://wellstrack.com/news/article/165141/closing-bell-2-december-2026-sensex-and-nifty-fall-for-second-straight-day-broad"
+        },
+        {
+          "name": "Kotak Neo – RBI Monetary Policy meeting begins today: repo rate decision date, time and hike expectations, 2 Dec 2026",
+          "url": "https://www.kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations/"
+        },
+        {
+          "name": "Angel One – RBI Monetary Policy Committee meeting starts today; repo rate announcement due December 4, 2 Dec 2026",
+          "url": "https://www.angelone.in/news/economy/rbi-monetary-policy-committee-meeting-starts-today-dec-2-2026-repo-rate-announcement-due-december-4-2026"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Gukesh draws Game 7; Sindarov leads 4.5–2.5",
+      "narration": [
+        {
+          "say": "ವಿಶ್ವ ಚೆಸ್ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನ ಏಳನೇ ಪಂದ್ಯದಲ್ಲಿ, ಹಾಲಿ ಚಾಂಪಿಯನ್ ಗುಕೇಶ್ ಮತ್ತು ಸಿಂದರೋವ್ ನಲವತ್ತೆಂಟು ನಡೆಗಳ ನಂತರ ಡ್ರಾ ಮಾಡಿಕೊಂಡರು.",
+          "caption": "In Game 7 of the World Chess Championship, defending champion Gukesh and Sindarov drew after 48 moves.",
+          "visual": {
+            "scene": "sport",
+            "sport": "chess",
+            "score": "GAME 7 · DRAW",
+            "kick": "GUKESH DRAWS GAME 7"
+          }
+        },
+        {
+          "say": "ಅರ್ಧ ಹಾದಿಯಲ್ಲಿ ಉಜ್ಬೇಕಿಸ್ತಾನದ ಸಿಂದರೋವ್ ನಾಲ್ಕೂವರೆ ಅಂಕ, ಗುಕೇಶ್ ಎರಡೂವರೆ ಅಂಕ ಹೊಂದಿದ್ದಾರೆ.",
+          "caption": "At the halfway mark, Uzbekistan's Sindarov has 4.5 points and Gukesh 2.5.",
+          "visual": {
+            "scene": "stat",
+            "text": "4.5 – 2.5",
+            "label": "Sindarov leads at the halfway mark",
+            "icon": "globe",
+            "kick": "SINDAROV AHEAD"
+          }
+        },
+        {
+          "say": "ಇಂದಿನ ಎಂಟನೇ ಪಂದ್ಯದಲ್ಲಿ ಗುಕೇಶ್ ಬಿಳಿ ಕಾಯಿಗಳೊಂದಿಗೆ ಆಡಲಿದ್ದಾರೆ.",
+          "caption": "In today's Game 8, Gukesh plays with the white pieces.",
+          "visual": {
+            "scene": "calendar",
+            "month": "DEC",
+            "day": 3,
+            "event": "GAME 8 · GUKESH WHITE",
+            "decor": "none",
+            "kick": "GAME 8 TODAY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune (ANI) – World Chess Championship: Game 7 ends in chaotic draw, Sindarov maintains 4.5-2.5 lead, 3 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/d-gukesh/world-chess-championship-game-7-ends-in-chaotic-draw-sindarov-maintains-4-5-2-5-lead"
+        },
+        {
+          "name": "Asianet Newsable (ANI) – Gukesh draws Game 7 against Sindarov, 3 Dec 2026",
+          "url": "https://newsable.asianetnews.com/sports/gukesh-draws-game-7-against-sindarov-in-world-chess-championship-2026-articleshow-reln3yw"
+        },
+        {
+          "name": "AIR News – Sindarov holds Gukesh to 48-move draw, leads 4.5-2.5, 2 Dec 2026",
+          "url": "https://www.airnews.in/articles/fab1c0e19e-sindarov-holds-gukesh-to-48-move-draw-leads-4-5-2-5"
+        },
+        {
+          "name": "ChessBase – World Championship 2026: Gukesh v. Sindarov (format and schedule), 2 Dec 2026",
+          "url": "https://en.chessbase.com/post/world-championship-2026-live"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Four Indian women box for World Boxing Cup gold today",
+      "narration": [
+        {
+          "say": "ತಾಷ್ಕೆಂಟ್‌ನ ವಿಶ್ವ ಬಾಕ್ಸಿಂಗ್ ಕಪ್ ಫೈನಲ್ಸ್‌ನಲ್ಲಿ, ಭಾರತದ ನಾಲ್ವರು ಮಹಿಳಾ ಬಾಕ್ಸರ್‌ಗಳು ಇಂದು ಚಿನ್ನಕ್ಕಾಗಿ ಸೆಣಸಲಿದ್ದಾರೆ.",
+          "caption": "At the World Boxing Cup Finals in Tashkent, four Indian women boxers will fight for gold today.",
+          "visual": {
+            "scene": "trophy",
+            "big": "GOLD",
+            "label": "4 Indian women in title bouts",
+            "kick": "4 GOLD BOUTS TODAY"
+          }
+        },
+        {
+          "say": "ಜ್ಯೋತಿ ಗುಲಿಯಾ, ಪೂನಮ್, ಸನೇಹ್ ಮತ್ತು ಅಲ್ಫಿಯಾ ಪಠಾಣ್ ಫೈನಲ್ ತಲುಪಿದ್ದಾರೆ.",
+          "caption": "Jyoti Gulia, Poonam, Saneh and Alfiya Pathan have reached the finals.",
+          "visual": {
+            "scene": "stat",
+            "text": "4 FINALISTS",
+            "label": "48kg · 54kg · 65kg · 80+kg",
+            "icon": "people",
+            "kick": "INDIA'S FINALISTS"
+          }
+        },
+        {
+          "say": "ಸೋಮವಾರ ಭಾರತದ ಆರು ಬಾಕ್ಸರ್‌ಗಳು ಕಂಚಿನ ಪದಕ ಗೆದ್ದಿದ್ದರು.",
+          "caption": "On Monday, six Indian boxers won bronze medals.",
+          "visual": {
+            "scene": "trophy",
+            "big": "6",
+            "label": "bronze medals on Monday",
+            "kick": "6 BRONZE ALREADY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Sentinel Assam – Four Indian women boxers reach World Boxing Cup Finals title bouts in Tashkent, 2 Dec 2026",
+          "url": "https://www.sentinelassam.com/sports-news/four-indian-women-boxers-reach-world-boxing-cup-finals-title-bouts-in-tashkent"
+        },
+        {
+          "name": "World Boxing – News (World Boxing Cup Finals 2026 daily reports and schedule), 1 Dec 2026",
+          "url": "https://worldboxing.org/news/"
+        },
+        {
+          "name": "The Daily Jagran – World Boxing Cup Finals 2026: Minakshi Hooda, Rishi Singh and Jugnoo bag bronze, 30 Nov 2026",
+          "url": "https://www.thedailyjagran.com/sports/news/world-boxing-cup-finals-2026-minakshi-hooda-rishi-singh-and-jugnoo-miss-out-on-finals-bag-bronze-10338185"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 3 Dec 2026 | Kannada Flag, Women's Quota Vote #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. PM Modi appealed in the Rajya Sabha for a unanimous vote on the women's reservation and delimitation bills; Congress leader Mallikarjun Kharge called it an old speech that said nothing about the harm from delimitation. The vote is scheduled for today: the bills need 163 votes, and the government says it has the backing of 175 members.\n2. Karnataka: the legislature's winter session began at Suvarna Vidhana Soudha, Belagavi, on December 2 and runs until December 11. CM D K Shivakumar said the session will take a historic decision on official state flag status for the red-and-yellow Kannada flag; after talks with opposition leaders, the decision will be sent to the Union government for recognition.\n3. The Sensex fell 852 points (1.01%) to 83,630.69 and the Nifty closed at 25,670 as crude oil rose; the Nifty IT index fell 2.24%. The RBI announces its rate decision on Friday, December 4; most economists expect a 25 bps hike in the repo rate from 5.5% to 5.75%.\n4. World Chess Championship: Game 7 between defending champion D Gukesh and Javokhir Sindarov was drawn in 48 moves, and Sindarov leads 4.5–2.5 at the halfway mark. The first to 7.5 points wins; Gukesh has the white pieces in Game 8 today.\n5. World Boxing Cup Finals, Tashkent: Jyoti Gulia (48kg), Poonam (54kg), Saneh (65kg) and Alfiya Pathan (80+kg) fight for gold today; six Indian boxers won bronze on Monday.",
+    "tags": [
+      "Kannada flag",
+      "Belagavi session",
+      "Karnataka winter session",
+      "women's reservation bill",
+      "delimitation bill",
+      "Rajya Sabha",
+      "Sensex",
+      "RBI policy",
+      "Gukesh",
+      "World Chess Championship",
+      "World Boxing Cup",
+      "Indian boxers"
+    ]
+  }
+}
