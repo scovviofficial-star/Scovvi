@@ -1,0 +1,326 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-04",
+  "date_label": "FRI · 4 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "Rajya Sabha passes delimitation bills, 177 to 65",
+      "narration": [
+        {
+          "say": "గురువారం రాజ్య సభ పునర్విభజన బిల్లులను ఆమోదించింది, అనుకూలంగా నూట డెబ్బై ఏడు, వ్యతిరేకంగా అరవై ఐదు ఓట్లు వచ్చాయి.",
+          "caption": "On Thursday, the Rajya Sabha passed the delimitation bills: 177 votes in favour, 65 against.",
+          "visual": {
+            "scene": "election",
+            "value": 177,
+            "suffix": "",
+            "label": "votes for · 65 against",
+            "kick": "DELIMITATION BILLS PASSED"
+          }
+        },
+        {
+          "say": "ఈ బిల్లులతో లోక్ సభ స్థానాలు ఐదు వందల యాభై నుంచి ఎనిమిది వందల యాభైకి పెరుగుతాయి, మహిళలకు ముప్పై మూడు శాతం రిజర్వేషన్ కు మార్గం సుగమం అవుతుంది.",
+          "caption": "With these bills, Lok Sabha seats rise from 550 to 850, paving the way for 33% reservation for women.",
+          "visuals": [
+            {
+              "scene": "parliament",
+              "from": 550,
+              "to": 850,
+              "label": "Lok Sabha seats",
+              "kick": "550 → 850 SEATS"
+            },
+            {
+              "scene": "stat",
+              "value": 33,
+              "suffix": "%",
+              "label": "reservation for women",
+              "icon": "people",
+              "kick": "33% FOR WOMEN"
+            }
+          ]
+        },
+        {
+          "say": "ఎస్సీ, ఎస్టీల ప్రాతినిధ్యం తగ్గుతుందని ఖర్గే ఆరోపించగా, వారి స్థానాలు కూడా యాభై శాతం పెరుగుతాయని అమిత్ షా అన్నారు.",
+          "caption": "Kharge alleged SC and ST representation would fall; Amit Shah said their seats will also rise by 50%.",
+          "visual": {
+            "scene": "debate",
+            "left": "LoP Kharge",
+            "left_quote": "SC/ST representation will fall",
+            "right": "HM Amit Shah",
+            "right_quote": "SC/ST seats will also rise 50%",
+            "kick": "TWO VIEWS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today – Delimitation (Second) Bill 2026 passed in Rajya Sabha; 177 vote in favour, 65 against, 3 Dec 2026",
+          "url": "https://www.businesstoday.in/india/story/delimitation-second-bill-2026-passed-in-rajya-sabha-177-vote-in-favour-65-against-571001-2026-12-03"
+        },
+        {
+          "name": "The Quint – Rajya Sabha approves Delimitation Bill with 177 votes, no abstentions, 3 Dec 2026",
+          "url": "https://www.thequint.com/news/breaking-news/rajya-sabha-delimitation-bill-passes-after-debate"
+        },
+        {
+          "name": "UNI – News digest at 1900 hrs on Dec 3, 2026",
+          "url": "https://www.uniindia.com/national/uni-news-digest-at-1900-hrs-on-dec-3-2026/265746"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "PM Modi in Tirupati for 61st police chiefs' conference",
+      "narration": [
+        {
+          "say": "ప్రధాని మోదీ ఇవాళ తిరుపతికి రానున్నారు, సాయంత్రం ఏడు గంటల ప్రాంతంలో శ్రీ వేంకటేశ్వర స్వామిని దర్శించుకుంటారు.",
+          "caption": "PM Modi is scheduled to arrive in Tirupati today and offer prayers to Sri Venkateswara Swamy around 7 PM.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Tirupati",
+              "sublabel": "PM Modi's visit · 4–6 Dec",
+              "kick": "PM MODI IN TIRUPATI"
+            },
+            {
+              "scene": "temple",
+              "kick": "DARSHAN AROUND 7 PM"
+            }
+          ]
+        },
+        {
+          "say": "తిరుపతి ఐసర్ లో జరిగే అరవై ఒకటో అఖిల భారత డీజీపీలు, ఐజీపీల సదస్సులో ఆయన పాల్గొంటారు.",
+          "caption": "At IISER Tirupati, he will take part in the 61st All India Conference of DGPs and IGPs.",
+          "visual": {
+            "scene": "stat",
+            "text": "61st",
+            "label": "DGsP/IGsP conference",
+            "icon": "people",
+            "kick": "TOP POLICE MEET"
+          }
+        },
+        {
+          "say": "ఉగ్రవాదం, సైబర్ ముప్పులు, మాదకద్రవ్యాలు, తీర భద్రతపై అక్కడ చర్చ జరగనుంది.",
+          "caption": "Terrorism, cyber threats, narcotics and coastal security are on the agenda there.",
+          "visual": {
+            "scene": "tech",
+            "kick": "TERROR · CYBER · DRUGS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "PMO India – PM to visit Andhra Pradesh and Tamil Nadu from 4-6 December, 3 Dec 2026",
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-to-visit-andhra-pradesh-and-tamil-nadu-from-4-6-december/?comment=disable"
+        },
+        {
+          "name": "NationPress – PM Modi to pray at Tirumala, attend 61st DGP meet in Tirupati, 3 Dec 2026",
+          "url": "https://www.nationpress.com/national/pm-modis-tirumala-visit-and-dgp-meet"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "RBI rate decision due today; Sensex slips 263 points",
+      "narration": [
+        {
+          "say": "రిజర్వ్ బ్యాంక్ ద్రవ్య విధాన నిర్ణయం ఇవాళ ఉదయం పది గంటలకు వెలువడే అవకాశం ఉంది, ప్రస్తుతం రెపో రేటు ఐదున్నర శాతం.",
+          "caption": "The RBI's monetary policy decision is expected today at 10 AM; the repo rate now stands at 5.5%.",
+          "visuals": [
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "4",
+              "event": "RBI policy · 10 AM",
+              "decor": "none",
+              "kick": "RBI DECISION TODAY"
+            },
+            {
+              "scene": "money",
+              "amount": 5.5,
+              "prefix": "",
+              "suffix": "%",
+              "label": "repo rate now",
+              "backdrop": "city",
+              "kick": "REPO RATE: 5.5%"
+            }
+          ]
+        },
+        {
+          "say": "రాయిటర్స్ సర్వేలో దాదాపు తొంభై శాతం ఆర్థికవేత్తలు, రెపో రేటు ఐదు పాయింట్ ఏడు ఐదు శాతానికి పెరగవచ్చని అంచనా వేశారు.",
+          "caption": "In a Reuters poll, nearly 90% of economists expect the repo rate to rise to 5.75%.",
+          "visual": {
+            "scene": "stat",
+            "value": 90,
+            "prefix": "~",
+            "suffix": "%",
+            "label": "of 61 economists see 5.75%",
+            "icon": "up",
+            "kick": "POLL: HIKE TO 5.75%"
+          }
+        },
+        {
+          "say": "నిర్ణయానికి ముందు, గురువారం సెన్సెక్స్ రెండు వందల అరవై మూడు పాయింట్లు తగ్గింది.",
+          "caption": "Ahead of the decision, the Sensex fell 263 points on Thursday.",
+          "visual": {
+            "scene": "market",
+            "direction": "down",
+            "index": "SENSEX",
+            "value": "83,367",
+            "change": "−263 (−0.31%)",
+            "kick": "SENSEX SLIPS 263 POINTS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo – RBI monetary policy meeting December 2–4, 2026: repo rate decision date, time and hike expectations, 2 Dec 2026",
+          "url": "https://www.kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations/"
+        },
+        {
+          "name": "Kotak Neo – Closing Bell, 3 December 2026: Sensex falls 263 points ahead of RBI policy",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"
+        },
+        {
+          "name": "The Open Press – Stock market today: Sensex falls 263 points, 3 Dec 2026",
+          "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-december-3-2026-closing"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Chess world title: Game 8 drawn, Sindarov leads 5–3",
+      "narration": [
+        {
+          "say": "ప్రపంచ చెస్ ఛాంపియన్ షిప్ ఎనిమిదో గేమ్ లో, డిఫెండింగ్ ఛాంపియన్ గుకేశ్, సిందరోవ్ డ్రా చేసుకున్నారు.",
+          "caption": "In game 8 of the World Chess Championship, defending champion Gukesh and Sindarov played a draw.",
+          "visual": {
+            "scene": "handshake",
+            "kick": "GUKESH–SINDAROV: DRAW"
+          }
+        },
+        {
+          "say": "సిందరోవ్ ఐదు పాయింట్లతో, గుకేశ్ మూడు పాయింట్లతో ఉన్నారు, ఇంకా ఆరు గేమ్ లు మిగిలి ఉన్నాయి.",
+          "caption": "Sindarov has 5 points and Gukesh 3, with six games still left.",
+          "visual": {
+            "scene": "stat",
+            "text": "5 – 3",
+            "label": "Sindarov leads · 6 left",
+            "icon": "people",
+            "kick": "SINDAROV LEADS 5–3"
+          }
+        },
+        {
+          "say": "తొమ్మిదో గేమ్ ఇవాళ రాత్రి ఏడున్నరకు జరగనుంది, టైటిల్ గెలవాలంటే ఏడున్నర పాయింట్లు కావాలి.",
+          "caption": "Game 9 is scheduled for tonight at 7:30; 7.5 points are needed to win the title.",
+          "visuals": [
+            {
+              "scene": "sport",
+              "sport": "chess",
+              "score": "GAME 9",
+              "kick": "TONIGHT · 7:30 PM IST"
+            },
+            {
+              "scene": "trophy",
+              "big": "7.5",
+              "label": "points to win the title",
+              "kick": "FIRST TO 7.5 WINS"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "FIDE – World Championship Match 2026, Game 8: Sindarov holds his ground with a solid draw, 3 Dec 2026",
+          "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-8-sindarov-holds-his-ground-with-a-solid-draw/"
+        },
+        {
+          "name": "ChessBase India – World Championship 2026 Game 8: another solid draw keeps Sindarov two points ahead, 3 Dec 2026",
+          "url": "https://chessbase.in/news/world-championship-2026-game-8-report"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Telangana sets up toll-free lines for land resurvey",
+      "narration": [
+        {
+          "say": "తెలంగాణలో భూ భారతి రీసర్వేపై రైతుల ఫిర్యాదుల కోసం, అన్ని జిల్లా కేంద్రాల్లో టోల్ ఫ్రీ నంబర్లు ఏర్పాటు చేయనున్నారు.",
+          "caption": "In Telangana, for farmers' complaints on the Bhu Bharati resurvey, toll-free numbers will be set up at all district headquarters.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "tg",
+              "label": "All district HQs",
+              "sublabel": "Bhu Bharati land resurvey",
+              "kick": "TOLL-FREE HELP FOR FARMERS"
+            },
+            {
+              "scene": "tech",
+              "kick": "TOLL-FREE HELPLINES"
+            }
+          ]
+        },
+        {
+          "say": "రెవెన్యూ మంత్రి పొంగులేటి శ్రీనివాస రెడ్డి, రైతులను కార్యాలయాలకు పిలవకుండా, అధికారులే గ్రామాలకు వెళ్లాలని ఆదేశించారు.",
+          "caption": "Revenue Minister Ponguleti Srinivasa Reddy ordered officials to visit villages instead of calling farmers to offices.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Minister Ponguleti",
+            "quote": "Go to the villages; don't call farmers to offices",
+            "kick": "OFFICIALS TO VILLAGES"
+          }
+        },
+        {
+          "say": "ప్రతి భూకమతానికి ప్రత్యేక భూ ఆధార్, జియో కోఆర్డినేట్లతో కొత్త పట్టాదారు పాసు పుస్తకాలు ఇవ్వడమే లక్ష్యం.",
+          "caption": "A unique Bhu Aadhaar for every land parcel and new pattadar passbooks with geo-coordinates: that is the goal.",
+          "visual": {
+            "scene": "farm",
+            "mood": "green",
+            "kick": "BHU AADHAAR FOR EVERY PLOT"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today – Telangana to set up toll-free numbers in districts amid land resurvey complaints, 3 Dec 2026",
+          "url": "https://telanganatoday.com/telangana-to-set-up-toll-free-numbers-in-districts-amid-land-resurvey-complaints"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 4 Dec 2026 | Delimitation Bills Pass, PM Modi in Tirupati #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. The Rajya Sabha passed the delimitation bills on 3 December with 177 votes in favour and 65 against, after the Lok Sabha passed them on 1 December. The bills raise Lok Sabha strength from 550 to 850 seats and pave the way for 33% reservation for women. LoP Mallikarjun Kharge alleged SC/ST representation would fall; Home Minister Amit Shah said SC/ST seats will also rise by 50% and southern states will not lose seats. The bills now need ratification by at least half of the state legislatures before going to the President.\n2. Andhra Pradesh: PM Modi is scheduled to arrive in Tirupati on 4 December and offer prayers at the Sri Venkateswara Swamy temple around 7 PM, then take part in the 61st All India Conference of DGsP/IGsP at IISER Tirupati. Counter-terrorism, cyber threats, narcotics control and coastal security are on the agenda; about 700 officers join virtually. On 6 December he visits the Subramaniya Swami temple at Thiruparankundram, Madurai.\n3. The RBI's monetary policy decision is expected on 4 December at 10 AM, with the repo rate at 5.50% after a 25-basis-point hike in October. Nearly 90% of 61 economists in a Reuters poll expect a 25 bp hike to 5.75%. The Sensex fell 263 points (0.31%) to 83,367.37 on 3 December ahead of the decision.\n4. World Chess Championship: game 8 between defending champion D. Gukesh and Javokhir Sindarov ended in a 41-move draw; Sindarov leads 5–3 with six games left. Game 9 is scheduled for 4 December at 7:30 PM IST, and 7.5 points win the title.\n5. Telangana: toll-free numbers will be set up at all district headquarters for farmers' queries and complaints on the Bhu Bharati land resurvey. Revenue Minister Ponguleti Srinivasa Reddy reviewed the survey with officials of nine districts and told officials to go to the villages instead of calling farmers to offices; the goal is a Bhu Aadhaar for every land parcel and new pattadar passbooks with geo-coordinates.",
+    "tags": [
+      "delimitation bill",
+      "Rajya Sabha",
+      "women's reservation",
+      "PM Modi Tirupati",
+      "DGP IGP conference",
+      "RBI policy",
+      "repo rate",
+      "Sensex",
+      "Gukesh",
+      "World Chess Championship",
+      "Bhu Bharati",
+      "Telangana farmers"
+    ]
+  }
+}
