@@ -1,0 +1,314 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-04",
+  "date_label": "FRI · 4 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "Rajya Sabha passes women's quota and delimitation bill",
+      "narration": [
+        {
+          "say": "ಮಹಿಳಾ ಮೀಸಲಾತಿ ಮತ್ತು ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ಮಸೂದೆಯನ್ನು, ಗುರುವಾರ ರಾಜ್ಯಸಭೆ ನೂರ ಎಪ್ಪತ್ತೇಳು ಪರ ಮತಗಳಿಂದ ಅಂಗೀಕರಿಸಿತು.",
+          "caption": "The women's reservation and delimitation bill was passed by the Rajya Sabha on Thursday, with 177 votes in favour.",
+          "visual": {
+            "scene": "parliament",
+            "from": 0,
+            "to": 177,
+            "label": "177 for · 65 against · 162 needed",
+            "kick": "RAJYA SABHA PASSES BILL"
+          }
+        },
+        {
+          "say": "ಮಸೂದೆಯಿಂದ ಲೋಕಸಭೆ ಸ್ಥಾನಗಳು ಗರಿಷ್ಠ ಎಂಟು ನೂರ ಐವತ್ತಕ್ಕೆ ಏರಿಕೆ, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೊಂಬತ್ತರಿಂದ ಮೂರನೇ ಒಂದು ಭಾಗ ಸ್ಥಾನಗಳು ಮಹಿಳೆಯರಿಗೆ ಮೀಸಲು.",
+          "caption": "With the bill, Lok Sabha seats rise to a maximum of 850, and from 2029 one-third of seats are reserved for women.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 850,
+              "from": 543,
+              "label": "Max Lok Sabha seats (now 543)",
+              "icon": "people",
+              "kick": "LOK SABHA: UP TO 850 SEATS"
+            },
+            {
+              "scene": "election",
+              "value": 33,
+              "suffix": "%",
+              "label": "Women's seats from 2029",
+              "kick": "ONE-THIRD FOR WOMEN"
+            }
+          ]
+        },
+        {
+          "say": "ಪುನರ್ವಿಂಗಡಣೆಯ ಸಮಯವನ್ನು ಖರ್ಗೆ ಪ್ರಶ್ನಿಸಿದರೆ, ದಕ್ಷಿಣ ರಾಜ್ಯಗಳು ಸ್ಥಾನ ಕಳೆದುಕೊಳ್ಳುವುದಿಲ್ಲ ಎಂದು ಅಮಿತ್ ಶಾ ಹೇಳಿದರು.",
+          "caption": "Congress's Kharge questioned the timing of delimitation, while Amit Shah said southern states will not lose seats.",
+          "visual": {
+            "scene": "debate",
+            "left": "Kharge",
+            "left_quote": "Questions the timing",
+            "right": "Amit Shah",
+            "right_quote": "South won't lose its seats",
+            "kick": "TWO VIEWS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Week, 3 Dec 2026",
+          "url": "https://www.theweek.in/news/india/2026/12/03/parliament-passes-women-reservation-bill.html"
+        },
+        {
+          "name": "IANS via IBTimes, 3 Dec 2026",
+          "url": "https://www.ibtimes.co.in/rajya-sabha-passes-delimitation-bill-2026-177-votes-favour-65-against-womens-reservation-bill-908880"
+        },
+        {
+          "name": "Dainik Jagran English, 3 Dec 2026",
+          "url": "https://english.dainikjagranmpcg.com/special-news/rajya-sabha-passes-women%E2%80%99s-reservation-delimitation-bills/article-48452"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "BJP protests in Belagavi; CM says Centre gave ₹0 relief",
+      "narration": [
+        {
+          "say": "ಬೆಳಗಾವಿಯಲ್ಲಿ ಗುರುವಾರ, ಬರ ಪರಿಹಾರ, ರೈತರ ಸಂಕಷ್ಟ ಮತ್ತು ಬೆಲೆ ಏರಿಕೆ ವಿರುದ್ಧ ಬಿಜೆಪಿ ಪ್ರತಿಭಟನೆ ನಡೆಸಿತು.",
+          "caption": "In Belagavi on Thursday, the BJP protested over drought relief, farmers' distress and price rise.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Belagavi",
+            "sublabel": "BJP protest · Dec 3",
+            "kick": "BJP PROTEST IN BELAGAVI"
+          }
+        },
+        {
+          "say": "ಸುಮಾರು ಐವತ್ತು ಲಕ್ಷ ರೈತರು ಸಂಕಷ್ಟದಲ್ಲಿದ್ದಾರೆ, ಧೈರ್ಯವಿದ್ದರೆ ವಿಧಾನಸಭೆ ವಿಸರ್ಜಿಸಿ ಎಂದು ವಿಜಯೇಂದ್ರ ಸವಾಲು ಹಾಕಿದರು.",
+          "caption": "Nearly 50 lakh farmers are in distress; dissolve the Assembly if you dare, BJP state chief Vijayendra challenged.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Vijayendra, BJP",
+            "quote": "Nearly 50 lakh farmers in distress",
+            "kick": "BJP: DISSOLVE THE ASSEMBLY"
+          }
+        },
+        {
+          "say": "ಕೇಂದ್ರಕ್ಕೆ ಕೇಳಿದ ಇಪ್ಪತ್ತೆರಡು ಸಾವಿರದ ನಾನೂರು ಕೋಟಿ ರೂಪಾಯಿ ಬರ ಪರಿಹಾರದಲ್ಲಿ, ಒಂದು ರೂಪಾಯಿಯೂ ಬಂದಿಲ್ಲ ಎಂದು ಸಿಎಂ ಶಿವಕುಮಾರ್ ಹೇಳಿದರು.",
+          "caption": "Of the ₹22,400 crore drought relief sought from the Centre, not a single rupee has come, CM Shivakumar said.",
+          "visual": {
+            "scene": "money",
+            "amount": 22400,
+            "prefix": "₹",
+            "suffix": " cr",
+            "label": "Sought · released: ₹0",
+            "backdrop": "dry",
+            "kick": "CM: CENTRE RELEASED ₹0"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "NationPress, 3 Dec 2026",
+          "url": "https://www.nationpress.com/national/bjp-dares-congress-to-dissolve-karnataka-house"
+        },
+        {
+          "name": "IANS via Punjab Kesari, 3 Dec 2026",
+          "url": "https://english.punjabkesari.com/india/karnataka-bjp-stages-massive-protest-against-cong-govt-in-belagavi-vijayendra-warns-of-statewide-agitation/"
+        },
+        {
+          "name": "PTI via Udayavani, 3 Dec 2026",
+          "url": "https://udayavani.com/karnataka/bjp-protests-against-cong-govt-over-drought-relief-farmers-distress-in-karnataka-878060?lang=en"
+        },
+        {
+          "name": "The Bengaluru Live, 3 Dec 2026",
+          "url": "https://thebengalurulive.com/drought-relief-zero-from-centre-cm-shivakumar-22400-crore-memorandum-226-taluks/"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex down 263 points; RBI rate decision today",
+      "narration": [
+        {
+          "say": "ಆರ್‌ಬಿಐ ನಿರ್ಧಾರಕ್ಕೂ ಮುನ್ನ, ಗುರುವಾರ ಸೆನ್ಸೆಕ್ಸ್ ಇನ್ನೂರ ಅರವತ್ತಮೂರು ಅಂಕ ಕುಸಿಯಿತು.",
+          "caption": "Ahead of the RBI decision, the Sensex fell 263 points on Thursday.",
+          "visual": {
+            "scene": "market",
+            "direction": "down",
+            "index": "SENSEX",
+            "value": "83,367.37",
+            "change": "−263 pts (−0.31%)",
+            "kick": "SENSEX DOWN 263 POINTS"
+          }
+        },
+        {
+          "say": "ಆರ್‌ಬಿಐ ಇಂದು ರೆಪೊ ದರ ನಿರ್ಧಾರ ಪ್ರಕಟಿಸಲಿದ್ದು, ಇಪ್ಪತ್ತೈದು ಬೇಸಿಸ್ ಪಾಯಿಂಟ್ ಏರಿಕೆಯ ಸಾಧ್ಯತೆಯನ್ನು ಕೆಲವು ವಿಶ್ಲೇಷಕರು ಚರ್ಚಿಸಿದ್ದಾರೆ.",
+          "caption": "The RBI announces its repo rate decision today; some analysts have discussed a possible 25 basis point hike.",
+          "visual": {
+            "scene": "calendar",
+            "month": "DEC",
+            "day": 4,
+            "event": "RBI RATE DECISION",
+            "decor": "none",
+            "kick": "RBI DECISION TODAY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo, 3 Dec 2026",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"
+        },
+        {
+          "name": "The Open Press, 3 Dec 2026",
+          "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-december-3-2026-closing"
+        }
+      ]
+    },
+    {
+      "category": "bengaluru",
+      "headline": "Bengaluru Jatre: 10-day city festival begins today",
+      "narration": [
+        {
+          "say": "ಬೆಂಗಳೂರಿನ ಸ್ವಂತ ಹಬ್ಬ, ಬೆಂಗಳೂರು ಜಾತ್ರೆ, ಇಂದಿನಿಂದ ಡಿಸೆಂಬರ್ ಹದಿಮೂರರವರೆಗೆ ಹತ್ತು ದಿನ ನಡೆಯಲಿದೆ.",
+          "caption": "Bengaluru's own festival, Bengaluru Jatre, runs from today until December 13, for 10 days.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Bengaluru",
+              "sublabel": "Bengaluru Jatre · Dec 4–13",
+              "kick": "BENGALURU JATRE BEGINS"
+            },
+            {
+              "scene": "calendar",
+              "month": "DEC",
+              "day": 4,
+              "event": "10 DAYS · TILL DEC 13",
+              "decor": "lamps",
+              "kick": "DEC 4 TO DEC 13"
+            }
+          ]
+        },
+        {
+          "say": "ಇಂದು ಸಂಜೆ ಎಂಜಿ ರಸ್ತೆಯಲ್ಲಿ, ಸುಮಾರು ಐನೂರು ಜಾನಪದ ಕಲಾವಿದರ ಮೆರವಣಿಗೆ ನಿಗದಿಯಾಗಿದೆ.",
+          "caption": "This evening on MG Road, a parade of about 500 folk artistes is scheduled.",
+          "visual": {
+            "scene": "stat",
+            "value": 500,
+            "label": "folk artistes · MG Road parade",
+            "icon": "people",
+            "kick": "500 FOLK ARTISTES"
+          }
+        },
+        {
+          "say": "ಇನ್ನೂರಕ್ಕೂ ಹೆಚ್ಚು ಕಾರ್ಯಕ್ರಮಗಳು ನಡೆಯಲಿದ್ದು, ಸರ್ಕಾರಿ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಪ್ರವೇಶ ಉಚಿತ.",
+          "caption": "More than 200 events are planned, and entry to government events is free.",
+          "visual": {
+            "scene": "city",
+            "kick": "200+ EVENTS · FREE ENTRY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI via ThePrint, 23 Nov 2026",
+          "url": "https://theprint.in/india/bengaluru-jatre-from-dec-4-13-to-showcase-citys-cultural-diversity/3106641/"
+        },
+        {
+          "name": "PTI via Oneindia, 24 Nov 2026",
+          "url": "https://www.oneindia.com/bengaluru/bengaluru-jatre-2026-10-day-citywide-festival-to-begin-on-december-4-with-200-events-8268323.html"
+        },
+        {
+          "name": "South First, 23 Nov 2026",
+          "url": "https://thesouthfirst.com/karnataka/bengaluru-jatre-to-showcase-karnatakas-folk-traditions-heritage-and-cultural-diversity-from-4-december/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "India win 12 medals at World Boxing Cup Finals",
+      "narration": [
+        {
+          "say": "ತಾಷ್ಕೆಂಟ್‌ನ ವಿಶ್ವ ಬಾಕ್ಸಿಂಗ್ ಕಪ್ ಫೈನಲ್ಸ್‌ನಲ್ಲಿ, ಭಾರತ ನಾಲ್ಕು ಬೆಳ್ಳಿ ಮತ್ತು ಎಂಟು ಕಂಚು ಸೇರಿ ಹನ್ನೆರಡು ಪದಕ ಗೆದ್ದಿತು.",
+          "caption": "At the World Boxing Cup Finals in Tashkent, India won 4 silver and 8 bronze, 12 medals in all.",
+          "visual": {
+            "scene": "trophy",
+            "big": "12",
+            "label": "medals · 4 silver · 8 bronze",
+            "kick": "INDIA WINS 12 MEDALS"
+          }
+        },
+        {
+          "say": "ಜ್ಯೋತಿ ಗುಲಿಯಾ, ಪೂನಂ, ಸನೇಹ್ ಮತ್ತು ಅಲ್ಫಿಯಾ ಪಠಾಣ್ ಫೈನಲ್‌ನಲ್ಲಿ ಸೋತು ಬೆಳ್ಳಿ ಪದಕ ಪಡೆದರು.",
+          "caption": "Jyoti Gulia, Poonam, Saneh and Alfiya Pathan lost their finals and took silver.",
+          "visual": {
+            "scene": "stat",
+            "text": "4 SILVER",
+            "label": "48kg · 54kg · 65kg · 80+kg",
+            "icon": "people",
+            "kick": "SILVER FOR FOUR WOMEN"
+          }
+        },
+        {
+          "say": "ಹದಿನೇಳು ಬಾಕ್ಸರ್‌ಗಳಿಂದ ಹನ್ನೆರಡು ಪದಕ, ಇದು ಉತ್ತಮ ಫಲಿತಾಂಶ ಎಂದು ಬಿಎಫ್‌ಐ ಅಧ್ಯಕ್ಷ ಅಜಯ್ ಸಿಂಗ್ ಹೇಳಿದರು.",
+          "caption": "12 medals from 17 boxers is a strong result, BFI President Ajay Singh said.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Ajay Singh, BFI",
+            "quote": "A strong result for Indian boxing",
+            "kick": "17 BOXERS, 12 MEDALS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "India.com, 3 Dec 2026",
+          "url": "https://www.india.com/sports/others/4-silver-8-bronze-indian-boxers-return-with-12-medal-haul-from-world-boxing-cup-finals-in-tashkent-8550239/"
+        },
+        {
+          "name": "RevSportz, 3 Dec 2026",
+          "url": "https://revsportz.in/world-boxing-cup-finals-india-finish-with-12-medals-four-silver-and-eight-bronze/"
+        },
+        {
+          "name": "Daijiworld, 3 Dec 2026",
+          "url": "https://daijiworld.com/news/newsDisplay?newsID=1337027"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 4 Dec 2026 | Bengaluru Jatre, Women's Quota Bill #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. The Rajya Sabha passed the Constitution (132nd Amendment) Bill on women's reservation and delimitation on Thursday, 177 votes to 65; it needed 162. The bill raises the Lok Sabha's maximum strength to 850 and reserves one-third of seats for women from 2029. Congress's Mallikarjun Kharge questioned the timing and basis of delimitation; Amit Shah said southern states will not lose their existing Lok Sabha seats. The amendment now needs ratification by at least half of the state legislatures and the President's assent.\n2. Karnataka: the BJP protested at Malini City Grounds, Belagavi, during the legislature's winter session over drought relief, farmers' distress and price rise. State BJP president B Y Vijayendra said nearly 50 lakh farmers are in difficulty and dared the government to dissolve the Assembly. CM D K Shivakumar said the Centre has released nothing of the ₹22,400.58 crore drought relief Karnataka has sought since September for 226 taluks.\n3. The Sensex fell 263.32 points (0.31%) to 83,367.37 and the Nifty closed at 25,648.50 as caution ahead of the RBI policy weighed on banks and IT; pharma stocks gained. The RBI announces its rate decision today, December 4; some analysts have discussed a possible 25 basis point repo rate hike.\n4. Bengaluru Jatre, the city's own 10-day festival organised by the Greater Bengaluru Authority, runs from today until December 13 with more than 200 programmes. About 500 folk artistes are scheduled to parade on MG Road this evening. Entry to government-organised programmes is free.\n5. World Boxing Cup Finals, Tashkent: India won 12 medals, 4 silver and 8 bronze, from a 17-member team. Jyoti Gulia (48kg), Poonam (54kg), Saneh (65kg) and Alfiya Pathan (80+kg) took silver after losing their finals. BFI President Ajay Singh called it a strong result for Indian boxing.",
+    "tags": [
+      "Bengaluru Jatre",
+      "Belagavi protest",
+      "Karnataka drought relief",
+      "Vijayendra",
+      "DK Shivakumar",
+      "women's reservation bill",
+      "delimitation bill",
+      "Rajya Sabha",
+      "Sensex",
+      "RBI policy",
+      "World Boxing Cup",
+      "Indian boxers"
+    ]
+  }
+}
