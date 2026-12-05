@@ -1,0 +1,290 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-05",
+  "date_label": "SAT · 5 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "business",
+      "headline": "RBI hikes repo rate by 50 basis points to 6%",
+      "narration": [
+        {
+          "say": "ಶುಕ್ರವಾರ ಆರ್‌ಬಿಐ, ರೆಪೊ ದರವನ್ನು ಶೇಕಡಾ ಐದೂವರೆಯಿಂದ ಶೇಕಡಾ ಆರಕ್ಕೆ ಏರಿಸಿತು.",
+          "caption": "On Friday, the RBI raised the repo rate from 5.5% to 6%.",
+          "visual": {
+            "scene": "stat",
+            "value": "6.0",
+            "from": 5.5,
+            "suffix": "%",
+            "label": "Repo rate · up 50 basis points",
+            "icon": "up",
+            "kick": "RBI HIKES RATE TO 6%"
+          }
+        },
+        {
+          "say": "ಹಣದುಬ್ಬರ ಶೇಕಡಾ ಆರರ ಮಿತಿ ದಾಟಿದೆ ಎಂದು ಗವರ್ನರ್ ಸಂಜಯ್ ಮಲ್ಹೋತ್ರಾ ಹೇಳಿದರು, ಇದರಿಂದ ಸಾಲಗಳ ಇಎಂಐ ಹೆಚ್ಚಾಗಬಹುದು.",
+          "caption": "Inflation has crossed the 6% limit, Governor Sanjay Malhotra said; loan EMIs may rise.",
+          "visuals": [
+            {
+              "scene": "speaker",
+              "who": "Sanjay Malhotra",
+              "quote": "Inflation has crossed the 6% upper limit",
+              "kick": "INFLATION ABOVE 6% LIMIT"
+            },
+            {
+              "scene": "stat",
+              "text": "EMI",
+              "label": "Home · auto · personal loans",
+              "icon": "home",
+              "kick": "LOAN EMIs MAY RISE"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard, 4 Dec 2026",
+          "url": "https://www.business-standard.com/amp/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html"
+        },
+        {
+          "name": "Business Today, 4 Dec 2026",
+          "url": "https://www.businesstoday.in/latest/economy/story/rbi-hikes-repo-rate-by-50-bps-maintains-calibrated-tightening-stance-571176-2026-12-04"
+        },
+        {
+          "name": "Kotak Neo, 4 Dec 2026",
+          "url": "https://www.kotakneo.com/news/market-news/stock-market-rebounds-as-sensex-nifty-break-losing-streak/"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Karnataka brings AI University Bill; ₹200 cr grant",
+      "narration": [
+        {
+          "say": "ಬೆಳಗಾವಿಯಲ್ಲಿ ಗುರುವಾರ, ಸಚಿವ ಪ್ರಿಯಾಂಕ್ ಖರ್ಗೆ ಎಐ ವಿಶ್ವವಿದ್ಯಾಲಯ ಮಸೂದೆಯನ್ನು ವಿಧಾನಸಭೆಯಲ್ಲಿ ಮಂಡಿಸಿದರು.",
+          "caption": "In Belagavi on Thursday, Minister Priyank Kharge introduced the AI University Bill in the Assembly.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Belagavi",
+            "sublabel": "AI University Bill · Dec 3",
+            "kick": "KARNATAKA AI UNIVERSITY"
+          }
+        },
+        {
+          "say": "ಇದಕ್ಕೆ ಇನ್ನೂರು ಕೋಟಿ ರೂಪಾಯಿ ಅನುದಾನಕ್ಕೆ ಸಂಪುಟ ಒಪ್ಪಿಗೆ ನೀಡಿದ್ದು, ಎಲ್ಲಾ ಜಿಲ್ಲೆಗಳಿಗೂ ಪ್ರಯೋಜನ ತಲುಪಿಸುವ ಉದ್ದೇಶವಿದೆ.",
+          "caption": "The cabinet has approved a ₹200 crore grant for it, and it aims to reach all districts.",
+          "visuals": [
+            {
+              "scene": "money",
+              "amount": 200,
+              "prefix": "₹",
+              "suffix": " cr",
+              "label": "Grant · land cost not included",
+              "backdrop": "city",
+              "kick": "₹200 CRORE GRANT"
+            },
+            {
+              "scene": "education",
+              "kick": "BENEFITS FOR ALL DISTRICTS"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI via ThePrint, 3 Dec 2026",
+          "url": "https://theprint.in/india/karnataka-introduces-bill-to-set-up-ai-university/3117144/"
+        },
+        {
+          "name": "Vartha Bharati, 4 Dec 2026",
+          "url": "https://english.varthabharati.in/karnataka/four-bills-including-karnataka-ai-university-bill-introduced-in-assembly-during-winter-session-in-belagavi-2295849"
+        },
+        {
+          "name": "The Bengaluru Live, 4 Dec 2026",
+          "url": "https://thebengalurulive.com/karnataka-artificial-intelligence-university-bill-2026-cabinet-approves-200-crore-grant-hub-and-spoke-model-for-all-districts/"
+        },
+        {
+          "name": "NationPress, 4 Dec 2026",
+          "url": "https://www.nationpress.com/national/karnataka-cabinet-clears-ai-university-bill"
+        }
+      ]
+    },
+    {
+      "category": "national",
+      "headline": "Parliament's Winter Session set for Dec 21 to 30",
+      "narration": [
+        {
+          "say": "ಸಂಸತ್ತಿನ ಚಳಿಗಾಲದ ಅಧಿವೇಶನ ಡಿಸೆಂಬರ್ ಇಪ್ಪತ್ತೊಂದರಿಂದ ಮೂವತ್ತರವರೆಗೆ ನಡೆಯಲಿದೆ ಎಂದು ಸಚಿವ ಕಿರಣ್ ರಿಜಿಜು ಪ್ರಕಟಿಸಿದರು.",
+          "caption": "Parliament's Winter Session will run from December 21 to 30, Minister Kiren Rijiju announced.",
+          "visual": {
+            "scene": "calendar",
+            "month": "DEC",
+            "day": 21,
+            "event": "WINTER SESSION · TILL DEC 30",
+            "decor": "none",
+            "kick": "WINTER SESSION: DEC 21–30"
+          }
+        },
+        {
+          "say": "ಇದಕ್ಕೂ ಮುನ್ನ ಶುಕ್ರವಾರ, ರಾಷ್ಟ್ರಪತಿ ದ್ರೌಪದಿ ಮುರ್ಮು ಉಭಯ ಸದನಗಳ ಹಿಂದಿನ ಅಧಿವೇಶನವನ್ನು ಅಧಿಕೃತವಾಗಿ ಮುಕ್ತಾಯಗೊಳಿಸಿದರು.",
+          "caption": "Earlier on Friday, President Droupadi Murmu formally prorogued both Houses.",
+          "visual": {
+            "scene": "parliament",
+            "from": 0,
+            "to": 113,
+            "label": "days since Aug 13 adjournment",
+            "kick": "BOTH HOUSES PROROGUED"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Oneindia, 4 Dec 2026",
+          "url": "https://www.oneindia.com/india/parliament-winter-session-from-december-21-to-30-president-murmu-prorogues-both-houses-after-113-da-8279649.html"
+        },
+        {
+          "name": "Dynamite News, 4 Dec 2026",
+          "url": "https://www.dynamitenews.com/national/parliament-winter-session-2026-december-21-to-30-dates"
+        }
+      ]
+    },
+    {
+      "category": "bengaluru",
+      "headline": "Cauvery Stage 6: ₹8,540.50 cr for 6 TMC more water",
+      "narration": [
+        {
+          "say": "ಬೆಂಗಳೂರಿಗೆ ಎಂಟು ಸಾವಿರದ ಐನೂರ ನಲವತ್ತೂವರೆ ಕೋಟಿ ರೂಪಾಯಿಯ ಕಾವೇರಿ ಆರನೇ ಹಂತದ ಯೋಜನೆಗೆ ಸಂಪುಟ ಒಪ್ಪಿಗೆ ನೀಡಿದೆ.",
+          "caption": "For Bengaluru, the cabinet has approved the ₹8,540.50 crore Cauvery Stage 6 project.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Bengaluru",
+              "sublabel": "Cauvery Stage 6 water project",
+              "kick": "CAUVERY STAGE 6 CLEARED"
+            },
+            {
+              "scene": "money",
+              "amount": 8540.5,
+              "prefix": "₹",
+              "suffix": " cr",
+              "label": "Cauvery Stage 6 project cost",
+              "backdrop": "city",
+              "kick": "₹8,540.50 CRORE PROJECT"
+            }
+          ]
+        },
+        {
+          "say": "ಇದರಿಂದ ನಗರಕ್ಕೆ ಹೆಚ್ಚುವರಿ ಆರು ಟಿಎಂಸಿ ಕಾವೇರಿ ನೀರು ಸಿಗಲಿದೆ, ಈಗ ನಗರಕ್ಕೆ ಇಪ್ಪತ್ತೊಂಬತ್ತು ಟಿಎಂಸಿ ನೀರು ಬರುತ್ತಿದೆ.",
+          "caption": "This will bring the city an additional 6 TMC of Cauvery water; it now receives 29 TMC.",
+          "visual": {
+            "scene": "stat",
+            "value": 6,
+            "prefix": "+",
+            "suffix": " TMC",
+            "label": "More Cauvery water · now 29 TMC",
+            "icon": "water",
+            "kick": "6 TMC MORE FOR BENGALURU"
+          }
+        },
+        {
+          "say": "ಆನೇಕಲ್, ನೆಲಮಂಗಲ, ದೇವನಹಳ್ಳಿ ಸೇರಿದಂತೆ ಹೊರವಲಯಗಳಿಗೆ ನೀರು ಪೂರೈಸುವ ನಿರೀಕ್ಷೆಯಿದೆ.",
+          "caption": "It is expected to supply outer areas like Anekal, Nelamangala and Devanahalli.",
+          "visual": {
+            "scene": "city",
+            "kick": "WATER FOR OUTER AREAS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Bengaluru Live, 4 Dec 2026",
+          "url": "https://thebengalurulive.com/cauvery-stage-6-cabinet-approves-854050-crore-project-to-bring-additional-6-tmc-of-water-to-bengaluru/"
+        },
+        {
+          "name": "NationPress, 4 Dec 2026",
+          "url": "https://www.nationpress.com/national/cauvery-stage-6-report-gets-approval"
+        },
+        {
+          "name": "Deccan Herald, 3 Dec 2026",
+          "url": "https://www.deccanherald.com/india/karnataka/bengaluru/cabinet-approves-revised-dpr-to-bring-additional-6-tmc-of-cauvery-water-to-bengaluru-4239928"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Suruchi Singh wins bronze at ISSF World Cup Final",
+      "narration": [
+        {
+          "say": "ರೋಮ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ಐಎಸ್‌ಎಸ್‌ಎಫ್ ವಿಶ್ವಕಪ್ ಫೈನಲ್‌ನಲ್ಲಿ, ಶುಕ್ರವಾರ ಮಹಿಳೆಯರ ಹತ್ತು ಮೀಟರ್ ಏರ್ ಪಿಸ್ತೂಲ್‌ನಲ್ಲಿ ಸುರುಚಿ ಸಿಂಗ್ ಕಂಚಿನ ಪದಕ ಗೆದ್ದರು.",
+          "caption": "At the ISSF World Cup Final in Rome, Suruchi Singh won bronze in the women's 10m air pistol on Friday.",
+          "visual": {
+            "scene": "trophy",
+            "big": "BRONZE",
+            "label": "Women's 10m air pistol · Rome",
+            "kick": "SURUCHI WINS BRONZE"
+          }
+        },
+        {
+          "say": "ಸುರುಚಿ ಇನ್ನೂರ ಇಪ್ಪತ್ತೆರಡು ದಶಮಾಂಶ ಮೂರು ಅಂಕ ಗಳಿಸಿದರು, ಈಶಾ ಸಿಂಗ್ ನಾಲ್ಕನೇ ಸ್ಥಾನ ಪಡೆದರು.",
+          "caption": "Suruchi scored 222.3, and Esha Singh finished fourth.",
+          "visual": {
+            "scene": "stat",
+            "value": 222.3,
+            "label": "Suruchi's score · Esha Singh 4th",
+            "icon": "people",
+            "kick": "SURUCHI SCORES 222.3"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "IANS, 5 Dec 2026",
+          "url": "https://ianslive.in/suruchi-wins-bronze-in-womens-10m-air-pistol-at-issf-wc-final-in-rome--20261204234957"
+        },
+        {
+          "name": "ANI via The Tribune, 4 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/sports/suruchi-settles-with-bronze-in-10m-air-pistol-as-veronika-major-clinches-gold-at-issf-world-cup-final/"
+        },
+        {
+          "name": "NationPress, 5 Dec 2026",
+          "url": "https://www.nationpress.com/sports/suruchi-wins-air-pistol-bronze-in-rome"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 5 Dec 2026 | RBI Hikes Rate to 6%, Cauvery Stage 6 #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. The RBI's Monetary Policy Committee raised the repo rate by 50 basis points to 6%, from 5.5%, and kept its 'calibrated tightening' stance, Governor Sanjay Malhotra announced on Friday, December 4. The SDF rate is now 5.75% and the MSF and Bank Rate 6.25%. Malhotra said retail inflation has crossed the upper limit of the RBI's 6% tolerance band and is now projected to remain above or close to 6% over the next three quarters; the RBI projects FY27 GDP growth at 7.5% and CPI inflation at 5.3%. A higher repo rate can raise EMIs on home, auto and personal loans after lenders reset rates. The Sensex still gained over 425 points to close at 83,796.94 (+0.52%).\n2. Karnataka: IT and BT Minister Priyank Kharge introduced the Karnataka Artificial Intelligence University Bill, 2026 in the Legislative Assembly in Belagavi on Thursday. The CM's office said on Friday the cabinet has approved a ₹200 crore grant, excluding the cost of land. The university is planned on a hub-and-spoke model to reach all districts, with diploma, undergraduate, postgraduate and doctoral courses and AI research.\n3. Parliament's Winter Session will be held from December 21 to 30, Parliamentary Affairs Minister Kiren Rijiju announced, after President Droupadi Murmu prorogued both Houses on Friday, 113 days after they were adjourned sine die on August 13. In a special sitting from November 30 to December 3, Parliament passed three connected bills on women's reservation and delimitation.\n4. Bengaluru: the state cabinet has approved the revised project report for the ₹8,540.50 crore Cauvery Stage 6 project, which will bring the city an additional 6 TMC of Cauvery water; the city now receives 29 TMC. It is expected to supply outer areas including Anekal, Nelamangala and Devanahalli. About 58% of the cost (58.36%) is to be funded by a JICA loan and the rest by BWSSB.\n5. ISSF World Cup Final, Rome: Suruchi Singh won bronze in the women's 10m air pistol with 222.3. Hungary's Veronika Major took gold (243.5) and China's Yao Qianxun silver (241.9). Esha Singh finished fourth and Sainyam seventh in the eight-shooter final. The World Cup Final runs until December 8.",
+    "tags": [
+      "RBI repo rate",
+      "RBI rate hike",
+      "Sanjay Malhotra",
+      "Sensex",
+      "Karnataka AI University",
+      "Priyank Kharge",
+      "Parliament Winter Session",
+      "Kiren Rijiju",
+      "Cauvery Stage 6",
+      "Bengaluru water",
+      "Suruchi Singh",
+      "ISSF World Cup Final"
+    ]
+  }
+}
