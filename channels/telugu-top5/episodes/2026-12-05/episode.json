@@ -1,0 +1,325 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-05",
+  "date_label": "SAT · 5 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "business",
+      "headline": "RBI hikes repo rate by 50 bps to 6%; Sensex up 430",
+      "narration": [
+        {
+          "say": "శుక్రవారం రిజర్వ్ బ్యాంక్ రెపో రేటును యాభై బేసిస్ పాయింట్లు పెంచి, ఆరు శాతానికి చేర్చింది.",
+          "caption": "On Friday, the RBI raised the repo rate by 50 basis points, taking it to 6%.",
+          "visual": {
+            "scene": "money",
+            "amount": 6,
+            "prefix": "",
+            "suffix": "%",
+            "label": "repo rate · was 5.5%",
+            "backdrop": "city",
+            "kick": "RBI HIKES RATE TO 6%"
+          }
+        },
+        {
+          "say": "మార్కెట్లు ఇరవై ఐదు బేసిస్ పాయింట్ల పెంపునే ఊహించాయి, ద్రవ్యోల్బణంపై ముందస్తు చర్యగా విశ్లేషకులు దీన్ని చూస్తున్నారు.",
+          "caption": "Markets had expected only a 25 basis point hike; analysts see it as an early move against inflation.",
+          "visual": {
+            "scene": "stat",
+            "text": "50 vs 25",
+            "label": "bps hike vs market expectation",
+            "icon": "up",
+            "kick": "BIGGER THAN EXPECTED"
+          }
+        },
+        {
+          "say": "బ్యాంకు షేర్ల జోరుతో సెన్సెక్స్ నాలుగు వందల ముప్పై పాయింట్లు పెరిగి, మూడు రోజుల నష్టాలకు బ్రేక్ వేసింది.",
+          "caption": "Led by bank stocks, the Sensex rose 430 points, ending a three-day losing run.",
+          "visual": {
+            "scene": "market",
+            "direction": "up",
+            "index": "SENSEX",
+            "value": "83,797",
+            "change": "+430 (+0.52%)",
+            "kick": "SENSEX UP 430 POINTS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Free Press Journal – Sensex rebounds 430 points after RBI rate hike, Nifty closes near 25,700, 4 Dec 2026",
+          "url": "https://www.freepressjournal.in/business/sensex-rebounds-430-points-after-rbi-rate-hike-nifty-closes-near-25700"
+        },
+        {
+          "name": "NationPress – Sensex rises 430 points as RBI's 50 bps hike lifts bank stocks, 4 Dec 2026",
+          "url": "https://www.nationpress.com/business/sensex-gains-430-as-rbi-hike-lifts-banks"
+        },
+        {
+          "name": "Testbook – RBI repo rate 2026-27: MPC policy decision and highlights, 4 Dec 2026",
+          "url": "https://testbook.com/news/rbi-repo-rate-2026-27-highlights/"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "AP local polls: NDA wins 115 of 123 mayor and chair posts",
+      "narration": [
+        {
+          "say": "ఆంధ్రప్రదేశ్ స్థానిక సంస్థల ఎన్నికల్లో, నూట ఇరవై మూడు మేయర్, మున్సిపల్ చైర్ పర్సన్ పదవుల్లో నూట పదిహేను ఎన్డీఏ కూటమి గెలుచుకుంది.",
+          "caption": "In Andhra Pradesh's local body polls, of 123 mayor and municipal chairperson posts, the NDA alliance won 115.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Local body polls",
+              "sublabel": "Results · NDA vs YSRCP",
+              "kick": "AP LOCAL POLL RESULTS"
+            },
+            {
+              "scene": "election",
+              "value": 115,
+              "suffix": "",
+              "label": "of 123 mayor & chair posts",
+              "kick": "NDA: 115 OF 123"
+            }
+          ]
+        },
+        {
+          "say": "ఇరవై ఎనిమిది జిల్లా పరిషత్తుల్లో ఇరవై ఏడు ఎన్డీఏకు దక్కాయి, ఓట్ల వాటా ఎన్డీఏకు యాభై ఎనిమిది శాతం, వైఎస్ఆర్సీపీకి ముప్పై ఎనిమిది శాతం.",
+          "caption": "Of 28 Zilla Parishads, 27 went to the NDA; vote share: NDA 58%, YSRCP 38%.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "text": "27 / 28",
+              "label": "Zilla Parishads won by NDA",
+              "icon": "people",
+              "kick": "27 OF 28 ZILLA PARISHADS"
+            },
+            {
+              "scene": "election",
+              "value": 58,
+              "suffix": "%",
+              "label": "NDA vote share · YSRCP 38%",
+              "kick": "VOTE SHARE: 58% vs 38%"
+            }
+          ]
+        },
+        {
+          "say": "ఇది ప్రజల తీర్పు అని ముఖ్యమంత్రి చంద్రబాబు నాయుడు అనగా, ఎన్నికల్లో అక్రమాలు జరిగాయని వైఎస్ఆర్సీపీ నేతలు రాష్ట్ర ఎన్నికల సంఘానికి ఫిర్యాదు చేశారు.",
+          "caption": "CM Chandrababu Naidu called it the people's mandate, while YSRCP leaders complained of irregularities to the State Election Commission.",
+          "visual": {
+            "scene": "debate",
+            "left": "CM Naidu",
+            "left_quote": "People's mandate for coalition",
+            "right": "YSRCP leaders",
+            "right_quote": "Irregularities; complaint to SEC",
+            "kick": "TWO VIEWS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Hans India – NDA sweeps local polls, Naidu hails people's mandate, 4 Dec 2026",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/nda-sweeps-local-polls-naidu-hails-peoples-mandate-1148338"
+        },
+        {
+          "name": "Asianet Newsable (ANI) – YSRCP leaders raise alarm over Andhra local poll rigging, petition State Election Commission, 3 Dec 2026",
+          "url": "https://newsable.asianetnews.com/india/ysrcp-leaders-raise-alarm-over-widespread-andhra-local-poll-rigging-articleshow-94pf4gs"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Chess world title: Game 9 drawn, Sindarov leads 5.5–3.5",
+      "narration": [
+        {
+          "say": "ప్రపంచ చెస్ ఛాంపియన్ షిప్ తొమ్మిదో గేమ్ లో గుకేశ్, సిందరోవ్ డ్రా చేసుకున్నారు, ఇద్దరూ గెలుపు అవకాశాలను చేజార్చుకున్నారు.",
+          "caption": "In game 9 of the World Chess Championship, Gukesh and Sindarov drew; both missed winning chances.",
+          "visual": {
+            "scene": "sport",
+            "sport": "chess",
+            "score": "GAME 9 · DRAW",
+            "kick": "GAME 9: A WILD DRAW"
+          }
+        },
+        {
+          "say": "సిందరోవ్ ఐదున్నర పాయింట్లతో, గుకేశ్ మూడున్నర పాయింట్లతో ఉన్నారు, ఇంకా ఐదు గేమ్ లు మిగిలి ఉన్నాయి.",
+          "caption": "Sindarov has 5.5 points and Gukesh 3.5, with five games still left.",
+          "visual": {
+            "scene": "stat",
+            "text": "5.5 – 3.5",
+            "label": "Sindarov leads · 5 games left",
+            "icon": "people",
+            "kick": "SINDAROV LEADS 5.5–3.5"
+          }
+        },
+        {
+          "say": "శనివారం విశ్రాంతి రోజు, ఆదివారం జరిగే పదో గేమ్ లో గుకేశ్ తెల్ల పావులతో ఆడతారు.",
+          "caption": "Saturday is a rest day; in game 10 on Sunday, Gukesh will play with the white pieces.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "6",
+            "event": "Game 10 · Gukesh has White",
+            "decor": "none",
+            "kick": "GAME 10 ON SUNDAY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Asianet Newsable (ANI) – World Chess Championship: Gukesh and Sindarov draw after thriller, 5 Dec 2026",
+          "url": "https://newsable.asianetnews.com/sports/world-chess-championship-gukesh-and-sindarov-draw-after-thriller-articleshow-8wm7yaa"
+        },
+        {
+          "name": "ESPN – Gukesh vs Sindarov, FIDE World Chess Championship 2026 game 9, 4 Dec 2026",
+          "url": "https://www.espn.com/chess/story/_/id/50683423/gukesh-sindarov-live-fide-world-chess-championship-2026-game-9-latest-updates"
+        }
+      ]
+    },
+    {
+      "category": "defence",
+      "headline": "Navy Day marks 55 years since Operation Trident",
+      "narration": [
+        {
+          "say": "డిసెంబర్ నాలుగున భారత నౌకాదళ దినోత్సవం జరిగింది, ఈసారి ఆపరేషన్ ట్రైడెంట్ కు యాభై ఐదేళ్లు పూర్తయ్యాయి.",
+          "caption": "December 4 was Navy Day; this year marks 55 years since Operation Trident.",
+          "visual": {
+            "scene": "warship",
+            "big": "55",
+            "label": "years since Operation Trident",
+            "kick": "NAVY DAY · 55 YEARS"
+          }
+        },
+        {
+          "say": "పందొమ్మిది వందల డెబ్బై ఒకటి యుద్ధంలో, ఆ ఆపరేషన్ లో భారత మిసైల్ బోట్లు కరాచీ ఓడరేవుపై దాడి చేశాయి.",
+          "caption": "In the 1971 war, in that operation, Indian missile boats struck Karachi harbour.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "4",
+            "event": "1971 · Operation Trident",
+            "decor": "none",
+            "kick": "1971: KARACHI STRIKE"
+          }
+        },
+        {
+          "say": "ముంబై, విశాఖపట్నం, కొచ్చిలో నౌకాదళ ప్రదర్శనలు జరిగాయి, నౌకాదళ ధైర్యానికి దేశం గర్విస్తోందని ప్రధాని మోదీ అన్నారు.",
+          "caption": "Naval displays were held in Mumbai, Visakhapatnam and Kochi; PM Modi said the nation is proud of the Navy's courage.",
+          "visuals": [
+            {
+              "scene": "warship",
+              "big": "3",
+              "label": "Mumbai · Visakhapatnam · Kochi",
+              "kick": "NAVAL DISPLAYS"
+            },
+            {
+              "scene": "speaker",
+              "who": "PM Modi",
+              "quote": "Proud of their courage",
+              "kick": "NATION IS PROUD"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "GKToday – Indian Navy Day 2026 marks 55 years since Operation Trident, 4 Dec 2026",
+          "url": "https://www.gktoday.in/indian-navy-day-2026-marks-55-years-since-operation-trident/"
+        },
+        {
+          "name": "Bombay Samachar – Indian Navy Day 2026: PM Modi, Rajnath Singh extend greetings; Mumbai hosts grand celebrations, 4 Dec 2026",
+          "url": "https://english.bombaysamachar.com/india-news/indian-navy-day-2026-mumbai-celebrations-pm-modi/"
+        },
+        {
+          "name": "NationPress – Rajnath Singh greets Indian Navy on Navy Day 2026, 4 Dec 2026",
+          "url": "https://www.nationpress.com/national/rajnath-singh-greets-navy-on-navy-day-2026"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Telangana to host Khelo India Youth Games, Dec 11–22",
+      "narration": [
+        {
+          "say": "ఎనిమిదో ఖేలో ఇండియా యూత్ గేమ్స్ కు, డిసెంబర్ పదకొండు నుంచి ఇరవై రెండు వరకు తెలంగాణ ఆతిథ్యం ఇవ్వనుంది.",
+          "caption": "For the 8th Khelo India Youth Games, Telangana will play host from December 11 to 22.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "tg",
+              "label": "Khelo India",
+              "sublabel": "8th Youth Games · 11–22 Dec",
+              "kick": "KHELO INDIA IN TELANGANA"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "11",
+              "event": "Games open · till Dec 22",
+              "decor": "none",
+              "kick": "DEC 11 TO DEC 22"
+            }
+          ]
+        },
+        {
+          "say": "క్రీడల మంత్రి వాకిటి శ్రీహరి, హైదరాబాద్ సచివాలయంలో ఏర్పాట్లపై ఉన్నత స్థాయి సమీక్ష నిర్వహించారు.",
+          "caption": "Sports Minister Vakiti Srihari held a high-level review of the arrangements at the Secretariat in Hyderabad.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Minister Srihari",
+            "quote": "No inconvenience for visiting athletes",
+            "kick": "REVIEW IN HYDERABAD"
+          }
+        },
+        {
+          "say": "ప్రభుత్వ గురుకులాల్లో ఎనిమిది నుంచి పదో తరగతి, ఇంటర్ విద్యార్థులు పోటీలను నేరుగా చూసేలా ప్రత్యేక ప్రణాళిక సిద్ధమవుతోంది.",
+          "caption": "For students of Classes 8 to 10 and Intermediate in government residential schools to watch the events live, a special plan is being prepared.",
+          "visual": {
+            "scene": "education",
+            "kick": "STUDENTS TO WATCH LIVE"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today – Telangana aims to set national benchmark with Khelo India Youth Games 2026, 4 Dec 2026",
+          "url": "https://telanganatoday.com/telangana-aims-to-set-national-benchmark-with-khelo-india-youth-games-2026"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 5 Dec 2026 | RBI Hikes Rate to 6%, NDA Sweeps AP Local Polls #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. The RBI raised the repo rate by 50 basis points to 6% on 4 December, keeping its stance of calibrated tightening; markets had expected a 25-basis-point increase, and analysts saw the bigger hike as a front-loaded move against inflation. Led by bank stocks, the Sensex rose 429.57 points (0.52%) to 83,796.94 and the Nifty gained 50.40 points to 25,698.90, ending a three-session losing streak.\n2. Andhra Pradesh: in the local body elections, the NDA won 115 of the 123 mayor and municipal chairperson posts, 4,021 of 4,945 municipal wards, 575 of 659 ZPTC seats and 27 of the 28 Zilla Parishads, with a 58.41% vote share against the YSRCP's 38.06%. CM Chandrababu Naidu called it a resounding victory reflecting people's confidence in the coalition government; a YSRCP delegation petitioned the State Election Commission alleging irregularities and said it would go to court.\n3. World Chess Championship: game 9 between Javokhir Sindarov (White) and D. Gukesh ended in a 41-move draw in Geneva after both players missed winning chances. Sindarov leads 5.5–3.5 with five games left; after a rest day on Saturday, Gukesh has White in game 10 on Sunday.\n4. Navy Day on 4 December marked 55 years since Operation Trident, the Indian Navy's missile-boat strike on Karachi harbour in the 1971 war. Displays were held at the Gateway of India in Mumbai, RK Beach in Visakhapatnam and Ernakulam Wharf in Kochi. PM Modi said he was proud of the personnel's courage and commitment to safeguarding India's maritime frontiers; Defence Minister Rajnath Singh called the Navy a pillar of maritime security.\n5. Telangana will host the 8th Khelo India Youth Games from 11 to 22 December. Sports Minister Vakiti Srihari reviewed the arrangements at the Secretariat in Hyderabad and said athletes from other states should face no inconvenience; a special plan is being prepared so students of Classes 8 to 10 and Intermediate from government residential institutions can watch the events in person.",
+    "tags": [
+      "RBI repo rate",
+      "RBI rate hike",
+      "Sensex",
+      "Andhra Pradesh local body elections",
+      "Chandrababu Naidu",
+      "YSRCP",
+      "Gukesh",
+      "World Chess Championship",
+      "Navy Day",
+      "Operation Trident",
+      "Khelo India Youth Games",
+      "Telangana sports"
+    ]
+  }
+}
