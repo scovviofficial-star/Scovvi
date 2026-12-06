@@ -1,0 +1,375 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-06",
+  "date_label": "SUN · 6 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "States line up to ratify women's quota amendment",
+      "narration": [
+        {
+          "say": "మహిళలకు ముప్పై మూడు శాతం రిజర్వేషన్ కోసం, లోక్ సభను ఎనిమిది వందల యాభై సీట్ల వరకు పెంచే బిల్లుకు పార్లమెంటు ఆమోదం తెలిపింది.",
+          "caption": "For 33% reservation for women, Parliament has approved the bill expanding the Lok Sabha to up to 850 seats.",
+          "visual": {
+            "scene": "parliament",
+            "from": 543,
+            "to": 850,
+            "label": "Lok Sabha seats · up to 850",
+            "kick": "33% SEATS FOR WOMEN"
+          }
+        },
+        {
+          "say": "ఇప్పుడు కనీసం పద్నాలుగు రాష్ట్రాల శాసనసభలు దీన్ని ఆమోదించాలి, సోమవారం బీహార్, ఆంధ్రప్రదేశ్ శాసనసభలు సమావేశమవుతున్నాయి.",
+          "caption": "Now at least 14 state legislatures must ratify it; on Monday, the Bihar and Andhra Pradesh legislatures meet.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "text": "14 / 28",
+              "label": "state legislatures must ratify",
+              "icon": "people",
+              "kick": "14 STATES NEEDED"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "7",
+              "event": "Bihar & AP legislatures meet",
+              "decor": "none",
+              "kick": "MONDAY, DEC 7"
+            }
+          ]
+        },
+        {
+          "say": "ఎన్డీఏ రాష్ట్రాలు వేగంగా సిద్ధమవుతుండగా, కాంగ్రెస్ పాలిత తెలంగాణ, కర్ణాటక వెంటనే ప్రత్యేక సమావేశాలు పెట్టకపోవచ్చని సమాచారం.",
+          "caption": "NDA states are moving fast, while Congress-ruled Telangana and Karnataka may not hold special sessions right away.",
+          "visual": {
+            "scene": "debate",
+            "left": "NDA states",
+            "left_quote": "Moving fast to ratify",
+            "right": "Congress states",
+            "right_quote": "Special sessions may wait",
+            "kick": "TWO PATHS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Hans India – After the Parliament showdown, NDA states prepare for ratification of the Bills, 5 Dec 2026",
+          "url": "https://www.thehansindia.com/news/national/after-the-parliament-showdown-nda-states-prepare-for-ratification-of-the-bills-1148654"
+        },
+        {
+          "name": "ETV Bharat – States race to ratify delimitation-linked Constitution Amendment Bill, 5 Dec 2026",
+          "url": "https://www.etvbharat.com/en/bharat/bihar-to-become-first-state-to-ratify-delimitation-linked-women-reservation-bill-says-cm-samrat-choudhary-enn26120502519"
+        },
+        {
+          "name": "Deccan Chronicle – AP Legislative Assembly and Council sessions from Dec 7, 5 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-assembly-session-likely-from-dec-7-to-ratify-womens-reservation-bill-2010710"
+        },
+        {
+          "name": "Outlook India – Day in news, 5 Dec 2026",
+          "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-delimitation-pm-modi-mamata-banerjee-tmc-mp-india-bloc-bjp-cross-voting-weather-today-dec-5"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Andhra in maiden SMAT final, face Baroda today",
+      "narration": [
+        {
+          "say": "సయ్యద్ ముష్తాక్ అలీ టీ ట్వంటీ ట్రోఫీలో, ఆంధ్ర జట్టు తొలిసారి ఫైనల్ కు చేరింది.",
+          "caption": "In the Syed Mushtaq Ali T20 Trophy, the Andhra team has reached the final for the first time.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Andhra cricket",
+              "sublabel": "Syed Mushtaq Ali Trophy",
+              "kick": "ANDHRA IN THE FINAL"
+            },
+            {
+              "scene": "trophy",
+              "big": "1st",
+              "label": "final ever for Andhra",
+              "kick": "FIRST-EVER FINAL"
+            }
+          ]
+        },
+        {
+          "say": "చివరి సూపర్ లీగ్ మ్యాచ్ లో పంజాబ్ పై ఐదు వికెట్ల తేడాతో గెలిచింది, షేక్ రషీద్ డెబ్బై ఎనిమిది పరుగులతో నాటౌట్ గా నిలిచాడు.",
+          "caption": "In the last Super League match, Andhra beat Punjab by five wickets; Shaik Rasheed stayed unbeaten on 78.",
+          "visuals": [
+            {
+              "scene": "sport",
+              "sport": "cricket",
+              "score": "AP beat PUN by 5 wkts",
+              "kick": "BEAT PUNJAB BY 5 WICKETS"
+            },
+            {
+              "scene": "stat",
+              "value": 78,
+              "suffix": "*",
+              "label": "Shaik Rasheed · 58 balls",
+              "icon": "people",
+              "kick": "RASHEED 78 NOT OUT"
+            }
+          ]
+        },
+        {
+          "say": "ఈరోజు నాగపూర్ లో బరోడాతో ఫైనల్ జరగనుంది, గెలిస్తే ఇరవై ఒక్క ఆటగాళ్లకు ఎలక్ట్రిక్ కార్లు ఇస్తామని ఆంధ్ర క్రికెట్ సంఘం ప్రకటించింది.",
+          "caption": "The final against Baroda is today in Nagpur; the Andhra Cricket Association has promised electric cars to 21 players if they win.",
+          "visuals": [
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "6",
+              "event": "Final vs Baroda · 4:30 PM",
+              "decor": "none",
+              "kick": "FINAL TODAY IN NAGPUR"
+            },
+            {
+              "scene": "stat",
+              "value": 21,
+              "label": "players get e-cars if Andhra win",
+              "icon": "car",
+              "kick": "E-CARS IF THEY WIN"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Outlook India – Baroda and Andhra reach Syed Mushtaq Ali Trophy 2026 final after perfect Super League runs, 4 Dec 2026",
+          "url": "https://www.outlookindia.com/sports/cricket/syed-mushtaq-ali-trophy-2026-27-baroda-andhra-finalists"
+        },
+        {
+          "name": "Khel Now – Where and how to watch the final of Syed Mushtaq Ali Trophy 2026, 5 Dec 2026",
+          "url": "https://khelnow.com/cricket/where-how-watch-final-syed-mushtaq-ali-trophy-202612"
+        },
+        {
+          "name": "Yahoo Sports (Willow) – Andhra storm into maiden final, join Baroda for Sunday's summit clash, 5 Dec 2026",
+          "url": "https://sports.yahoo.com/cricket/articles/syed-mushtaq-ali-trophy-andhra-082200176.html"
+        },
+        {
+          "name": "ETV Bharat Telugu – AP live updates (ACA reward announcement), 5 Dec 2026",
+          "url": "https://www.etvbharat.com/te/state/live-blog--5th-december-2026-ap-news-today-live-updates-telugu-breaking-news-aps26120500445"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Tirumala: 33 lakh sign up for 1.59 lakh darshan tokens",
+      "narration": [
+        {
+          "say": "తిరుమల వైకుంఠ ద్వార దర్శనం కోసం, ఐదు రోజుల్లోనే ముప్పై మూడు లక్షల మందికి పైగా భక్తులు పేర్లు నమోదు చేసుకున్నారు.",
+          "caption": "For Tirumala's Vaikuntha Dwara darshan, over 33 lakh devotees registered in just five days.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Tirumala",
+              "sublabel": "Vaikuntha Dwara darshan",
+              "kick": "TIRUMALA RECORD RUSH"
+            },
+            {
+              "scene": "stat",
+              "value": 33,
+              "suffix": " lakh",
+              "label": "registrations in 5 days",
+              "icon": "people",
+              "kick": "33 LAKH SIGN-UPS"
+            }
+          ]
+        },
+        {
+          "say": "కానీ వైకుంఠ ఏకాదశి, ద్వాదశి రోజులకు ఉన్నవి లక్షా యాభై తొమ్మిది వేల టోకెన్లు మాత్రమే.",
+          "caption": "But there are only 1.59 lakh tokens for Vaikuntha Ekadashi and Dwadashi.",
+          "visual": {
+            "scene": "temple",
+            "kick": "ONLY 1.59 LAKH TOKENS"
+          }
+        },
+        {
+          "say": "సోమవారం మధ్యాహ్నం మూడు గంటలకు ఎలక్ట్రానిక్ డిప్ ద్వారా టోకెన్లు కేటాయిస్తారు, ఎంపికైన భక్తులకు ఫోన్ కు సమాచారం వస్తుంది.",
+          "caption": "Tokens will be allotted by electronic draw at 3 PM on Monday, and selected devotees will be informed on their phones.",
+          "visuals": [
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "7",
+              "event": "E-dip draw · 3 PM",
+              "decor": "lamps",
+              "kick": "DRAW ON MONDAY"
+            },
+            {
+              "scene": "tech",
+              "kick": "RESULT ON YOUR PHONE"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Hans India – TTD app tops Vaikuntha darshan registrations, 6 Dec 2026",
+          "url": "https://www.thehansindia.com/news/cities/tirupathi/ttd-app-tops-vaikuntha-darshan-registrations-1148764"
+        },
+        {
+          "name": "Andhra Jyothy – 1.59 lakh tokens, 33 lakh registrations, 6 Dec 2026",
+          "url": "https://www.andhrajyothy.com/2026/andhra-pradesh/over-33-lakh-devotees-register-for-tirumala-vaikunta-dwara-darshan-1582954.html"
+        },
+        {
+          "name": "NTV Telugu – Tirumala Vaikunta Dwara darshan registrations hit record 33 lakh, 5 Dec 2026",
+          "url": "https://ntvtelugu.com/andhra-pradesh-news/tirumala-andhra-pradesh-news/tirumala-vaikunta-dwara-darshan-registrations-hit-record-33-lakh-1042093.html"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Invest Telangana Global Summit opens Dec 7",
+      "narration": [
+        {
+          "say": "డిసెంబర్ ఏడు నుంచి తొమ్మిది వరకు, భారత్ ఫ్యూచర్ సిటీలో ఇన్వెస్ట్ తెలంగాణ గ్లోబల్ సమ్మిట్ జరగనుంది.",
+          "caption": "From December 7 to 9, the Invest Telangana Global Summit will be held at Bharat Future City.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "tg",
+            "label": "Invest Telangana",
+            "sublabel": "Global Summit · 7–9 Dec",
+            "kick": "INVEST TELANGANA SUMMIT"
+          }
+        },
+        {
+          "say": "ఎనభై ఐదుకు పైగా దేశాలు, వెయ్యికి పైగా ఎగ్జిబిటర్లు, పదిహేను వేలకు పైగా ప్రతినిధులు పాల్గొంటారని నిర్వాహకులు తెలిపారు.",
+          "caption": "Over 85 countries, over 1,000 exhibitors and over 15,000 delegates will take part, organisers said.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 85,
+              "suffix": "+",
+              "label": "countries taking part",
+              "icon": "globe",
+              "kick": "85+ COUNTRIES"
+            },
+            {
+              "scene": "factory",
+              "value": 1000,
+              "suffix": "+",
+              "label": "exhibitors · 15,000+ delegates",
+              "kick": "1,000+ EXHIBITORS"
+            }
+          ]
+        },
+        {
+          "say": "ముఖ్యమంత్రి రేవంత్ రెడ్డి, కేంద్ర రక్షణ మంత్రి రాజ్ నాథ్ సింగ్ కలిసి సోమవారం సమ్మిట్ ను ప్రారంభించనున్నారు.",
+          "caption": "CM Revanth Reddy and Union Defence Minister Rajnath Singh are scheduled to jointly open the summit on Monday.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "7",
+            "event": "Opening · Revanth & Rajnath",
+            "decor": "none",
+            "kick": "OPENS ON MONDAY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Punjab Kesari (ANI) – Telangana gears up for Invest Telangana Global Summit 2026; over 1,000 exhibitors, 15,000 delegates expected, 5 Dec 2026",
+          "url": "https://english.punjabkesari.com/business/telangana-gears-up-for-invest-telangana-global-summit-2026-over-1000-exhibitors-15000-delegates-expected"
+        },
+        {
+          "name": "IndToday – Telangana Cabinet to discuss delimitation, Rythu Bharosa, 5 Dec 2026",
+          "url": "https://indtoday.com/telangana-cabinet-to-discuss-delimitation-rythu-bharosa/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Gagan Narang becomes first Olympic medallist IOA chief",
+      "narration": [
+        {
+          "say": "ఒలింపిక్ పతక విజేత, షూటర్ గగన్ నారంగ్ భారత ఒలింపిక్ సంఘం అధ్యక్షుడిగా ఏకగ్రీవంగా ఎన్నికయ్యారు.",
+          "caption": "Olympic medallist shooter Gagan Narang has been elected unopposed as president of the Indian Olympic Association.",
+          "visual": {
+            "scene": "trophy",
+            "big": "IOA",
+            "label": "President · Gagan Narang",
+            "kick": "NARANG HEADS IOA"
+          }
+        },
+        {
+          "say": "రెండు వేల పన్నెండు లండన్ ఒలింపిక్స్ కాంస్య విజేత నారంగ్, ఈ పదవి చేపట్టిన తొలి ఒలింపిక్ పతక విజేత.",
+          "caption": "A bronze medallist at the 2012 London Olympics, Narang is the first Olympic medallist to hold this post.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "text": "2012",
+              "label": "London · 10m air rifle bronze",
+              "icon": "people",
+              "kick": "OLYMPIC BRONZE 2012"
+            },
+            {
+              "scene": "trophy",
+              "big": "1st",
+              "label": "Olympic medallist to lead IOA",
+              "kick": "A FIRST FOR THE IOA"
+            }
+          ]
+        },
+        {
+          "say": "ఉపాధ్యక్ష పోటీలో వీరేంద్ర సచ్ దేవాకు యాభై తొమ్మిది ఓట్లు, బాక్సర్ విజేందర్ సింగ్ కు ఐదు ఓట్లు వచ్చాయి.",
+          "caption": "In the vice-president race, Virendra Sachdeva got 59 votes and boxer Vijender Singh 5.",
+          "visual": {
+            "scene": "election",
+            "value": 59,
+            "suffix": "",
+            "label": "votes for Sachdeva · Vijender 5",
+            "kick": "VP VOTE: 59 TO 5"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune (ANI) – Gagan Narang elected IOA president, Virendra Sachdeva and Anju Bobby George become vice-presidents, 5 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/sports/gagan-narang-elected-ioa-president-virendra-sachdeva-and-anju-bobby-george-become-vice-presidents"
+        },
+        {
+          "name": "The Federal (PTI) – Gagan Narang elected IOA president, 1st Olympic medallist to hold top post, 5 Dec 2026",
+          "url": "https://thefederal.com/category/sports/gagan-narang-elected-iao-president-succeeds-pt-usha-265117"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 6 Dec 2026 | Andhra in First SMAT Final, 33 Lakh Tirumala Sign-ups #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. The Constitution (132nd Amendment) Bill, 2026, passed by Parliament, provides 33% reservation for women in the Lok Sabha and state Assemblies through delimitation, with the Lok Sabha growing from 543 to a maximum of 850 members. At least 14 of the 28 state legislatures must ratify it before it goes to the President. Bihar's CM announced a special session on Monday, 7 December, and the Andhra Pradesh Assembly and Council have been summoned the same day; Congress-ruled Telangana, Karnataka and Himachal Pradesh are reported to be unlikely to convene special sessions immediately.\n2. Andhra have reached the Syed Mushtaq Ali Trophy final for the first time, winning all three Super League matches. In the last one they chased Punjab's 204 in 19.1 overs to win by five wickets, with Shaik Rasheed 78 not out off 58 balls and Ashwin Hebbar 66 off 28. The final against Baroda is scheduled for 4:30 PM today at the VCA Stadium, Jamtha, Nagpur. The Andhra Cricket Association has said its 21 players will get electric cars if Andhra win.\n3. Tirumala: over 33 lakh devotees (33,04,564) registered in five days for Vaikuntha Dwara darshan, competing for 1.59 lakh slotted tokens for Vaikuntha Ekadashi and Dwadashi; 21.35 lakh registrations came through the TTD app. The electronic dip is on Monday, 7 December, at 3 PM, and selected devotees will be informed on the phone number they registered.\n4. The Invest Telangana Global Summit 2026 runs from 7 to 9 December at Bharat Future City, with participation from more than 85 countries, over 1,000 exhibitors and over 15,000 registered delegates expected. CM A. Revanth Reddy and Union Defence Minister Rajnath Singh are scheduled to jointly inaugurate the summit on 7 December.\n5. Shooter Gagan Narang, the 10m air rifle bronze medallist at the 2012 London Olympics, has been elected unopposed as president of the Indian Olympic Association for 2026–2030, succeeding PT Usha. He is the first Olympic medallist to head the IOA. Virendra Sachdeva defeated boxer Vijender Singh 59–5 for vice-president, and Anju Bobby George was elected vice-president (women).",
+    "tags": [
+      "Women's reservation bill",
+      "Delimitation Bill",
+      "Syed Mushtaq Ali Trophy",
+      "Andhra cricket",
+      "Tirumala",
+      "Vaikuntha Dwara Darshan",
+      "TTD",
+      "Invest Telangana Global Summit",
+      "Revanth Reddy",
+      "Gagan Narang",
+      "IOA president"
+    ]
+  }
+}
