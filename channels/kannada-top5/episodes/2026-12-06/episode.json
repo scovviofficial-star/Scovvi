@@ -1,0 +1,344 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-06",
+  "date_label": "SUN · 6 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "karnataka",
+      "headline": "Gruha Lakshmi: ₹86,762 cr paid; re-verification soon",
+      "narration": [
+        {
+          "say": "ಗೃಹಲಕ್ಷ್ಮಿ ಯೋಜನೆಯಡಿ ಮೂವತ್ತಾರು ಕಂತುಗಳಲ್ಲಿ ಎಂಬತ್ತಾರು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚು ಹಣ ನೀಡಲಾಗಿದೆ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಶಿವಕುಮಾರ್ ತಿಳಿಸಿದರು.",
+          "caption": "Under Gruha Lakshmi, over ₹86,000 crore has been paid in 36 instalments, CM Shivakumar said.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Belagavi",
+              "sublabel": "Gruha Lakshmi · Council reply",
+              "kick": "GRUHA LAKSHMI UPDATE"
+            },
+            {
+              "scene": "money",
+              "amount": 86762,
+              "prefix": "₹",
+              "suffix": " cr",
+              "label": "Paid in 36 instalments",
+              "backdrop": "village",
+              "kick": "₹86,762 CRORE PAID"
+            }
+          ]
+        },
+        {
+          "say": "ಮೃತ ಫಲಾನುಭವಿಗಳ ಖಾತೆಗಳಿಗೆ ಜಮೆಯಾದ ಹಣದಲ್ಲಿ, ನಲವತ್ತೈದು ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚು ವಾಪಸ್ ಪಡೆಯಲಾಗಿದೆ.",
+          "caption": "Of the money credited to deceased beneficiaries' accounts, over ₹45 crore has been recovered.",
+          "visual": {
+            "scene": "stat",
+            "value": 45.68,
+            "prefix": "₹",
+            "suffix": " cr",
+            "label": "Recovered of ₹121.53 cr credited",
+            "icon": "rupee",
+            "kick": "₹45.68 CRORE RECOVERED"
+          }
+        },
+        {
+          "say": "ಶೀಘ್ರದಲ್ಲೇ ಫಲಾನುಭವಿಗಳ ಅರ್ಜಿಗಳನ್ನು ಮರುಪರಿಶೀಲಿಸಿ, ಗುರುತಿನ ಚೀಟಿ ನೀಡಲಾಗುವುದು.",
+          "caption": "Soon, beneficiaries' applications will be re-verified and ID cards issued.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Shivakumar",
+            "quote": "Applications to be re-verified, ID cards to be issued",
+            "kick": "RE-VERIFICATION SOON"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Kannada Oneindia, 4 Dec 2026",
+          "url": "https://kannada.oneindia.com/news/karnataka/gruha-lakshmi-scheme-86-762-crore-disbursed-in-36-installments-45-68-crore-paid-to-deceased-rec-476579.html"
+        },
+        {
+          "name": "Deccan Herald via News Minimalist, 5 Dec 2026",
+          "url": "https://www.newsminimalist.com/articles/karnataka-to-re-verify-gruha-lakshmi-applications-issue-id-cards-cm-shivakumar-dc3e3160"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Iyer out as ODI vice-captain; KL Rahul named deputy",
+      "narration": [
+        {
+          "say": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧದ ಸರಣಿಗೆ ಬಿಸಿಸಿಐ ತಂಡ ಪ್ರಕಟಿಸಿದ್ದು, ಶ್ರೇಯಸ್ ಅಯ್ಯರ್ ಬದಲಿಗೆ ಕೆ ಎಲ್ ರಾಹುಲ್ ಏಕದಿನ ತಂಡದ ಉಪನಾಯಕರಾಗಿದ್ದಾರೆ.",
+          "caption": "The BCCI has named squads for the Sri Lanka series; replacing Shreyas Iyer, KL Rahul is the new ODI vice-captain.",
+          "visual": {
+            "scene": "sport",
+            "sport": "cricket",
+            "score": "IND vs SL",
+            "kick": "RAHUL REPLACES IYER AS VC"
+          }
+        },
+        {
+          "say": "ಶುಭ್‌ಮನ್ ಗಿಲ್ ಏಕದಿನ ನಾಯಕರಾಗಿದ್ದು, ಟಿ ಟ್ವೆಂಟಿ ತಂಡವನ್ನು ಅಯ್ಯರ್ ಮುನ್ನಡೆಸಲಿದ್ದಾರೆ; ಸಂಜು ಸ್ಯಾಮ್ಸನ್ ಮತ್ತು ಭುವನೇಶ್ವರ್ ಕುಮಾರ್ ಸ್ಥಾನ ಪಡೆದಿಲ್ಲ.",
+          "caption": "Shubman Gill is ODI captain and Iyer will lead the T20I side; Sanju Samson and Bhuvneshwar Kumar miss out.",
+          "visuals": [
+            {
+              "scene": "debate",
+              "left": "ODI",
+              "left_quote": "Captain Gill, vice-captain Rahul",
+              "right": "T20I",
+              "right_quote": "Captain Iyer, vice-captain Tilak",
+              "kick": "GILL ODI · IYER T20I"
+            },
+            {
+              "scene": "stat",
+              "text": "LEFT OUT",
+              "label": "Sanju Samson · Bhuvneshwar Kumar",
+              "icon": "people",
+              "kick": "SAMSON, BHUVNESHWAR OUT"
+            }
+          ]
+        },
+        {
+          "say": "ಎರಡನೇ ಏಕದಿನ ಪಂದ್ಯ ಡಿಸೆಂಬರ್ ಹದಿನಾರರಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ನಡೆಯಲಿದೆ.",
+          "caption": "The second ODI will be played on December 16 in Bengaluru.",
+          "visual": {
+            "scene": "calendar",
+            "month": "DEC",
+            "day": 16,
+            "event": "2ND ODI · BENGALURU",
+            "decor": "none",
+            "kick": "BENGALURU ODI ON DEC 16"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Outlook India, 4 Dec 2026",
+          "url": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-odi-and-t20i-series-2026-squad-announcement"
+        },
+        {
+          "name": "Khel Now, 4 Dec 2026 (ODI squad)",
+          "url": "https://khelnow.com/cricket/india-squad-sri-lanka-odis-announced-202612"
+        },
+        {
+          "name": "Khel Now, 4 Dec 2026 (T20I squad)",
+          "url": "https://khelnow.com/cricket/india-squad-sri-lanka-t20is-announced-202612"
+        },
+        {
+          "name": "ICC, 3 Dec 2026",
+          "url": "https://www.icc-cricket.com/news/sri-lanka-name-white-ball-squads-for-india-tour"
+        },
+        {
+          "name": "CricTracker, 3 Dec 2026",
+          "url": "https://www.crictracker.com/cricket-news/sri-lanka-announce-odi-and-t20i-squads-for-india-tour-4142/"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "headline": "Modi to visit Canada on Dec 11–12; trade pact in focus",
+      "narration": [
+        {
+          "say": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಡಿಸೆಂಬರ್ ಹನ್ನೊಂದು ಮತ್ತು ಹನ್ನೆರಡರಂದು ಕೆನಡಾದ ಟೊರೊಂಟೊ ಮತ್ತು ಒಟ್ಟಾವಾಗೆ ಭೇಟಿ ನೀಡಲಿದ್ದಾರೆ ಎಂದು ಕೆನಡಾ ಪ್ರಧಾನಿ ಮಾರ್ಕ್ ಕಾರ್ನಿ ಪ್ರಕಟಿಸಿದ್ದಾರೆ.",
+          "caption": "PM Narendra Modi will visit Toronto and Ottawa in Canada on December 11 and 12, Canadian PM Mark Carney has announced.",
+          "visuals": [
+            {
+              "scene": "handshake",
+              "kick": "MODI TO VISIT CANADA"
+            },
+            {
+              "scene": "calendar",
+              "month": "DEC",
+              "day": 11,
+              "event": "TORONTO 11 · OTTAWA 12",
+              "decor": "none",
+              "kick": "DEC 11–12 VISIT"
+            }
+          ]
+        },
+        {
+          "say": "ಎರಡು ಸಾವಿರದ ಹದಿನೈದರ ನಂತರ, ಭಾರತದ ಪ್ರಧಾನಿಯೊಬ್ಬರ ಮೊದಲ ದ್ವಿಪಕ್ಷೀಯ ಕೆನಡಾ ಭೇಟಿ ಇದಾಗಲಿದೆ.",
+          "caption": "Since 2015, this will be the first bilateral visit to Canada by an Indian PM.",
+          "visual": {
+            "scene": "stat",
+            "text": "2015",
+            "label": "Last bilateral visit by an Indian PM",
+            "icon": "plane",
+            "kick": "FIRST SUCH VISIT SINCE 2015"
+          }
+        },
+        {
+          "say": "ಎರಡೂ ದೇಶಗಳು ವ್ಯಾಪಾರ ಒಪ್ಪಂದ ಅಂತಿಮಗೊಳಿಸಲು ಶ್ರಮಿಸಲಿದ್ದು, ಎಪ್ಪತ್ತು ಶತಕೋಟಿ ಡಾಲರ್ ವ್ಯಾಪಾರದ ಗುರಿಯಿದೆ.",
+          "caption": "Both countries will work to finalise a trade agreement, with a $70 billion trade goal.",
+          "visual": {
+            "scene": "money",
+            "amount": 70,
+            "prefix": "$",
+            "suffix": " bn",
+            "label": "Two-way trade goal by 2030",
+            "backdrop": "city",
+            "kick": "$70 BILLION TRADE GOAL"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Prime Minister of Canada, 4 Dec 2026",
+          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi"
+        },
+        {
+          "name": "Global News, 4 Dec 2026",
+          "url": "https://globalnews.ca/news/12179748/indias-modi-to-visit-canada/"
+        },
+        {
+          "name": "Outlook India, 4 Dec 2026",
+          "url": "https://www.outlookindia.com/international/narendra-modi-canada-visit-india-canada-cepa-trade-diplomatic-reset"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Karnataka textile policy: ₹4,000 cr, 5 lakh jobs goal",
+      "narration": [
+        {
+          "say": "ಡಿಸೆಂಬರ್ ಒಂಬತ್ತರಂದು ಬೆಳಗಾವಿಯ ಸುವರ್ಣ ಸೌಧದಲ್ಲಿ, ಮುಖ್ಯಮಂತ್ರಿ ಶಿವಕುಮಾರ್ ಕರ್ನಾಟಕದ ಜವಳಿ ಮತ್ತು ಉಡುಪು ನೀತಿಯನ್ನು ಅನಾವರಣಗೊಳಿಸಲಿದ್ದಾರೆ.",
+          "caption": "On December 9 at Belagavi's Suvarna Soudha, CM Shivakumar will unveil Karnataka's Textile and Apparel Policy.",
+          "visuals": [
+            {
+              "scene": "calendar",
+              "month": "DEC",
+              "day": 9,
+              "event": "TEXTILE POLICY UNVEILING",
+              "decor": "none",
+              "kick": "NEW TEXTILE POLICY"
+            },
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Belagavi",
+              "sublabel": "Suvarna Soudha · Dec 9",
+              "kick": "UNVEILING IN BELAGAVI"
+            }
+          ]
+        },
+        {
+          "say": "ನಾಲ್ಕು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚದ ಈ ನೀತಿ, ಮುಂದಿನ ಐದು ವರ್ಷಗಳಲ್ಲಿ ಐದು ಲಕ್ಷ ಉದ್ಯೋಗ ಸೃಷ್ಟಿಸುವ ಗುರಿ ಹೊಂದಿದೆ.",
+          "caption": "With a ₹4,000 crore outlay, the policy aims to create five lakh jobs in the next five years.",
+          "visuals": [
+            {
+              "scene": "factory",
+              "value": 4000,
+              "prefix": "₹",
+              "suffix": " cr",
+              "label": "Policy outlay · 2026–31",
+              "kick": "₹4,000 CRORE OUTLAY"
+            },
+            {
+              "scene": "stat",
+              "value": 5,
+              "suffix": " lakh",
+              "label": "Jobs target · next five years",
+              "icon": "people",
+              "kick": "5 LAKH JOBS GOAL"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Bengaluru Live, 5 Dec 2026",
+          "url": "https://thebengalurulive.com/cm-shivakumar-to-unveil-karnataka-textile-and-apparel-policy-2026-31-at-suvarna-soudha-on-december-9-4000-crore-outlay-five-lakh-jobs-targeted/"
+        },
+        {
+          "name": "Apparel Views, 1 Oct 2026",
+          "url": "https://www.apparelviews.com/karnataka-unveils-textile-apparel-policy-40-with-%E2%82%B94000-crore-outlay/"
+        },
+        {
+          "name": "Business News1, 3 Oct 2026",
+          "url": "https://businessnews1.com/karnataka-textile-policy-2026-31/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "All-Indian women's singles final at Guwahati Masters",
+      "narration": [
+        {
+          "say": "ಗುವಾಹಟಿ ಮಾಸ್ಟರ್ಸ್ ಬ್ಯಾಡ್ಮಿಂಟನ್‌ನಲ್ಲಿ ತನ್ವಿ ಶರ್ಮಾ ಮತ್ತು ಇಶಾರಾಣಿ ಬರುವಾ ಮಹಿಳೆಯರ ಸಿಂಗಲ್ಸ್ ಫೈನಲ್ ತಲುಪಿದ್ದಾರೆ, ಹೀಗಾಗಿ ಪ್ರಶಸ್ತಿ ಭಾರತಕ್ಕೇ ಖಚಿತ.",
+          "caption": "At the Guwahati Masters, Tanvi Sharma and Isharani Baruah have reached the women's singles final, so the title is sure to stay in India.",
+          "visual": {
+            "scene": "trophy",
+            "big": "FINAL",
+            "label": "Tanvi Sharma vs Isharani Baruah",
+            "stars": 2,
+            "kick": "ALL-INDIAN FINAL"
+          }
+        },
+        {
+          "say": "ಸೆಮಿಫೈನಲ್‌ನಲ್ಲಿ ತನ್ವಿ ಅನ್ಮೋಲ್ ಖರಬ್ ಅವರನ್ನು, ಇಶಾರಾಣಿ ಅಮೆರಿಕದ ಇಶಿಕಾ ಜೈಸ್ವಾಲ್ ಅವರನ್ನು ಸೋಲಿಸಿದರು.",
+          "caption": "In the semifinals, Tanvi beat Anmol Kharb, and Isharani beat Ishika Jaiswal of the USA.",
+          "visuals": [
+            {
+              "scene": "sport",
+              "sport": "badminton",
+              "score": "TANVI 2–1 ANMOL",
+              "kick": "TANVI BEATS ANMOL"
+            },
+            {
+              "scene": "stat",
+              "text": "21-15, 21-16",
+              "label": "Isharani beat Ishika Jaiswal (USA)",
+              "icon": "people",
+              "kick": "ISHARANI IN STRAIGHT GAMES"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Bridge (PTI), 5 Dec 2026",
+          "url": "https://thebridge.in/badminton/guwahati-masters-super-100-isharani-tanvi-into-final-58600"
+        },
+        {
+          "name": "Daily Excelsior (PTI), 6 Dec 2026",
+          "url": "https://www.dailyexcelsior.com/isharani-tanvi-set-up-all-indian-final-at-guwahati-masters-super-100"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 6 Dec 2026 | Gruha Lakshmi Recheck, Iyer Out as VC #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. Karnataka: more than ₹86,762 crore (₹86,762.87 crore) has been paid under the Gruha Lakshmi scheme in 36 instalments, CM D K Shivakumar said in a written reply in the Legislative Council during the Belagavi Winter Session. Of ₹121.53 crore credited to the accounts of 1,15,112 deceased beneficiaries, ₹45.68 crore has been recovered. As of October 30, 1,30,63,032 women were registered and 1,22,64,670 received October's assistance. The government says it will soon re-verify beneficiaries' applications and issue identity cards.\n2. Cricket: the BCCI named India's squads for the home series against Sri Lanka. KL Rahul replaces Shreyas Iyer as ODI vice-captain under captain Shubman Gill; Iyer captains the T20I side with Tilak Varma as his deputy. Sanju Samson and Bhuvneshwar Kumar are not in either squad. The three ODIs and three T20Is start on December 13 in Visakhapatnam; the second ODI is in Bengaluru on December 16.\n3. Canadian PM Mark Carney announced that PM Narendra Modi will visit Toronto on December 11 and Ottawa on December 12, the first bilateral visit to Canada by an Indian Prime Minister since 2015. The two leaders will work to finalise a Comprehensive Economic Partnership Agreement (CEPA), with the goal of increasing two-way trade to $70 billion by 2030 (two-way trade was $30.3 billion in 2025).\n4. Karnataka: CM D K Shivakumar will unveil the Karnataka Textile and Apparel Policy 2026-31 at the Central Hall of Suvarna Soudha in Belagavi on December 9. The policy has an outlay of ₹4,000 crore and aims to create five lakh jobs in the next five years.\n5. Badminton: top seed Tanvi Sharma and fourth seed Isharani Baruah set up an all-Indian women's singles final at the Guwahati Masters Super 100. On Saturday, Tanvi beat Anmol Kharb 21-15, 18-21, 21-11 and Isharani beat Ishika Jaiswal of the USA 21-15, 21-16.",
+    "tags": [
+      "Gruha Lakshmi",
+      "DK Shivakumar",
+      "Karnataka textile policy",
+      "India vs Sri Lanka",
+      "Shreyas Iyer",
+      "KL Rahul",
+      "Shubman Gill",
+      "Modi Canada visit",
+      "India Canada CEPA",
+      "Guwahati Masters",
+      "Tanvi Sharma",
+      "Isharani Baruah"
+    ]
+  }
+}
