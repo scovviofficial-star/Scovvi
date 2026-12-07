@@ -1,0 +1,353 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-07",
+  "date_label": "MON · 7 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "AP, Bihar, Assam, Manipur meet to ratify women's quota",
+      "narration": [
+        {
+          "say": "మహిళలకు ముప్పై మూడు శాతం రిజర్వేషన్, పునర్విభజన బిల్లులను ఆమోదించేందుకు, ఆంధ్రప్రదేశ్ శాసనసభ ఇవాళ ప్రత్యేకంగా సమావేశమవుతోంది.",
+          "caption": "To ratify the bills on 33% reservation for women and delimitation, the Andhra Pradesh Assembly holds a special session today.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 33,
+              "suffix": "%",
+              "label": "reservation for women",
+              "icon": "people",
+              "kick": "33% FOR WOMEN"
+            },
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "AP Assembly",
+              "sublabel": "Special session · 7 Dec",
+              "kick": "AP ASSEMBLY MEETS TODAY"
+            }
+          ]
+        },
+        {
+          "say": "బీహార్, అస్సాం, మణిపూర్ శాసనసభలు కూడా ఇదే అంశంపై ఇవాళ సమావేశమవుతున్నాయి.",
+          "caption": "The Bihar, Assam and Manipur legislatures also meet today on the same issue.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "7",
+            "event": "Bihar · Assam · Manipur",
+            "decor": "none",
+            "kick": "3 MORE STATES TODAY"
+          }
+        },
+        {
+          "say": "ఇది చట్టంగా మారాలంటే, ఇరవై ఎనిమిది రాష్ట్రాల్లో కనీసం పద్నాలుగు శాసనసభల ఆమోదం అవసరం.",
+          "caption": "To become law, it needs the approval of at least 14 of the 28 state legislatures.",
+          "visual": {
+            "scene": "stat",
+            "text": "14 / 28",
+            "label": "state legislatures must ratify",
+            "icon": "people",
+            "kick": "14 STATES NEEDED"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daily Jagran, 6 Dec 2026",
+          "url": "https://www.thedailyjagran.com/india/news/bihar-manipur-join-assam-and-andhra-pradesh-in-convening-december-7-sessions-for-132nd-amendment-bill-10338819"
+        },
+        {
+          "name": "The Hans India, 5 Dec 2026",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/ap-assembly-to-hold-special-session-on-dec-7-1148487"
+        },
+        {
+          "name": "UNI India, 6 Dec 2026",
+          "url": "https://www.uniindia.com/east-india/politics-bihar-special-assembly/268248"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Baroda beat Andhra by 7 wickets in SMAT final",
+      "narration": [
+        {
+          "say": "సయ్యద్ ముష్తాక్ అలీ ట్రోఫీ ఫైనల్ లో, ఆంధ్ర జట్టుపై బరోడా ఏడు వికెట్ల తేడాతో గెలిచింది.",
+          "caption": "In the Syed Mushtaq Ali Trophy final, Baroda beat the Andhra team by seven wickets.",
+          "visual": {
+            "scene": "sport",
+            "sport": "cricket",
+            "score": "BRD beat AP by 7 wkts",
+            "kick": "SMAT FINAL: BARODA WIN"
+          }
+        },
+        {
+          "say": "ఆంధ్ర నూట యాభై పరుగులకు ఆలౌట్ కాగా, రసిఖ్ సలామ్ అజేయంగా అరవై ఏడు పరుగులు చేయడంతో, బరోడా పదిహేడు ఓవర్లలోనే లక్ష్యాన్ని చేరుకుంది.",
+          "caption": "Andhra were all out for 150, and with Rasikh Salam's unbeaten 67, Baroda reached the target in just 17 overs.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 150,
+              "label": "Andhra all out · Bhui 42",
+              "icon": "down",
+              "kick": "ANDHRA 150 ALL OUT"
+            },
+            {
+              "scene": "sport",
+              "sport": "cricket",
+              "score": "BRD 154/3 in 17 overs",
+              "kick": "RASIKH 67 NOT OUT"
+            }
+          ]
+        },
+        {
+          "say": "బరోడాకు ఇది మూడో టైటిల్ కాగా, తొలిసారి ఫైనల్ ఆడిన ఆంధ్ర రన్నరప్ గా నిలిచింది.",
+          "caption": "It is Baroda's third title, while Andhra, in their first-ever final, finished runners-up.",
+          "visual": {
+            "scene": "trophy",
+            "big": "3rd",
+            "label": "SMAT title for Baroda",
+            "kick": "BARODA'S THIRD TITLE"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune (ANI), 6 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/sports/baroda-beat-andhra-by-seven-wickets-to-win-their-3rd-syed-mushtaq-ali-trophy/"
+        },
+        {
+          "name": "Outlook India, 6 Dec 2026",
+          "url": "https://www.outlookindia.com/sports/cricket/baroda-vs-andhra-syed-mushtaq-ali-trophy-2026-final-live-score-squad-brd-vs-ap-scorecard-nagpur-latest-updates"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Invest Telangana Global Summit opens today",
+      "narration": [
+        {
+          "say": "మూడు రోజుల ఇన్వెస్ట్ తెలంగాణ గ్లోబల్ సమ్మిట్, ఇవాళ భారత్ ఫ్యూచర్ సిటీలో ప్రారంభమవుతోంది.",
+          "caption": "The three-day Invest Telangana Global Summit opens today at Bharat Future City.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "tg",
+            "label": "Telangana",
+            "sublabel": "Bharat Future City · 7–9 Dec",
+            "kick": "SUMMIT OPENS TODAY"
+          }
+        },
+        {
+          "say": "ఉదయం పదిన్నర గంటలకు జరిగే ప్రారంభ సభకు, కేంద్ర రక్షణ మంత్రి రాజ్ నాథ్ సింగ్ ముఖ్య అతిథిగా హాజరవుతారు.",
+          "caption": "At the opening plenary at 10:30 AM, Union Defence Minister Rajnath Singh is the chief guest.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "7",
+            "event": "10:30 AM · Rajnath Singh",
+            "decor": "none",
+            "kick": "RAJNATH CHIEF GUEST"
+          }
+        },
+        {
+          "say": "ముఖ్యమంత్రి రేవంత్ రెడ్డి పదమూడు కొత్త విధానాలను ఆవిష్కరిస్తారు, ఓపెన్ ఏఐ, ఎన్విడియా వంటి సంస్థల ప్రతినిధులు కూడా పాల్గొంటారని అంచనా.",
+          "caption": "CM Revanth Reddy will unveil 13 new policies, and firms like OpenAI and NVIDIA are expected to take part.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 13,
+              "label": "new policies · CM Revanth Reddy",
+              "icon": "bolt",
+              "kick": "13 NEW POLICIES"
+            },
+            {
+              "scene": "tech",
+              "kick": "OPENAI, NVIDIA EXPECTED"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Hans India, 7 Dec 2026",
+          "url": "https://www.thehansindia.com/news/cities/hyderabad/stage-set-for-invest-telangana-global-summit-1149099"
+        },
+        {
+          "name": "The Siasat Daily (PTI), 6 Dec 2026",
+          "url": "https://www.siasat.com/from-openai-to-nvidia-telangana-bets-big-on-global-investments-at-summit-3594940/"
+        },
+        {
+          "name": "The Metro India, 7 Dec 2026",
+          "url": "https://www.metroindia.net/news/articlenews/invest-telangana-summit-opens-today-47728"
+        }
+      ]
+    },
+    {
+      "category": "national",
+      "headline": "Congress wins 50 seats in Ladakh hill council polls",
+      "narration": [
+        {
+          "say": "లడఖ్ లో ఎనిమిది హిల్ కౌన్సిళ్లకు తొలిసారి ఒకేసారి జరిగిన ఎన్నికల్లో, కాంగ్రెస్ యాభై సీట్లు గెలుచుకుంది.",
+          "caption": "In Ladakh's first-ever simultaneous elections to eight hill councils, Congress won 50 seats.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 8,
+              "label": "hill councils · Ladakh",
+              "icon": "people",
+              "kick": "LADAKH HILL COUNCIL POLLS"
+            },
+            {
+              "scene": "election",
+              "value": 50,
+              "suffix": "",
+              "label": "seats won by Congress",
+              "kick": "CONGRESS WINS 50"
+            }
+          ]
+        },
+        {
+          "say": "బీజేపీకి ఇరవై సీట్లు, నేషనల్ కాన్ఫరెన్స్ కు నాలుగు సీట్లు దక్కగా, మిగతా వాటిలో ఎక్కువ భాగం స్వతంత్రులు గెలిచారు.",
+          "caption": "The BJP got 20 seats and the National Conference 4, while Independents won most of the rest.",
+          "visual": {
+            "scene": "stat",
+            "value": 20,
+            "label": "seats for BJP · NC won 4",
+            "icon": "people",
+            "kick": "BJP 20 · NC 4"
+          }
+        },
+        {
+          "say": "ఎనిమిదింటిలో ఐదు కౌన్సిళ్లలో కాంగ్రెస్ మెజారిటీ సాధించగా, జంస్కార్ కౌన్సిల్ ను బీజేపీ గెలుచుకుంది.",
+          "caption": "Congress won majorities in five of the eight councils, while the BJP won the Zanskar council.",
+          "visuals": [
+            {
+              "scene": "trophy",
+              "big": "5 of 8",
+              "label": "councils: Congress majority",
+              "kick": "CONGRESS: 5 OF 8"
+            },
+            {
+              "scene": "stat",
+              "text": "Zanskar",
+              "label": "BJP wins 7 of 9 seats",
+              "icon": "people",
+              "kick": "BJP WINS ZANSKAR"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Rising Kashmir, 7 Dec 2026",
+          "url": "https://risingkashmir.com/top-stories/congress-climbs-high-in-ladakh-12872152"
+        },
+        {
+          "name": "Orissa Post (IANS), 6 Dec 2026",
+          "url": "https://www.orissapost.com/lahdc-election-results-congress-wins-50-seats-bjp-gets-20-in-ladakh/"
+        },
+        {
+          "name": "The Pioneer, 6 Dec 2026",
+          "url": "https://dailypioneer.com/india/congress-bags-50-seats-in-ladakh-hill-council-polls-bjp-settles-for-20"
+        },
+        {
+          "name": "Dainik Jagran English, 7 Dec 2026",
+          "url": "https://english.dainikjagranmpcg.com/top-stories/december-7-top-news-2026-india-world-latest-updates/article-49388"
+        }
+      ]
+    },
+    {
+      "category": "entertainment",
+      "headline": "PM Modi to open The India Biennale'26 in Delhi",
+      "narration": [
+        {
+          "say": "ప్రధాని నరేంద్ర మోదీ ఇవాళ సాయంత్రం, ఢిల్లీలోని పురానా ఖిలాలో ఇండియా బినాలేను ప్రారంభిస్తారు.",
+          "caption": "PM Narendra Modi will inaugurate The India Biennale at Delhi's Purana Qila this evening.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "dl",
+            "label": "Purana Qila",
+            "sublabel": "The India Biennale'26",
+            "kick": "INDIA BIENNALE OPENS"
+          }
+        },
+        {
+          "say": "నూట ఎనిమిది రోజుల ఈ కళా ఉత్సవం, ఢిల్లీలోని ఇరవై రెండు వేదికల్లో, వచ్చే ఏడాది మార్చి ఇరవై ఒకటి వరకు జరుగుతుంది.",
+          "caption": "This 108-day art festival runs at 22 venues in Delhi until March 21 next year.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 108,
+              "label": "days · 22 venues in Delhi",
+              "icon": "people",
+              "kick": "108 DAYS OF ART"
+            },
+            {
+              "scene": "calendar",
+              "month": "March",
+              "day": "21",
+              "event": "Biennale ends · 2027",
+              "decor": "none",
+              "kick": "TILL MARCH 21, 2027"
+            }
+          ]
+        },
+        {
+          "say": "పది దేశాలకు చెందిన రెండు వందల మందికి పైగా కళాకారులు, తత్ త్వమ్ అసి అనే ఇతివృత్తంతో ఇందులో పాల్గొంటున్నారు.",
+          "caption": "Over 200 artists from 10 countries take part, under the theme 'Tat Tvam Asi'.",
+          "visual": {
+            "scene": "stat",
+            "value": 200,
+            "suffix": "+",
+            "label": "artists · 10 countries",
+            "icon": "globe",
+            "kick": "THEME: TAT TVAM ASI"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "PIB (Prime Minister's Office), 6 Dec 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346191&reg=48&lang=2"
+        },
+        {
+          "name": "Free Press Journal (IANS), 6 Dec 2026",
+          "url": "https://www.freepressjournal.in/india/pm-modi-to-inaugurate-india-biennale-2026-at-delhis-purana-qila-on-december-7-over-200-artists-to-participate"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 7 Dec 2026 | Baroda Beat Andhra in Final, Invest Telangana Opens #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. The Andhra Pradesh Assembly holds a special one-day session today (7 December) to ratify the Constitution (132nd Amendment) Bill and related bills on delimitation and 33% reservation for women. The Bihar, Assam and Manipur legislatures also meet today. At least 14 of the 28 state legislatures must ratify the amendment.\n2. Baroda beat Andhra by seven wickets in the Syed Mushtaq Ali Trophy final in Nagpur. Andhra were bowled out for 150 (Ricky Bhui 42; Safvan Patel 3/22), and Baroda reached 154/3 in 17 overs with Rasikh Salam Dar 67 not out off 36 balls. It is Baroda's third title; Andhra were playing their first-ever final.\n3. The three-day Invest Telangana Global Summit opens today at Bharat Future City, with Union Defence Minister Rajnath Singh as chief guest at the 10:30 AM plenary. CM A. Revanth Reddy is to unveil 13 new policies, and companies such as OpenAI and NVIDIA are expected to take part.\n4. In Ladakh's first-ever simultaneous elections to eight Autonomous Hill Development Councils, Congress won 50 seats, the BJP 20 and the National Conference 4, with Independents taking most of the rest. Congress won majorities in five of the eight councils, including Leh (19 of 22 seats); the BJP won Zanskar (7 of 9).\n5. PM Narendra Modi inaugurates The India Biennale'26 at Purana Qila, New Delhi, at about 5:15 PM today. The 108-day event runs to 21 March 2027 across 22 venues in Delhi, with over 200 artists from 10 countries, on the theme 'Tat Tvam Asi - You Are That'.",
+    "tags": [
+      "Women's reservation bill",
+      "AP Assembly special session",
+      "Syed Mushtaq Ali Trophy",
+      "Baroda vs Andhra",
+      "Invest Telangana Global Summit",
+      "Revanth Reddy",
+      "Bharat Future City",
+      "Ladakh hill council election",
+      "LAHDC results",
+      "India Biennale 2026",
+      "Purana Qila"
+    ]
+  }
+}
