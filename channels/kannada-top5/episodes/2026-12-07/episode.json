@@ -1,0 +1,284 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-07",
+  "date_label": "MON · 7 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "national",
+      "headline": "Bihar, Assam, Manipur meet today on women's quota bill",
+      "narration": [
+        {
+          "say": "ಮಹಿಳಾ ಮೀಸಲಾತಿ ಸಂವಿಧಾನ ತಿದ್ದುಪಡಿ ಮಸೂದೆಗೆ ಅನುಮೋದನೆ ನೀಡಲು, ಬಿಹಾರ, ಅಸ್ಸಾಂ ಮತ್ತು ಮಣಿಪುರ ವಿಧಾನಸಭೆಗಳು ಇಂದು ವಿಶೇಷ ಅಧಿವೇಶನ ನಡೆಸಲಿವೆ.",
+          "caption": "To ratify the women's quota Constitution amendment bill, the Bihar, Assam and Manipur assemblies hold special sessions today.",
+          "visual": {
+            "scene": "calendar",
+            "month": "DEC",
+            "day": 7,
+            "event": "SPECIAL ASSEMBLY SESSIONS",
+            "decor": "none",
+            "kick": "WOMEN'S QUOTA: 3 STATES MEET"
+          }
+        },
+        {
+          "say": "ರಾಷ್ಟ್ರಪತಿಗಳ ಅಂಕಿತಕ್ಕೂ ಮುನ್ನ, ಇಪ್ಪತ್ತೆಂಟು ರಾಜ್ಯಗಳ ಪೈಕಿ ಕನಿಷ್ಠ ಹದಿನಾಲ್ಕು ರಾಜ್ಯಗಳು ಇದಕ್ಕೆ ಅನುಮೋದನೆ ನೀಡಬೇಕು.",
+          "caption": "Before the President's assent, at least 14 of the 28 states must ratify it.",
+          "visual": {
+            "scene": "stat",
+            "value": 14,
+            "suffix": " of 28",
+            "label": "States needed to ratify",
+            "icon": "people",
+            "kick": "14 STATES NEEDED"
+          }
+        },
+        {
+          "say": "ಇದು ಮಹಿಳಾ ಸಬಲೀಕರಣದ ಐತಿಹಾಸಿಕ ಹೆಜ್ಜೆ ಎಂದು ಬಿಹಾರ ಮುಖ್ಯಮಂತ್ರಿ ಹೇಳಿದರೆ, ಕರ್ನಾಟಕ ಈ ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ಮಸೂದೆಗೆ ಅನುಮೋದನೆ ನೀಡುವುದಿಲ್ಲ ಎಂದು ಕೆಪಿಸಿಸಿ ಅಧ್ಯಕ್ಷ ಬಿ ಕೆ ಹರಿಪ್ರಸಾದ್ ಹೇಳಿದ್ದಾರೆ.",
+          "caption": "Bihar's CM calls it a historic step for women's empowerment, while KPCC chief B K Hariprasad says Karnataka will not approve the delimitation bill.",
+          "visual": {
+            "scene": "debate",
+            "left": "BIHAR CM",
+            "left_quote": "A historic step for women",
+            "right": "B K HARIPRASAD",
+            "right_quote": "Karnataka won't approve delimitation",
+            "kick": "TWO VIEWS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Outlook India, 6 Dec 2026",
+          "url": "https://www.outlookindia.com/national/seven-nda-ruled-states-call-special-assembly-sessions-to-ratify-womens-reservation-bill"
+        },
+        {
+          "name": "Pragativadi, 6 Dec 2026",
+          "url": "https://pragativadi.com/bihar-manipur-join-assam-and-andhra-pradesh-to-hold-special-assembly-sessions-on-dec-7-to-ratify-132nd-constitution-amendment-bill/"
+        },
+        {
+          "name": "Asianet Suvarna News (Kannada), 7 Dec 2026",
+          "url": "https://kannada.asianetnews.com/state/karnataka-news-live-7-december-2026-cid-launches-extensive-search-to-apprehend-bjp-mla-prabhu-chauhan-mmrq/liveblog-updates-nsboaus"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Hubballi gets Karnataka's first government IVF centre",
+      "narration": [
+        {
+          "say": "ಹುಬ್ಬಳ್ಳಿಯ ಕೆಎಂಸಿಆರ್‌ಐ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ, ರಾಜ್ಯದ ಮೊದಲ ಸರ್ಕಾರಿ ಐವಿಎಫ್ ಕೇಂದ್ರವನ್ನು ಸಚಿವ ಶರಣಪ್ರಕಾಶ್ ಪಾಟೀಲ್ ಉದ್ಘಾಟಿಸಿದರು.",
+          "caption": "At Hubballi's KMCRI hospital, Karnataka's first government IVF centre was opened by Minister Sharanprakash Patil.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Hubballi",
+              "sublabel": "KMCRI · Govt IVF centre",
+              "kick": "FIRST GOVT IVF CENTRE"
+            },
+            {
+              "scene": "health",
+              "kick": "OPENED BY MINISTER PATIL"
+            }
+          ]
+        },
+        {
+          "say": "ಐವತ್ತು ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚು ಮೌಲ್ಯದ ಹೊಸ ಸೌಲಭ್ಯಗಳಲ್ಲಿ, ಪಾರ್ಶ್ವವಾಯು ಚಿಕಿತ್ಸೆಗೆ ಹದಿನಾರು ಕೋಟಿ ರೂಪಾಯಿಯ ಡಿಎಸ್‌ಎ ಯಂತ್ರವೂ ಸೇರಿದೆ.",
+          "caption": "Among new facilities worth over ₹50 crore is a ₹16 crore DSA machine for stroke care.",
+          "visual": {
+            "scene": "money",
+            "amount": 50,
+            "prefix": "₹",
+            "suffix": " cr+",
+            "label": "Incl. ₹16 cr stroke-care DSA machine",
+            "backdrop": "city",
+            "kick": "₹50 CRORE+ FACILITIES"
+          }
+        },
+        {
+          "say": "ಬೆಂಗಳೂರು, ಕಲಬುರಗಿ ಮತ್ತು ಮೈಸೂರು ಸೇರಿದಂತೆ, ರಾಜ್ಯದಲ್ಲಿ ಇಂತಹ ಆರು ಕೇಂದ್ರಗಳನ್ನು ತೆರೆಯಲು ಸರ್ಕಾರ ಯೋಜಿಸಿದೆ.",
+          "caption": "Including Bengaluru, Kalaburagi and Mysuru, the government plans six such centres in the state.",
+          "visual": {
+            "scene": "stat",
+            "value": 6,
+            "label": "Govt IVF centres planned",
+            "icon": "health",
+            "kick": "6 IVF CENTRES PLANNED"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Vartha Bharati, 6 Dec 2026",
+          "url": "https://english.varthabharati.in/karnataka/karnatakas-first-government-run-ivf-centre-inaugurated-at-hubballi-medical-college-2296572"
+        },
+        {
+          "name": "Asianet Suvarna News (Kannada), 7 Dec 2026",
+          "url": "https://kannada.asianetnews.com/state/karnataka-news-live-7-december-2026-cid-launches-extensive-search-to-apprehend-bjp-mla-prabhu-chauhan-mmrq/liveblog-updates-nsboaus"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Gukesh misses win in Game 10; Sindarov leads 6–4",
+      "narration": [
+        {
+          "say": "ವಿಶ್ವ ಚೆಸ್ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನ ಹತ್ತನೇ ಪಂದ್ಯದಲ್ಲಿ ಗೆಲುವಿನ ಅವಕಾಶ ಕೈತಪ್ಪಿದ ಗುಕೇಶ್, ನಲವತ್ಮೂರು ನಡೆಗಳ ಬಳಿಕ ಡ್ರಾಗೆ ತೃಪ್ತಿಪಟ್ಟರು.",
+          "caption": "In Game 10 of the World Chess Championship, Gukesh missed a winning chance and settled for a draw after 43 moves.",
+          "visual": {
+            "scene": "stat",
+            "text": "DRAW",
+            "label": "Game 10 · after 43 moves",
+            "icon": "globe",
+            "kick": "GUKESH MISSES A WIN"
+          }
+        },
+        {
+          "say": "ಸಿಂದಾರೋವ್ ಆರಕ್ಕೆ ನಾಲ್ಕು ಅಂಕಗಳಿಂದ ಮುನ್ನಡೆಯಲ್ಲಿದ್ದು, ಪ್ರಶಸ್ತಿ ಗೆಲ್ಲಲು ಅವರಿಗೆ ಇನ್ನು ಒಂದೂವರೆ ಅಂಕ ಸಾಕು.",
+          "caption": "Sindarov leads 6–4 and needs just 1.5 more points to win the title.",
+          "visual": {
+            "scene": "trophy",
+            "big": "6–4",
+            "label": "Sindarov 1.5 points from the title",
+            "stars": 0,
+            "kick": "SINDAROV LEADS 6–4"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune (ANI), 7 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/d-gukesh/world-chess-championship-gukesh-misses-winning-chance-game-10-ends-in-draw"
+        },
+        {
+          "name": "World Chess, 6 Dec 2026",
+          "url": "https://worldchess.com/news/gukesh-misses-win-sindarov-world-championship-game-10"
+        }
+      ]
+    },
+    {
+      "category": "bengaluru",
+      "headline": "Ejipura flyover work: week-long traffic diversions",
+      "narration": [
+        {
+          "say": "ಈಜಿಪುರ ಮೇಲ್ಸೇತುವೆಯ ಕಂಬಗಳ ನಿರ್ಮಾಣಕ್ಕಾಗಿ, ಬೆಂಗಳೂರಿನಲ್ಲಿ ಇಂದಿನಿಂದ ಒಂದು ವಾರ ಸಂಚಾರ ಮಾರ್ಗ ಬದಲಾವಣೆ ಮಾಡಲಾಗಿದೆ.",
+          "caption": "For pillar work on the Ejipura flyover, traffic in Bengaluru is diverted for a week from today.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Bengaluru",
+              "sublabel": "Ejipura flyover · Pillar work",
+              "kick": "EJIPURA TRAFFIC ALERT"
+            },
+            {
+              "scene": "calendar",
+              "month": "DEC",
+              "day": 7,
+              "event": "DIVERSIONS FOR A WEEK",
+              "decor": "none",
+              "kick": "FROM TODAY, FOR A WEEK"
+            }
+          ]
+        },
+        {
+          "say": "ಕೋರಮಂಗಲ ನೂರು ಅಡಿ ರಸ್ತೆ ಮತ್ತು ಸರ್ಜಾಪುರ ರಸ್ತೆ ಸೇರುವ ವಾಟರ್ ಟ್ಯಾಂಕ್ ಜಂಕ್ಷನ್ ಸಂಚಾರಕ್ಕೆ ಬಂದ್ ಆಗಿರಲಿದೆ ಎಂದು ಸಂಚಾರ ಪೊಲೀಸರು ತಿಳಿಸಿದ್ದಾರೆ.",
+          "caption": "Where Koramangala 100 Feet Road meets Sarjapur Road, Water Tank Junction will stay closed, the traffic police said.",
+          "visual": {
+            "scene": "transport",
+            "mode": "road",
+            "kick": "WATER TANK JUNCTION CLOSED"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald, 5 Dec 2026",
+          "url": "https://www.deccanherald.com/india/karnataka/bengaluru/ejipura-flyover-work-traffic-diversions-in-bengaluru-for-a-week-from-december-7-4242705"
+        },
+        {
+          "name": "Indian Opinion, 5 Dec 2026",
+          "url": "https://indianopinion.org/bengaluru-traffic-diversions-begin-on-december-7-for-ejipura-flyover-work"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Isharani Baruah beats Tanvi to win Guwahati Masters",
+      "narration": [
+        {
+          "say": "ಗುವಾಹಟಿ ಮಾಸ್ಟರ್ಸ್ ಬ್ಯಾಡ್ಮಿಂಟನ್ ಫೈನಲ್‌ನಲ್ಲಿ, ಅಸ್ಸಾಂನ ಇಶಾರಾಣಿ ಬರುವಾ ಅಗ್ರ ಶ್ರೇಯಾಂಕದ ತನ್ವಿ ಶರ್ಮಾ ಅವರನ್ನು ನೇರ ಗೇಮ್‌ಗಳಲ್ಲಿ ಸೋಲಿಸಿದರು.",
+          "caption": "In the Guwahati Masters badminton final, Assam's Isharani Baruah beat top seed Tanvi Sharma in straight games.",
+          "visual": {
+            "scene": "sport",
+            "sport": "badminton",
+            "score": "21–15 · 21–12",
+            "kick": "ISHARANI WINS AT HOME"
+          }
+        },
+        {
+          "say": "ಇದು ಆಕೆಯ ಮೊದಲ ಸೂಪರ್ ನೂರು ಪ್ರಶಸ್ತಿ; ಪುರುಷರ ಸಿಂಗಲ್ಸ್‌ನಲ್ಲಿ ರೌನಕ್ ಚೌಹಾಣ್ ರನ್ನರ್ ಅಪ್ ಆದರು.",
+          "caption": "It is her first Super 100 title; in men's singles, Rounak Chouhan finished runner-up.",
+          "visuals": [
+            {
+              "scene": "trophy",
+              "big": "1st",
+              "label": "Maiden Super 100 title",
+              "stars": 1,
+              "kick": "MAIDEN SUPER 100 TITLE"
+            },
+            {
+              "scene": "stat",
+              "text": "RUNNER-UP",
+              "label": "Rounak Chouhan · men's singles",
+              "icon": "people",
+              "kick": "ROUNAK FINISHES SECOND"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Hans India, 7 Dec 2026",
+          "url": "https://www.thehansindia.com/sports/guwahati-masters-isharani-bags-maiden-super-100-crown-rounak-ends-runner-up-1149032"
+        },
+        {
+          "name": "IndiaSportsHub, 6 Dec 2026",
+          "url": "https://www.indiasportshub.com/articles/isharani-baruah-claims-historic-home-court-glory-at-guwahati-masters-2026-rounak-chouhan-finishes-runner-up"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 7 Dec 2026 | Hubballi Govt IVF, Isharani Wins #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. Women's quota: the Bihar, Assam and Manipur assemblies hold special sittings today (December 7) to ratify the Constitution (132nd Amendment) Bill, 2026, which seeks to operationalise 33% reservation for women in legislatures and was cleared by the Rajya Sabha on December 3. At least 14 of India's 28 state legislatures must ratify it before it goes to the President. Bihar CM Samrat Choudhary called it a historic step towards empowering women; in Karnataka, KPCC president B K Hariprasad said the state legislature will not approve the delimitation bill.\n2. Karnataka: Medical Education Minister Dr Sharanprakash Patil inaugurated the state's first government-run IVF centre at KMC-RI in Hubballi, along with facilities worth more than ₹50 crore, including a ₹16 crore Digital Subtraction Angiography (DSA) machine for stroke care and a ₹13 crore second MRI machine. The government plans six such IVF centres, including in Bengaluru, Kalaburagi and Mysuru.\n3. Chess: Game 10 of the World Chess Championship in Geneva ended in a draw after 43 moves, with D Gukesh missing a winning chance. Javokhir Sindarov leads 6-4 and needs 1.5 points from the last four games to become World Champion; he has White in Game 11.\n4. Bengaluru: the Bengaluru Traffic Police have announced a week of diversions from December 7 for pillar construction on the Ejipura flyover. Water Tank Junction, where Koramangala 100 Feet Road meets Sarjapur Road, is closed; traffic from Sarjapur Road towards Madiwala, Agara and HSR Layout goes via 100 Feet Road, 7th Cross and 16th Main Road.\n5. Badminton: Isharani Baruah of Assam beat top seed Tanvi Sharma 21-15, 21-12 to win the Guwahati Masters, her maiden BWF Super 100 title. In men's singles, India's Rounak Chouhan finished runner-up to France's Arnaud Merklé.",
+    "tags": [
+      "Women's reservation bill",
+      "Delimitation",
+      "Hubballi",
+      "KMCRI",
+      "Karnataka IVF centre",
+      "Gukesh",
+      "Sindarov",
+      "World Chess Championship",
+      "Ejipura flyover",
+      "Bengaluru traffic",
+      "Isharani Baruah",
+      "Guwahati Masters"
+    ]
+  }
+}
