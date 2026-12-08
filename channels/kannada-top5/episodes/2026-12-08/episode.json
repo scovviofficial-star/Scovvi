@@ -1,0 +1,292 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-08",
+  "date_label": "TUE · 8 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "sports",
+      "headline": "Gukesh wins Game 11; Sindarov's lead cut to 6–5",
+      "narration": [
+        {
+          "say": "ವಿಶ್ವ ಚೆಸ್ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನ ಹನ್ನೊಂದನೇ ಪಂದ್ಯದಲ್ಲಿ, ಕಪ್ಪು ಕಾಯಿಗಳೊಂದಿಗೆ ಆಡಿದ ಗುಕೇಶ್, ಸಿಂದಾರೋವ್ ಅವರನ್ನು ಸೋಲಿಸಿ ಮೊದಲ ಗೆಲುವು ಪಡೆದರು.",
+          "caption": "In Game 11 of the World Chess Championship, playing Black, Gukesh beat Sindarov for his first win of the match.",
+          "visual": {
+            "scene": "sport",
+            "sport": "chess",
+            "score": "GUKESH WINS",
+            "kick": "GUKESH STRIKES BACK"
+          }
+        },
+        {
+          "say": "ಈಗ ಸಿಂದಾರೋವ್ ಆರಕ್ಕೆ ಐದು ಅಂಕಗಳಿಂದ ಮುನ್ನಡೆಯಲ್ಲಿದ್ದು, ಇನ್ನು ಮೂರು ಪಂದ್ಯಗಳು ಮಾತ್ರ ಬಾಕಿ ಇವೆ.",
+          "caption": "Sindarov now leads 6–5, with only three games left.",
+          "visual": {
+            "scene": "stat",
+            "text": "6–5",
+            "label": "Sindarov leads · 3 games left",
+            "icon": "globe",
+            "kick": "LEAD CUT TO 6–5"
+          }
+        },
+        {
+          "say": "ಹನ್ನೆರಡನೇ ಪಂದ್ಯ ಇಂದು ಸಂಜೆ ಏಳೂವರೆ ಗಂಟೆಗೆ ನಿಗದಿಯಾಗಿದೆ.",
+          "caption": "Game 12 is scheduled for 7:30 this evening, India time.",
+          "visual": {
+            "scene": "calendar",
+            "month": "DEC",
+            "day": 8,
+            "event": "GAME 12 · 7:30 PM IST",
+            "decor": "none",
+            "kick": "GAME 12 TONIGHT"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ChessBase India, 7 Dec 2026",
+          "url": "https://chessbase.in/news/world-championship-2026-game-11-report"
+        },
+        {
+          "name": "ESPN, 7 Dec 2026",
+          "url": "https://www.espn.com/espn/story/_/id/50703397/gukesh-vs-sindarov-game-11-world-chess-championship-shooting-nationals-continue-indian-sports-live-december-7"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Drought tops Belagavi session; ₹22,400 cr relief awaited",
+      "narration": [
+        {
+          "say": "ಬೆಳಗಾವಿ ಅಧಿವೇಶನದಲ್ಲಿ ಬರ ಮತ್ತು ಉತ್ತರ ಕರ್ನಾಟಕದ ಸಮಸ್ಯೆಗಳೇ ಸರ್ಕಾರದ ಮೊದಲ ಆದ್ಯತೆ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಡಿ ಕೆ ಶಿವಕುಮಾರ್ ಹೇಳಿದರು.",
+          "caption": "At the Belagavi session, drought and North Karnataka's issues are the government's top priority, CM D K Shivakumar said.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Belagavi",
+              "sublabel": "Winter session · Drought first",
+              "kick": "DROUGHT TOPS THE AGENDA"
+            },
+            {
+              "scene": "speaker",
+              "who": "Shivakumar",
+              "quote": "Drought and North Karnataka come first",
+              "kick": "CM SETS PRIORITY"
+            }
+          ]
+        },
+        {
+          "say": "ಇನ್ನೂರ ಇಪ್ಪತ್ತಾರು ತಾಲೂಕುಗಳ ಬರ ಪರಿಹಾರಕ್ಕೆ ರಾಜ್ಯ ಇಪ್ಪತ್ತೆರಡು ಸಾವಿರದ ನಾನೂರು ಕೋಟಿ ರೂಪಾಯಿ ಕೇಳಿದ್ದು, ಕೇಂದ್ರ ಇನ್ನೂ ಏನನ್ನೂ ನೀಡಿಲ್ಲ ಎಂದು ಸರ್ಕಾರ ಹೇಳಿದೆ.",
+          "caption": "For drought relief in 226 taluks, the state sought ₹22,400 crore; the Centre has given nothing yet, the government says.",
+          "visual": {
+            "scene": "money",
+            "amount": 22400,
+            "prefix": "₹",
+            "suffix": " cr",
+            "label": "Sought from Centre · Received: ₹0",
+            "backdrop": "dry",
+            "kick": "226 TALUKS HIT BY DROUGHT"
+          }
+        },
+        {
+          "say": "ರಾಜ್ಯ ಬರ ನಿರ್ವಹಣೆಯಲ್ಲಿ ವಿಫಲವಾಗಿದೆ ಎಂದು ಬಿಜೆಪಿ ಹೇಳಿದರೆ, ಕೇಂದ್ರದ ಅನುದಾನವನ್ನು ಬಿಜೆಪಿ ನಾಯಕರು ಏಕೆ ತರುತ್ತಿಲ್ಲ ಎಂದು ಶಿವಕುಮಾರ್ ಪ್ರಶ್ನಿಸಿದರು.",
+          "caption": "The BJP says the state has failed on drought, while Shivakumar asked why BJP leaders aren't getting the Centre's grant.",
+          "visual": {
+            "scene": "debate",
+            "left": "BJP",
+            "left_quote": "State failed on drought",
+            "right": "CM SHIVAKUMAR",
+            "right_quote": "Why not get the Centre's grant?",
+            "kick": "TWO VIEWS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle (PTI), 7 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/karnataka/drought-north-karnataka-issues-top-priority-in-assembly-session-cm-shivakumar-2011636"
+        },
+        {
+          "name": "The Bengaluru Live, 7 Dec 2026",
+          "url": "https://thebengalurulive.com/drought-and-north-karnataka-issues-our-first-priority-in-session-ready-to-answer-if-opposition-debates-cm-shivakumar/"
+        },
+        {
+          "name": "The Bengaluru Live, 7 Dec 2026",
+          "url": "https://thebengalurulive.com/when-will-the-centre-release-drought-relief-karnataka-says-five-appeals-to-pm-2240058-crore-demand-unanswered-amid-second-lowest-rainfall-in-70-years/"
+        }
+      ]
+    },
+    {
+      "category": "national",
+      "headline": "Five states ratify women's quota amendment; 14 needed",
+      "narration": [
+        {
+          "say": "ಮಹಿಳಾ ಮೀಸಲಾತಿ ಸಂವಿಧಾನ ತಿದ್ದುಪಡಿ ಮಸೂದೆಗೆ, ಸೋಮವಾರ ಬಿಹಾರ ಮತ್ತು ಅಸ್ಸಾಂ ಸೇರಿದಂತೆ ಐದು ರಾಜ್ಯಗಳು ಅನುಮೋದನೆ ನೀಡಿವೆ.",
+          "caption": "The women's quota Constitution amendment bill was ratified on Monday by five states, including Bihar and Assam.",
+          "visual": {
+            "scene": "stat",
+            "value": 5,
+            "suffix": " states",
+            "label": "Ratified on Monday",
+            "icon": "people",
+            "kick": "WOMEN'S QUOTA: 5 STATES SAY YES"
+          }
+        },
+        {
+          "say": "ಕನಿಷ್ಠ ಹದಿನಾಲ್ಕು ರಾಜ್ಯಗಳ ಅನುಮೋದನೆ ಬೇಕಿದ್ದು, ಇನ್ನೂ ಕನಿಷ್ಠ ಎಂಟು ರಾಜ್ಯಗಳು ಈ ವಾರ ಇದನ್ನು ಕೈಗೆತ್ತಿಕೊಳ್ಳುವ ನಿರೀಕ್ಷೆಯಿದೆ.",
+          "caption": "At least 14 states must ratify it, and at least eight more are expected to take it up this week.",
+          "visual": {
+            "scene": "calendar",
+            "month": "DEC",
+            "day": 11,
+            "event": "8+ MORE STATES EXPECTED",
+            "decor": "none",
+            "kick": "14 OF 28 STATES NEEDED"
+          }
+        },
+        {
+          "say": "ಇದು ಐತಿಹಾಸಿಕ ಎಂದು ಅಸ್ಸಾಂ ಮುಖ್ಯಮಂತ್ರಿ ಹೇಳಿದರೆ, ಮೀಸಲಾತಿಗೆ ಬೆಂಬಲ, ಪುನರ್ವಿಂಗಡಣೆಗೆ ವಿರೋಧ ಎಂದು ಕಾಂಗ್ರೆಸ್ ಹೇಳಿದೆ.",
+          "caption": "Assam's CM called it historic, while Congress says yes to the quota but no to delimitation.",
+          "visual": {
+            "scene": "debate",
+            "left": "ASSAM CM",
+            "left_quote": "Historic!",
+            "right": "CONGRESS",
+            "right_quote": "Yes to quota, no to delimitation",
+            "kick": "TWO VIEWS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI), 7 Dec 2026",
+          "url": "https://theprint.in/india/five-states-ratify-delimitation-linked-womens-quota-amendment-more-in-line/3120158/"
+        },
+        {
+          "name": "NationPress, 7 Dec 2026",
+          "url": "https://www.nationpress.com/national/bihar-assam-first-to-ratify-womens-quota-bill"
+        },
+        {
+          "name": "Telangana Today (IANS), 7 Dec 2026",
+          "url": "https://telanganatoday.com/five-states-to-hold-special-sessions-today-to-ratify-women-reservation-linked-constitution-amendment-bill"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "IT stocks lift Sensex 681 points to 84,478",
+      "narration": [
+        {
+          "say": "ಐಟಿ ಷೇರುಗಳ ಏರಿಕೆಯಿಂದ, ಸೋಮವಾರ ಸೆನ್ಸೆಕ್ಸ್ ಆರು ನೂರ ಎಂಬತ್ತೊಂದು ಅಂಕ ಏರಿ, ಎಂಬತ್ತನಾಲ್ಕು ಸಾವಿರದ ನಾನೂರ ಎಪ್ಪತ್ತೆಂಟು ಅಂಕದಲ್ಲಿ ಮುಕ್ತಾಯವಾಯಿತು.",
+          "caption": "Led by IT stocks, the Sensex rose 681 points on Monday to close at 84,478.",
+          "visual": {
+            "scene": "market",
+            "direction": "up",
+            "index": "SENSEX",
+            "value": "84,478",
+            "change": "+681",
+            "kick": "IT STOCKS LIFT SENSEX"
+          }
+        },
+        {
+          "say": "ನಿಫ್ಟಿ ಇನ್ನೂರ ಇಪ್ಪತ್ತೆರಡು ಅಂಕ ಏರಿ, ಇಪ್ಪತ್ತೈದು ಸಾವಿರದ ಒಂಬೈನೂರ ಇಪ್ಪತ್ತೊಂದು ಅಂಕ ತಲುಪಿತು.",
+          "caption": "The Nifty rose 222 points to 25,921.",
+          "visual": {
+            "scene": "stat",
+            "value": 25921,
+            "from": 25699,
+            "label": "Nifty 50 · up 222 points",
+            "icon": "up",
+            "kick": "NIFTY UP 222"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Week, 7 Dec 2026",
+          "url": "https://www.theweek.in/news/biz-tech/2026/12/07/indian-stock-markets-close-higher-led-by-tech-stocks.html"
+        },
+        {
+          "name": "Univest, 7 Dec 2026",
+          "url": "https://univest.in/blogs/sensex-today-closes-681-points-higher-nifty-25921-first-day-revised-closing-auction-december-7-2026"
+        },
+        {
+          "name": "HDFC Sky, 7 Dec 2026",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-7-2026-nifty-sensex-extend-gains-as-asia-slide-inspires-it"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Simranpreet Kaur Brar wins 25m pistol silver in Rome",
+      "narration": [
+        {
+          "say": "ರೋಮ್‌ನಲ್ಲಿ ನಡೆದ ಐಎಸ್‌ಎಸ್‌ಎಫ್ ವಿಶ್ವಕಪ್ ಫೈನಲ್‌ನ ಮಹಿಳೆಯರ ಇಪ್ಪತ್ತೈದು ಮೀಟರ್ ಪಿಸ್ತೂಲ್ ಸ್ಪರ್ಧೆಯಲ್ಲಿ, ಸಿಮ್ರನ್‌ಪ್ರೀತ್ ಕೌರ್ ಬ್ರಾರ್ ಬೆಳ್ಳಿ ಪದಕ ಗೆದ್ದರು.",
+          "caption": "At the ISSF World Cup Final in Rome, in the women's 25m pistol, Simranpreet Kaur Brar won silver.",
+          "visual": {
+            "scene": "trophy",
+            "big": "SILVER",
+            "label": "Women's 25m pistol · Rome",
+            "stars": 2,
+            "kick": "SIMRANPREET WINS SILVER"
+          }
+        },
+        {
+          "say": "ಫೈನಲ್‌ನಲ್ಲಿ ಅವರು ಮೂವತ್ತೈದು ಹಿಟ್‌ಗಳನ್ನು ಗಳಿಸಿದರೆ, ನಲವತ್ತೊಂದು ಹಿಟ್‌ಗಳೊಂದಿಗೆ ಚೀನಾದ ಶೂಟರ್ ಚಿನ್ನ ಗೆದ್ದರು.",
+          "caption": "In the final she scored 35 hits, while China's Xiao Jiaruixuan took gold with 41.",
+          "visual": {
+            "scene": "stat",
+            "value": 35,
+            "label": "Hits in the final · Gold: 41",
+            "icon": "people",
+            "kick": "35 HITS FOR SIMRANPREET"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Bridge, 7 Dec 2026",
+          "url": "https://thebridge.in/shooting/issf-world-cup-final-simranpreet-25m-pistol-silver-58623"
+        },
+        {
+          "name": "MyKhel, 7 Dec 2026",
+          "url": "https://www.mykhel.com/more-sports/issf-world-cup-final-2026-simranpreet-kaur-brar-wins-silver-in-women-s-25m-pistol-461099.html"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 8 Dec 2026 | Gukesh Strikes Back, Drought Relief #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. Chess: D Gukesh, playing Black, beat Javokhir Sindarov in Game 11 of the FIDE World Championship in Geneva on December 7, his first win of the match. Sindarov now leads 6-5 with three games left; the match ends when a player reaches 7.5 points. Game 12 is scheduled for December 8 at 7:30 PM IST.\n2. Karnataka: at the Belagavi winter session, CM D K Shivakumar said drought and North Karnataka's issues are the government's top priority. The state says it has sought ₹22,400.58 crore in drought relief for 226 taluks and that no money has yet been released by the Centre. The BJP says the state has completely failed on drought management; Shivakumar asked why BJP leaders are not getting the Centre's grant released.\n3. Women's quota: Bihar, Assam, Andhra Pradesh, Madhya Pradesh and Manipur ratified the Constitution (132nd Amendment) Bill, 2026 on December 7. At least 14 of India's 28 state legislatures must ratify it before it goes to the President, and at least eight more states are expected to take it up by December 11. Assam CM Himanta Biswa Sarma called it historic; Congress says it backs women's reservation but opposes delimitation.\n4. Markets: led by IT stocks, the Sensex rose 681 points (0.81%) to close at 84,478.13 on December 7, and the Nifty rose 222 points to 25,921.20. The Nifty IT index gained about 4.6%.\n5. Shooting: Simranpreet Kaur Brar won silver in the women's 25m pistol at the ISSF World Cup Final in Rome with 35 hits; China's Xiao Jiaruixuan won gold with 41 and Germany's Doreen Vennekamp bronze with 32. With Suruchi Inder Singh's bronze in the women's 10m air pistol, India finished with two medals.",
+    "tags": [
+      "Gukesh",
+      "Sindarov",
+      "World Chess Championship",
+      "Karnataka drought",
+      "D K Shivakumar",
+      "Belagavi session",
+      "Women's reservation bill",
+      "Delimitation",
+      "Sensex",
+      "Nifty",
+      "Simranpreet Kaur Brar",
+      "ISSF World Cup Final"
+    ]
+  }
+}
