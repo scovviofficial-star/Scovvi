@@ -1,0 +1,365 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-08",
+  "date_label": "TUE · 8 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "andhra",
+      "headline": "AP Legislature unanimously ratifies women's quota bill",
+      "narration": [
+        {
+          "say": "ఆంధ్రప్రదేశ్ శాసనసభ, శాసనమండలి సోమవారం, మహిళలకు ముప్పై మూడు శాతం రిజర్వేషన్ బిల్లును ఏకగ్రీవంగా ఆమోదించాయి.",
+          "caption": "On Monday, the Andhra Pradesh Assembly and Council unanimously ratified the bill on 33% reservation for women.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "AP Legislature",
+              "sublabel": "Assembly + Council · 7 Dec",
+              "kick": "AP RATIFIES WOMEN'S QUOTA"
+            },
+            {
+              "scene": "stat",
+              "value": 33,
+              "suffix": "%",
+              "label": "reservation for women",
+              "icon": "people",
+              "kick": "UNANIMOUS VOTE"
+            }
+          ]
+        },
+        {
+          "say": "ఇది చారిత్రాత్మక రోజు అన్న ముఖ్యమంత్రి చంద్రబాబు నాయుడు, రెండు వేల ఇరవై తొమ్మిది నాటికి మహిళలకు ఈ రిజర్వేషన్ అందుతుందని చెప్పారు.",
+          "caption": "Calling it a historic day, CM Chandrababu Naidu said women will get this reservation by 2029.",
+          "visual": {
+            "scene": "speaker",
+            "who": "CM Naidu",
+            "quote": "A historic day. Women get the quota by 2029",
+            "kick": "\"A HISTORIC DAY\""
+          }
+        },
+        {
+          "say": "బీహార్ ఈ బిల్లును ఆమోదించిన తొలి రాష్ట్రంగా నిలవగా, అస్సాం, మణిపూర్ శాసనసభలు కూడా సోమవారం ఆమోదం తెలిపాయి.",
+          "caption": "Bihar became the first state to ratify the bill, and the Assam and Manipur Assemblies also approved it on Monday.",
+          "visual": {
+            "scene": "stat",
+            "text": "Bihar 1st",
+            "label": "Assam · Manipur also ratify",
+            "icon": "people",
+            "kick": "BIHAR FIRST TO RATIFY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNI India, 7 Dec 2026",
+          "url": "https://www.uniindia.com/south-india/assembly-ap-bills-ratified/269736"
+        },
+        {
+          "name": "NationPress (IANS), 7 Dec 2026",
+          "url": "https://www.nationpress.com/national/andhra-ratifies-womens-quota-delimitation-bill"
+        },
+        {
+          "name": "The News Minute, 7 Dec 2026",
+          "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-assembly-ratifies-delimitation-womens-reservation-bills-ysrcp-boycotts-special-session"
+        },
+        {
+          "name": "South Matters (PTI), 7 Dec 2026",
+          "url": "https://www.southmatters.com/andhrapradesh/naidu-ap-assembly-womens-reservation-ratification-resolution-2026/"
+        },
+        {
+          "name": "Daily Jagran, 7 Dec 2026",
+          "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-ratified-in-state-assemblies-bihar-mp-assam-andhra-maharashtra-women-quota-act-10338948"
+        },
+        {
+          "name": "India TV, 7 Dec 2026",
+          "url": "https://www.indiatvnews.com/bihar/news-bihar-becomes-first-state-to-ratify-132nd-constitution-amendment-bill-on-delimitation-women-s-quota-2026-12-07-1061277"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Gukesh wins Game 11, Sindarov's lead cut to 6–5",
+      "narration": [
+        {
+          "say": "ప్రపంచ చెస్ ఛాంపియన్ షిప్ పదకొండో గేమ్ లో, నల్ల పావులతో ఆడిన గుకేశ్, సిందరోవ్ ను ఓడించాడు.",
+          "caption": "In Game 11 of the World Chess Championship, Gukesh, playing Black, defeated Sindarov.",
+          "visual": {
+            "scene": "sport",
+            "sport": "chess",
+            "score": "GUKESH WINS",
+            "kick": "GUKESH STRIKES BACK"
+          }
+        },
+        {
+          "say": "ఈ మ్యాచ్ లో గుకేశ్ కు ఇదే తొలి విజయం, ఇప్పుడు సిందరోవ్ ఆరు పాయింట్లతో, గుకేశ్ ఐదు పాయింట్లతో ఉన్నారు.",
+          "caption": "It is Gukesh's first win of the match; Sindarov now has 6 points and Gukesh 5.",
+          "visual": {
+            "scene": "stat",
+            "text": "6 – 5",
+            "label": "Sindarov leads after 11 games",
+            "icon": "people",
+            "kick": "FIRST WIN OF THE MATCH"
+          }
+        },
+        {
+          "say": "టైటిల్ గెలవాలంటే ఏడున్నర పాయింట్లు కావాలి, పన్నెండో గేమ్ ఇవాళ రాత్రి ఏడున్నర గంటలకు జరుగుతుంది, ఇందులో గుకేశ్ తెల్ల పావులతో ఆడతాడు.",
+          "caption": "7.5 points are needed to win the title; Game 12 is tonight at 7:30 PM, with Gukesh playing White.",
+          "visuals": [
+            {
+              "scene": "trophy",
+              "big": "7.5",
+              "label": "points to win the title",
+              "kick": "FIRST TO 7.5 WINS"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "8",
+              "event": "Game 12 · 7:30 PM IST",
+              "decor": "none",
+              "kick": "GAME 12 TONIGHT"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ChessBase India, 7 Dec 2026",
+          "url": "https://chessbase.in/news/world-championship-2026-game-11-report"
+        },
+        {
+          "name": "ChessWorld.net, 7 Dec 2026",
+          "url": "https://www.chessworld.net/world-chess-championship-2026.asp"
+        },
+        {
+          "name": "ESPN, 7 Dec 2026",
+          "url": "https://www.espn.com/espn/story/_/id/50703397/gukesh-vs-sindarov-game-11-world-chess-championship-shooting-nationals-continue-indian-sports-live-december-7"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Invest Telangana Summit draws ₹1.35 lakh crore on Day 1",
+      "narration": [
+        {
+          "say": "ఇన్వెస్ట్ తెలంగాణ గ్లోబల్ సమ్మిట్ కు తొలి రోజే, సుమారు ఒక లక్షా ముప్పై ఐదు వేల కోట్ల రూపాయల పెట్టుబడి ప్రతిపాదనలు, ఒప్పందాలు వచ్చాయి.",
+          "caption": "On day one of the Invest Telangana Global Summit, investment proposals and agreements worth about ₹1.35 lakh crore came in.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "tg",
+              "label": "Bharat Future City",
+              "sublabel": "Invest Telangana Summit · Day 1",
+              "kick": "TELANGANA SUMMIT: DAY 1"
+            },
+            {
+              "scene": "money",
+              "amount": 1.35,
+              "suffix": " lakh cr",
+              "label": "proposals & agreements · Day 1",
+              "backdrop": "city",
+              "kick": "₹1.35 LAKH CRORE"
+            }
+          ]
+        },
+        {
+          "say": "ఇందులో అదానీ గ్రూప్, ఐదేళ్లలో డేటా సెంటర్లపై సుమారు ఒక లక్ష కోట్ల రూపాయలు పెట్టుబడి పెడతామని ప్రకటించింది.",
+          "caption": "Of this, the Adani Group announced about ₹1 lakh crore for data centres over five years.",
+          "visual": {
+            "scene": "stat",
+            "value": 1,
+            "prefix": "₹",
+            "suffix": " lakh cr",
+            "label": "Adani · data centres · 5 years",
+            "icon": "chip",
+            "kick": "ADANI DATA CENTRES"
+          }
+        },
+        {
+          "say": "ఎంఈఐఎల్ గ్రూప్ ఇరవై ఏడు వేల వంద కోట్ల రూపాయల ఒప్పందాలు కుదుర్చుకుంది, వీటితో పందొమ్మిది వేలకు పైగా ఉద్యోగాలు వస్తాయని అంచనా.",
+          "caption": "The MEIL Group signed MoUs worth ₹27,100 crore, expected to create over 19,000 jobs.",
+          "visuals": [
+            {
+              "scene": "factory",
+              "value": 27100,
+              "prefix": "₹",
+              "suffix": " cr",
+              "label": "MEIL Group MoUs",
+              "kick": "MEIL: ₹27,100 CRORE"
+            },
+            {
+              "scene": "stat",
+              "value": 19000,
+              "suffix": "+",
+              "label": "jobs expected",
+              "icon": "people",
+              "kick": "19,000+ JOBS EXPECTED"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle, 8 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/invest-telangana-summit-opens-with-135-lakh-crore-investment-pledges-on-day-1-2011828"
+        },
+        {
+          "name": "The Siasat Daily (PTI), 7 Dec 2026",
+          "url": "https://www.siasat.com/telangana-govt-attracts-rs-1-35-lakh-cr-on-day-one-of-global-summit-3595744/"
+        },
+        {
+          "name": "NationPress, 7 Dec 2026",
+          "url": "https://www.nationpress.com/national/telangana-summit-day-1-135-lakh-crore"
+        },
+        {
+          "name": "Deccan Chronicle, 7 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/27100-crore-investment-mous-signed-with-meil-2011785"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex jumps 681 points as IT stocks rally",
+      "narration": [
+        {
+          "say": "సోమవారం సెన్సెక్స్ ఆరు వందల ఎనభై ఒక్క పాయింట్లు పెరిగి, ఎనభై నాలుగు వేల నాలుగు వందల డెబ్బై ఎనిమిది వద్ద ముగిసింది.",
+          "caption": "On Monday, the Sensex rose 681 points to close at 84,478.",
+          "visual": {
+            "scene": "market",
+            "direction": "up",
+            "index": "SENSEX",
+            "value": "84,478",
+            "change": "+681 pts",
+            "kick": "SENSEX UP 681"
+          }
+        },
+        {
+          "say": "నిఫ్టీ కూడా రెండు వందల ఇరవై రెండు పాయింట్లు లాభపడి, ఇరవై ఐదు వేల తొమ్మిది వందల ఇరవై ఒకటి వద్ద స్థిరపడింది.",
+          "caption": "The Nifty also gained 222 points to settle at 25,921.",
+          "visual": {
+            "scene": "stat",
+            "value": 25921,
+            "from": 25699,
+            "label": "Nifty 50 close · +222 pts",
+            "icon": "up",
+            "kick": "NIFTY ABOVE 25,900"
+          }
+        },
+        {
+          "say": "ఐటీ షేర్లు ముందుండగా, నిఫ్టీ ఐటీ సూచీ నాలుగు శాతానికి పైగా పెరిగింది, టెక్ మహీంద్రా, హెచ్ సీ ఎల్ టెక్, టీసీఎస్ బాగా లాభపడ్డాయి.",
+          "caption": "IT shares led, as the Nifty IT index rose over 4%; Tech Mahindra, HCL Tech and TCS gained strongly.",
+          "visual": {
+            "scene": "tech",
+            "kick": "NIFTY IT INDEX +4.6%"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today, 7 Dec 2026",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
+        },
+        {
+          "name": "The Week, 7 Dec 2026",
+          "url": "https://www.theweek.in/news/biz-tech/2026/12/07/indian-stock-markets-close-higher-led-by-tech-stocks.html"
+        },
+        {
+          "name": "Univest, 7 Dec 2026",
+          "url": "https://univest.in/blogs/sensex-today-closes-681-points-higher-nifty-25921-first-day-revised-closing-auction-december-7-2026"
+        },
+        {
+          "name": "HDFC Sky, 7 Dec 2026",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-7-2026-nifty-sensex-extend-gains-as-asia-slide-inspires-it"
+        }
+      ]
+    },
+    {
+      "category": "defence",
+      "headline": "Navy to commission 2nd home-built diving craft DSC A21",
+      "narration": [
+        {
+          "say": "భారత నౌకాదళం, స్వదేశంలో నిర్మించిన రెండో డైవింగ్ సపోర్ట్ క్రాఫ్ట్ ను, ఇవాళ ముంబైలో సేవల్లోకి చేర్చుకోనుంది.",
+          "caption": "The Indian Navy is set to commission its second home-built diving support craft in Mumbai today.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "mh",
+            "label": "Mumbai",
+            "sublabel": "DSC A21 · 8 Dec",
+            "kick": "NAVY'S NEW DIVING CRAFT"
+          }
+        },
+        {
+          "say": "కోల్ కతాలోని టిటాగఢ్ నేవల్ సిస్టమ్స్ నిర్మిస్తున్న ఐదు నౌకల్లో, ఇది రెండోది.",
+          "caption": "Of the five craft being built by Titagarh Naval Systems in Kolkata, this is the second.",
+          "visual": {
+            "scene": "warship",
+            "big": "2 of 5",
+            "label": "Titagarh Naval Systems",
+            "pennant": "A21",
+            "kick": "MADE IN INDIA"
+          }
+        },
+        {
+          "say": "మూడు వందల ఎనభై టన్నుల ఈ జంట హల్ నౌక, తీర జలాల్లో డైవింగ్, నీటి అడుగున తనిఖీ పనులకు ఉపయోగపడుతుంది.",
+          "caption": "This 380-tonne twin-hull craft will support diving and underwater inspection in coastal waters.",
+          "visual": {
+            "scene": "stat",
+            "value": 380,
+            "suffix": " t",
+            "label": "displacement · catamaran hull",
+            "icon": "water",
+            "kick": "380 TONNES"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Week, 7 Dec 2026",
+          "url": "https://www.theweek.in/news/maritime/2026/12/07/indian-navy-commissions-dsc-a21.html"
+        },
+        {
+          "name": "SSBCrack, 7 Dec 2026",
+          "url": "https://www.ssbcrack.com/2026/12/indian-navy-to-commission-second-indigenous-diving-support-craft-dsc-a21-in-mumbai-on-december-8.html"
+        },
+        {
+          "name": "UNI India, 7 Dec 2026",
+          "url": "https://www.uniindia.com/national/defence-navy-dsc/269238"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 8 Dec 2026 | Gukesh Strikes Back, AP Ratifies Women's Quota #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. On Monday, 7 December, the Andhra Pradesh Assembly and Legislative Council unanimously ratified the Constitution (132nd Amendment) Bill, 2026, on delimitation and 33% reservation for women in the Lok Sabha and state Assemblies. CM N. Chandrababu Naidu, who moved the resolution, called it a historic day and said women will get the reservation by 2029. The YSRCP's 11 MLAs stayed away, continuing their boycott of the Assembly. Bihar became the first state to ratify the bill, and the Assam and Manipur Assemblies also ratified it on Monday.\n2. D. Gukesh beat Javokhir Sindarov with the black pieces in Game 11 of the FIDE World Chess Championship in Geneva, his first win of the match. Sindarov now leads 6-5; the first player to 7.5 points wins. Game 12 is today, 8 December, at 7:30 PM IST, with Gukesh playing White.\n3. Day one of the Invest Telangana Global Summit at Bharat Future City brought investment proposals, announcements and agreements worth about Rs 1.35 lakh crore, the state government said. The Adani Group announced about Rs 1 lakh crore for data centres over five years, and the MEIL Group signed MoUs worth Rs 27,100 crore, expected to create over 19,000 direct and indirect jobs.\n4. The Sensex rose 681 points (0.81%) to close at 84,478 on Monday, and the Nifty 50 gained 222 points (0.87%) to 25,921. IT stocks led, with the Nifty IT index up about 4.6%; Tech Mahindra, HCL Tech and TCS were among the top gainers.\n5. The Indian Navy is set to commission DSC A21, its second indigenously built Diving Support Craft, in Mumbai today (8 December) in the presence of Vice Admiral Sanjay Vatsayan, Flag Officer Commanding-in-Chief, Western Naval Command. It is the second of five such craft being built by Titagarh Naval Systems, Kolkata: a 380-tonne catamaran for diving and underwater operations in coastal waters.",
+    "tags": [
+      "Gukesh",
+      "World Chess Championship 2026",
+      "Gukesh vs Sindarov",
+      "Women's reservation bill",
+      "132nd Amendment Bill",
+      "AP Assembly",
+      "Invest Telangana Global Summit",
+      "Sensex today",
+      "Nifty IT",
+      "Indian Navy",
+      "DSC A21"
+    ]
+  }
+}
