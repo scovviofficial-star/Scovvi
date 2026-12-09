@@ -1,0 +1,322 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-09",
+  "date_label": "WED · 9 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "telangana",
+      "headline": "Telangana Summit crosses ₹5.75 lakh crore in two days",
+      "narration": [
+        {
+          "say": "ఇన్వెస్ట్ తెలంగాణ గ్లోబల్ సమ్మిట్ లో, తొలి రెండు రోజుల్లోనే, ఐదు లక్షల డెబ్బై ఐదు వేల కోట్ల రూపాయల పెట్టుబడి ప్రతిపాదనలు, ఒప్పందాలు వచ్చాయి.",
+          "caption": "At the Invest Telangana Global Summit, in just the first two days, investment proposals and agreements worth ₹5.75 lakh crore came in.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "tg",
+              "label": "Bharat Future City",
+              "sublabel": "Invest Telangana Summit · Day 2",
+              "kick": "TELANGANA SUMMIT: DAY 2"
+            },
+            {
+              "scene": "money",
+              "amount": 5.75,
+              "suffix": " lakh cr",
+              "label": "proposals & agreements · 2 days",
+              "backdrop": "city",
+              "kick": "₹5.75 LAKH CRORE"
+            }
+          ]
+        },
+        {
+          "say": "రెండో రోజు, క్లౌడ్ హెచ్ క్యూ తో కలిసి ఏపెక్స్ డేటా సెంటర్స్, ఎనభై వేల కోట్ల రూపాయలు ప్రకటించింది.",
+          "caption": "On day two, together with CloudHQ, Apex Data Centres announced ₹80,000 crore.",
+          "visual": {
+            "scene": "stat",
+            "value": 80000,
+            "prefix": "₹",
+            "suffix": " cr",
+            "label": "Apex Data Centres + CloudHQ",
+            "icon": "chip",
+            "kick": "DATA CENTRE BOOM"
+          }
+        },
+        {
+          "say": "ఎయిర్ ట్రంక్ సుమారు నలభై తొమ్మిది వేల కోట్లు, టెర్రానోవా ముప్పై వేల కోట్ల రూపాయల పెట్టుబడులతో ముందుకొచ్చాయి.",
+          "caption": "AirTrunk came forward with about ₹49,000 crore, and TerraNova with ₹30,000 crore of investment.",
+          "visuals": [
+            {
+              "scene": "factory",
+              "value": 49000,
+              "prefix": "₹",
+              "suffix": " cr",
+              "label": "AirTrunk · data centres",
+              "kick": "AIRTRUNK: ~₹49,000 CR"
+            },
+            {
+              "scene": "stat",
+              "value": 30000,
+              "prefix": "₹",
+              "suffix": " cr",
+              "label": "TerraNova Data Centres",
+              "icon": "chip",
+              "kick": "TERRANOVA: ₹30,000 CR"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle, 8 Dec 2026",
+          "url": "https://www.deccanchronicle.com/invest-telangana-global-summit/telangana-global-summit-2026-tg-clinches-575-lakh-crore-investment-in-just-two-days-2012111"
+        },
+        {
+          "name": "The Pioneer, 8 Dec 2026",
+          "url": "https://dailypioneer.com/telangana/global-summit-investmentproposals-cross-rs-575-lakh-cr"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Sindarov wins Game 12 with queen sacrifice, leads 7–5",
+      "narration": [
+        {
+          "say": "ప్రపంచ చెస్ ఛాంపియన్ షిప్ పన్నెండో గేమ్ లో, నల్ల పావులతో ఆడిన సిందరోవ్, గుకేశ్ పై గెలిచాడు.",
+          "caption": "In Game 12 of the World Chess Championship, Sindarov, playing Black, beat Gukesh.",
+          "visual": {
+            "scene": "sport",
+            "sport": "chess",
+            "score": "SINDAROV WINS",
+            "kick": "GAME 12 TO SINDAROV"
+          }
+        },
+        {
+          "say": "ముప్పై మూడు ఎత్తుల్లో, రాణిని త్యాగం చేసి సిందరోవ్ గేమ్ ముగించాడు, ఇప్పుడు అతను ఏడు పాయింట్లతో, గుకేశ్ ఐదు పాయింట్లతో ఉన్నారు.",
+          "caption": "In 33 moves, Sindarov finished the game with a queen sacrifice; he now has 7 points and Gukesh 5.",
+          "visual": {
+            "scene": "stat",
+            "text": "7 – 5",
+            "label": "Sindarov leads after 12 games",
+            "icon": "people",
+            "kick": "QUEEN SACRIFICE"
+          }
+        },
+        {
+          "say": "ఇంకా రెండు గేమ్ లు మిగిలి ఉండగా, టైబ్రేక్ కు చేరాలంటే గుకేశ్ రెండింటినీ గెలవాలి, పదమూడో గేమ్ గురువారం జరుగుతుంది.",
+          "caption": "With two games left, Gukesh must win both to reach the tiebreaks; Game 13 is on Thursday.",
+          "visuals": [
+            {
+              "scene": "trophy",
+              "big": "2 / 2",
+              "label": "Gukesh must win both games",
+              "kick": "MUST-WIN FOR GUKESH"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "10",
+              "event": "Game 13 · 7:30 PM IST",
+              "decor": "none",
+              "kick": "GAME 13 ON THURSDAY"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune (ANI), 8 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/sports/world-chess-championship-sindarov-wins-game-12-in-style-with-queen-sacrifice-gukesh-in-must-win-situation-for-remaining-two-games"
+        },
+        {
+          "name": "ChessEnrich, Game 12",
+          "url": "https://chessenrich.com/world-championship/game-12"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Naidu sets April 2027 deadline for Polavaram works",
+      "narration": [
+        {
+          "say": "పోలవరం ప్రాజెక్టు పనులన్నీ, రెండు వేల ఇరవై ఏడు ఏప్రిల్ నాటికి పూర్తి చేయాలని, ముఖ్యమంత్రి చంద్రబాబు నాయుడు మంగళవారం అధికారులను ఆదేశించారు.",
+          "caption": "All Polavaram project works must be completed by April 2027, CM Chandrababu Naidu directed officials on Tuesday.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Polavaram Project",
+              "sublabel": "CM review · Amaravati · 8 Dec",
+              "kick": "POLAVARAM BY APRIL 2027"
+            },
+            {
+              "scene": "speaker",
+              "who": "CM Naidu",
+              "quote": "Finish all works by April 2027, no compromise on quality",
+              "kick": "DEADLINE: APRIL 2027"
+            }
+          ]
+        },
+        {
+          "say": "తొలి దశలో సివిల్ పనులు తొంభై పాయింట్ మూడు శాతం, భూసేకరణ తొంభై ఆరు పాయింట్ ఏడు శాతం పూర్తయ్యాయని అధికారులు తెలిపారు.",
+          "caption": "In the first phase, 90.3% of civil works and 96.7% of land acquisition are complete, officials said.",
+          "visual": {
+            "scene": "stat",
+            "value": 90.3,
+            "suffix": "%",
+            "label": "Phase 1 civil works done · land 96.7%",
+            "icon": "water",
+            "kick": "PHASE 1: 90.3% DONE"
+          }
+        },
+        {
+          "say": "విశాఖపట్నం తాగునీరు, పరిశ్రమల కోసం, ఎడమ ప్రధాన కాలువ ద్వారా ఇరవై ఐదు టీఎంసీల నీటి సరఫరాపై కూడా సమీక్షించారు.",
+          "caption": "For Visakhapatnam's drinking water and industries, supplying 25 TMC through the Left Main Canal was also reviewed.",
+          "visual": {
+            "scene": "city",
+            "kick": "25 TMC WATER FOR VIZAG"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Social News XYZ (IANS), 8 Dec 2026",
+          "url": "https://www.socialnews.xyz/2026/12/08/chandrababu-naidu-asks-officials-to-complete-polavaram-project-by-april-2027/"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "EV retail sales jump 51% in November: FADA",
+      "narration": [
+        {
+          "say": "నవంబర్ లో దేశంలో ఎలక్ట్రిక్ వాహనాల రిటైల్ అమ్మకాలు, యాభై ఒక్క శాతం పెరిగి, మూడు లక్షల నలభై ఐదు వేల యూనిట్లకు చేరాయని ఫాడా తెలిపింది.",
+          "caption": "In November, India's electric vehicle retail sales rose 51% to 3.45 lakh units, FADA said.",
+          "visual": {
+            "scene": "stat",
+            "value": 51,
+            "suffix": "%",
+            "label": "EV retail sales growth · November",
+            "icon": "bolt",
+            "kick": "EV SALES UP 51%"
+          }
+        },
+        {
+          "say": "ఎలక్ట్రిక్ కార్ల అమ్మకాలు అయితే, తొంభై ఏడు శాతం పెరిగాయి.",
+          "caption": "Electric car sales, meanwhile, rose 97%.",
+          "visual": {
+            "scene": "transport",
+            "mode": "road",
+            "kick": "E-CAR SALES UP 97%"
+          }
+        },
+        {
+          "say": "ఈ ఏడాది జనవరి నుంచి నవంబర్ వరకు, మొత్తం వాహనాల అమ్మకాల్లో ఈవీల వాటా పది పాయింట్ నాలుగు శాతానికి చేరింది.",
+          "caption": "From January to November this year, EVs' share of all vehicle sales reached 10.4%.",
+          "visual": {
+            "scene": "stat",
+            "value": 10.4,
+            "from": 7.9,
+            "suffix": "%",
+            "label": "EV share · Jan–Nov (7.9% a year ago)",
+            "icon": "car",
+            "kick": "EVs CROSS 10%"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard, 8 Dec 2026",
+          "url": "https://www.business-standard.com/industry/auto/evs-cross-10-of-india-s-auto-retail-as-sales-surge-nearly-50-in-jan-nov-126120800769_1.html"
+        },
+        {
+          "name": "ETV Bharat, 7 Dec 2026",
+          "url": "https://www.etvbharat.com/en/business/festival-demand-pushes-auto-retail-sales-up-21-percent-in-november-to-record-high-pv-sales-rise-10-dot-7percent-fada-enn26120701701"
+        }
+      ]
+    },
+    {
+      "category": "tech",
+      "headline": "Japan's HTL to set up facility for Tata's Dholera chip fab",
+      "narration": [
+        {
+          "say": "ధోలేరాలోని టాటా చిప్ ఫ్యాబ్ కు మద్దతుగా, జపాన్ సంస్థ హెచ్ టీ ఎల్ ఒక కేంద్రం ఏర్పాటు చేయనుందని, మంత్రి అశ్విని వైష్ణవ్ తెలిపారు.",
+          "caption": "To support the Tata chip fab in Dholera, Japanese firm HTL will set up a facility, Minister Ashwini Vaishnaw said.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "gj",
+              "label": "Dholera",
+              "sublabel": "Tata chip fab · HTL facility",
+              "kick": "JAPAN BACKS TATA CHIP FAB"
+            },
+            {
+              "scene": "speaker",
+              "who": "Vaishnaw",
+              "quote": "HTL Japan will set up a facility to support Tata Fab",
+              "kick": "UNION IT MINISTER"
+            }
+          ]
+        },
+        {
+          "say": "స్క్రీన్ హోల్డింగ్స్, టోక్యో ఎలక్ట్రాన్ సంస్థలు కూడా, భారత్ లో తొలి చిప్ ఫ్యాబ్ కు సహకరిస్తాయని ఆయన చెప్పారు.",
+          "caption": "Screen Holdings and Tokyo Electron will also support India's first chip fab, he said.",
+          "visual": {
+            "scene": "tech",
+            "kick": "3 JAPANESE TOOLMAKERS"
+          }
+        },
+        {
+          "say": "ఈ ఫ్యాబ్ పెట్టుబడి తొంభై ఒక్క వేల కోట్ల రూపాయలకు పైగా ఉండగా, దీని సామర్థ్యం నెలకు యాభై వేల వేఫర్లు.",
+          "caption": "This fab involves over ₹91,000 crore of investment, and its capacity is 50,000 wafer starts a month.",
+          "visual": {
+            "scene": "factory",
+            "value": 91000,
+            "prefix": "₹",
+            "suffix": " cr+",
+            "label": "Tata fab · 50,000 wafers / month",
+            "kick": "₹91,000 CRORE+ FAB"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today, 8 Dec 2026",
+          "url": "https://www.businesstoday.in/technology/story/boost-for-indias-semiconductor-mission-3-japanese-equipment-makers-to-support-tatas-dholera-fab-572018-2026-12-08"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 9 Dec 2026 | ₹5.75 Lakh Crore for Telangana, Sindarov Wins Game 12 #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. The Invest Telangana Global Summit at Bharat Future City drew investment proposals and agreements worth about Rs 5.75 lakh crore in its first two days, after nearly Rs 1.35 lakh crore on the opening day. Day two was led by data centres: Apex Data Centres with CloudHQ (Rs 80,000 crore), AirTrunk ($5.3 billion, about Rs 49,000 crore) and TerraNova Data Centres (Rs 30,000 crore).\n2. Javokhir Sindarov beat D. Gukesh with the black pieces in Game 12 of the FIDE World Chess Championship in Geneva, finishing in 33 moves with a queen sacrifice. Sindarov now leads 7-5 with two games left; Gukesh must win both to force rapid tiebreaks. Game 13 is on Thursday, 10 December, at 7:30 PM IST.\n3. Andhra Pradesh CM N. Chandrababu Naidu, reviewing the Polavaram project at the Secretariat on Tuesday, directed officials to complete all works by April 2027 without compromising on quality. Officials said first-phase civil works are 90.3% complete and land acquisition 96.7%. The review also covered supplying 25 TMC of water through the Left Main Canal to Visakhapatnam for drinking and industrial needs.\n4. Electric vehicle retail sales rose 51% year on year in November to about 3.45 lakh units, according to FADA data. Electric two-wheelers were around 2.24 lakh units and electric car sales rose 97%. EVs made up 10.4% of all vehicle retail sales from January to November 2026, up from 7.9% a year earlier.\n5. Union Electronics and IT Minister Ashwini Vaishnaw said on Tuesday that Japan's HTL Co. will set up a facility to support Tata's semiconductor fab in Dholera, Gujarat, and that Screen Holdings and Tokyo Electron will also support India's first fab. The Tata fab involves an investment of over Rs 91,000 crore and a capacity of 50,000 wafer starts per month.",
+    "tags": [
+      "Invest Telangana Global Summit",
+      "Telangana investments",
+      "Gukesh vs Sindarov",
+      "World Chess Championship 2026",
+      "Polavaram project",
+      "Chandrababu Naidu",
+      "EV sales India",
+      "FADA November 2026",
+      "Tata semiconductor fab",
+      "Dholera",
+      "Ashwini Vaishnaw"
+    ]
+  }
+}
