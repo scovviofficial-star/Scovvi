@@ -1,0 +1,308 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-09",
+  "date_label": "WED · 9 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "defence",
+      "headline": "Bharat Forge-led team picked for AMCA stealth jet",
+      "narration": [
+        {
+          "say": "ಸ್ಟೆಲ್ತ್ ಯುದ್ಧ ವಿಮಾನ ಎಎಂಸಿಎ ನಿರ್ಮಾಣಕ್ಕೆ, ಭಾರತ್ ಫೋರ್ಜ್ ನೇತೃತ್ವದ ಒಕ್ಕೂಟ ಆಯ್ಕೆಯಾಗಿದೆ ಎಂದು ರಕ್ಷಣಾ ಮೂಲಗಳು ತಿಳಿಸಿವೆ.",
+          "caption": "To build the AMCA stealth fighter, a Bharat Forge-led consortium has been selected, defence sources say.",
+          "visual": {
+            "scene": "stat",
+            "text": "AMCA",
+            "label": "5th-gen stealth fighter",
+            "icon": "plane",
+            "kick": "STEALTH JET TEAM PICKED"
+          }
+        },
+        {
+          "say": "ಬಿಇಎಂಎಲ್ ಮತ್ತು ಡೇಟಾ ಪ್ಯಾಟರ್ನ್ಸ್ ಇರುವ ಈ ತಂಡ, ಟಾಟಾ ಮತ್ತು ಎಲ್ ಅಂಡ್ ಟಿ ಬಿಡ್‌ಗಳನ್ನು ಹಿಂದಿಕ್ಕಿದೆ.",
+          "caption": "This team, with BEML and Data Patterns, beat the bids from Tata and L&T.",
+          "visuals": [
+            {
+              "scene": "factory",
+              "value": 3,
+              "suffix": " firms",
+              "label": "Led by Bharat Forge",
+              "kick": "THREE-FIRM TEAM"
+            },
+            {
+              "scene": "trophy",
+              "big": "WON",
+              "label": "Beat Tata and L&T bids",
+              "stars": 3,
+              "kick": "BEAT TATA AND L&T"
+            }
+          ]
+        },
+        {
+          "say": "ಹದಿನೈದು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿಯ ಈ ಯೋಜನೆ ಐದು ಮಾದರಿ ವಿಮಾನಗಳ ನಿರ್ಮಾಣಕ್ಕಾಗಿ, ವಿನ್ಯಾಸ ಬೆಂಗಳೂರಿನ ಎಡಿಎ ಸಂಸ್ಥೆಯದು.",
+          "caption": "The ₹15,000 crore project is to build five prototypes; the design is by Bengaluru's ADA.",
+          "visual": {
+            "scene": "money",
+            "amount": 15000,
+            "prefix": "₹",
+            "suffix": " cr",
+            "label": "5 prototypes · Design: ADA, Bengaluru",
+            "backdrop": "city",
+            "kick": "₹15,000 CR PROJECT"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard (PTI), 8 Dec 2026",
+          "url": "https://www.business-standard.com/companies/news/bharat-forge-led-consortium-wins-race-to-build-indigenous-fighter-jet-126120701434_1.html"
+        },
+        {
+          "name": "Aerospace Global News, 8 Dec 2026",
+          "url": "https://aerospaceglobalnews.com/news/india-bharat-forge-consortium-amca-stealth-fighter/"
+        },
+        {
+          "name": "Free Press Journal (IANS), 8 Dec 2026",
+          "url": "https://www.freepressjournal.in/india/bharat-forge-led-consortium-beats-tata-lt-to-win-15000-crore-amca-project-for-indias-fifth-generation-fighter-jet"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Council clears Karnataka AI University Bill",
+      "narration": [
+        {
+          "say": "ಕರ್ನಾಟಕ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ವಿಶ್ವವಿದ್ಯಾಲಯ ಮಸೂದೆಗೆ ಬೆಳಗಾವಿಯಲ್ಲಿ ವಿಧಾನ ಪರಿಷತ್ ಮಂಗಳವಾರ ಒಪ್ಪಿಗೆ ನೀಡಿತು.",
+          "caption": "The Karnataka AI University Bill was cleared in Belagavi by the Legislative Council on Tuesday.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Belagavi",
+            "sublabel": "AI University Bill cleared",
+            "kick": "AI UNIVERSITY BILL CLEARED"
+          }
+        },
+        {
+          "say": "ಐಟಿ ಸಚಿವ ಪ್ರಿಯಾಂಕ್ ಖರ್ಗೆ ಮಂಡಿಸಿದ ಈ ಮಸೂದೆಯಡಿ, ರಾಜ್ಯದ ಆರಂಭಿಕ ಹೂಡಿಕೆ ಇನ್ನೂರು ಕೋಟಿ ರೂಪಾಯಿ.",
+          "caption": "Under the bill moved by IT Minister Priyank Kharge, the state's initial investment is ₹200 crore.",
+          "visual": {
+            "scene": "stat",
+            "value": 200,
+            "prefix": "₹",
+            "suffix": " cr",
+            "label": "Initial state investment",
+            "icon": "chip",
+            "kick": "₹200 CR TO START"
+          }
+        },
+        {
+          "say": "ಬಿಜೆಪಿ ಸದಸ್ಯರು ಹೆಚ್ಚಿನ ಸಮಯ ಕೇಳಿದರೂ, ಮಸೂದೆ ಧ್ವನಿಮತದಿಂದ ಅಂಗೀಕಾರವಾಯಿತು.",
+          "caption": "BJP members sought more time, but the bill was passed by voice vote.",
+          "visual": {
+            "scene": "education",
+            "kick": "PASSED BY VOICE VOTE"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle, 8 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/karnataka/greater-bengaluru-governance-amendment-bill-passed-in-assembly-2012123"
+        },
+        {
+          "name": "Let's Data Science, 8 Dec 2026",
+          "url": "https://letsdatascience.com/news/karnataka-council-passes-ai-university-and-innovation-author-da631db7"
+        },
+        {
+          "name": "UNI, 8 Dec 2026",
+          "url": "https://www.uniindia.com/south-india/winter-session-ai-university-bill/269995"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Sindarov beats Gukesh in Game 12, leads 7–5",
+      "narration": [
+        {
+          "say": "ವಿಶ್ವ ಚೆಸ್ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನ ಹನ್ನೆರಡನೇ ಪಂದ್ಯದಲ್ಲಿ, ಗುಕೇಶ್ ಮೂವತ್ತಮೂರು ನಡೆಗಳ ಬಳಿಕ ಸಿಂದಾರೋವ್ ಎದುರು ಸೋತರು.",
+          "caption": "In Game 12 of the World Chess Championship, Gukesh lost to Sindarov after 33 moves.",
+          "visual": {
+            "scene": "sport",
+            "sport": "chess",
+            "score": "SINDAROV WINS",
+            "kick": "GAME 12 TO SINDAROV"
+          }
+        },
+        {
+          "say": "ಈಗ ಸಿಂದಾರೋವ್ ಏಳಕ್ಕೆ ಐದು ಅಂಕಗಳಿಂದ ಮುಂದಿದ್ದು, ಪ್ರಶಸ್ತಿ ಗೆಲ್ಲಲು ಅವರಿಗೆ ಒಂದು ಡ್ರಾ ಸಾಕು.",
+          "caption": "Sindarov now leads 7–5, and one draw is enough for him to win the title.",
+          "visual": {
+            "scene": "stat",
+            "text": "7–5",
+            "label": "Sindarov leads · 7.5 wins the title",
+            "icon": "globe",
+            "kick": "ONE DRAW FROM THE CROWN"
+          }
+        },
+        {
+          "say": "ಹದಿಮೂರನೇ ಪಂದ್ಯ ಗುರುವಾರ ಸಂಜೆ ಏಳೂವರೆ ಗಂಟೆಗೆ ನಿಗದಿಯಾಗಿದ್ದು, ಗುಕೇಶ್ ಉಳಿದ ಎರಡೂ ಪಂದ್ಯಗಳನ್ನು ಗೆಲ್ಲಲೇಬೇಕು.",
+          "caption": "Game 13 is scheduled for Thursday at 7:30 PM India time, and Gukesh must win both remaining games.",
+          "visual": {
+            "scene": "calendar",
+            "month": "DEC",
+            "day": 10,
+            "event": "GAME 13 · 7:30 PM IST",
+            "decor": "none",
+            "kick": "GUKESH MUST WIN BOTH"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "NationPress, 8 Dec 2026",
+          "url": "https://www.nationpress.com/sports/gukesh-falters-sindarov-a-draw-from-crown"
+        },
+        {
+          "name": "Chess Enrich, Game 12",
+          "url": "https://chessenrich.com/world-championship/game-12"
+        }
+      ]
+    },
+    {
+      "category": "national",
+      "headline": "Maharashtra 6th state to ratify women's quota bill",
+      "narration": [
+        {
+          "say": "ಮಹಿಳಾ ಮೀಸಲಾತಿ ಸಂವಿಧಾನ ತಿದ್ದುಪಡಿ ಮಸೂದೆಗೆ ಮಂಗಳವಾರ ಅನುಮೋದನೆ ನೀಡುವ ಮೂಲಕ, ಮಹಾರಾಷ್ಟ್ರ ಆರನೇ ರಾಜ್ಯವಾಯಿತು.",
+          "caption": "By ratifying the women's quota Constitution amendment bill on Tuesday, Maharashtra became the sixth state.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "mh",
+            "label": "Maharashtra",
+            "sublabel": "6th state to ratify",
+            "kick": "WOMEN'S QUOTA: 6 STATES"
+          }
+        },
+        {
+          "say": "ಕನಿಷ್ಠ ಹದಿನಾಲ್ಕು ರಾಜ್ಯಗಳ ಅನುಮೋದನೆ ಬೇಕಿದ್ದು, ಛತ್ತೀಸ್‌ಗಢ, ರಾಜಸ್ಥಾನ ಮತ್ತು ಮೇಘಾಲಯ ಇಂದು ಕೈಗೆತ್ತಿಕೊಳ್ಳುವ ನಿರೀಕ್ಷೆಯಿದೆ.",
+          "caption": "At least 14 states must ratify it, and Chhattisgarh, Rajasthan and Meghalaya are expected to take it up today.",
+          "visual": {
+            "scene": "stat",
+            "value": 6,
+            "suffix": " of 14",
+            "label": "States ratified · at least 14 needed",
+            "icon": "people",
+            "kick": "3 MORE STATES TODAY"
+          }
+        },
+        {
+          "say": "ಮಹಾರಾಷ್ಟ್ರದಲ್ಲಿ ಕಾಂಗ್ರೆಸ್ ಮತ್ತು ಶಿವಸೇನೆ ಉದ್ಧವ್ ಬಣ ಪುನರ್ವಿಂಗಡಣೆ ಜೋಡಣೆಯನ್ನು ವಿರೋಧಿಸಿದರೆ, ಮೋದಿ ಇದ್ದರೆ ಸಾಧ್ಯ ಎಂದು ಫಡ್ನವೀಸ್ ಹೇಳಿದರು.",
+          "caption": "In Maharashtra, Congress and Shiv Sena (UBT) opposed the delimitation link, while Fadnavis said Modi made it possible.",
+          "visual": {
+            "scene": "debate",
+            "left": "CONGRESS · UBT",
+            "left_quote": "No to the delimitation link",
+            "right": "CM FADNAVIS",
+            "right_quote": "Modi made it possible",
+            "kick": "TWO VIEWS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "India TV, 8 Dec 2026",
+          "url": "https://www.indiatvnews.com/maharashtra/maharashtra-assembly-ratifies-delimitation-linked-women-s-reservation-bill-becomes-sixth-state-to-back-it-2026-12-08-1061373"
+        },
+        {
+          "name": "Onmanorama (PTI), 8 Dec 2026",
+          "url": "https://www.onmanorama.com/news/india/2026/12/08/5-states-bihar-andhra-ratify-delimitation-linked-women-quota-amendment.html"
+        },
+        {
+          "name": "National Herald, 7 Dec 2026",
+          "url": "https://www.nationalheraldindia.com/politics/five-nda-states-ratify-womens-reservation-delimitation-bill"
+        },
+        {
+          "name": "The Hitavada (PTI), 8 Dec 2026",
+          "url": "https://www.thehitavada.com/Encyc/2026/12/8/5-states-ratify-132nd-constitutional-amendment-resolution-moved-in-maharashtra-to-ratify-delimitation-linked-w.html"
+        }
+      ]
+    },
+    {
+      "category": "bengaluru",
+      "headline": "Bengaluru bill: owners must raze unsafe buildings",
+      "narration": [
+        {
+          "say": "ಸಚಿವ ಕೃಷ್ಣ ಬೈರೇಗೌಡ ಮಂಡಿಸಿದ ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಆಡಳಿತ ತಿದ್ದುಪಡಿ ಮಸೂದೆಯನ್ನು, ವಿಧಾನಸಭೆ ಮಂಗಳವಾರ ಸರ್ವಾನುಮತದಿಂದ ಅಂಗೀಕರಿಸಿತು.",
+          "caption": "Moved by Minister Krishna Byre Gowda, the Greater Bengaluru Governance Amendment Bill was passed unanimously by the Assembly on Tuesday.",
+          "visuals": [
+            {
+              "scene": "speaker",
+              "who": "Byre Gowda",
+              "quote": "This fixes errors in the 2025 Act",
+              "kick": "BENGALURU BILL PASSED"
+            },
+            {
+              "scene": "city",
+              "kick": "PASSED UNANIMOUSLY"
+            }
+          ]
+        },
+        {
+          "say": "ಇದರಂತೆ, ಅಸುರಕ್ಷಿತ ಕಟ್ಟಡಗಳನ್ನು ಮಾಲೀಕರೇ ತಮ್ಮ ಖರ್ಚಿನಲ್ಲಿ ಕೆಡವುವಂತೆ ಆಯುಕ್ತರು ಆದೇಶಿಸಬಹುದು.",
+          "caption": "Under it, commissioners can order owners to demolish unsafe buildings at their own cost.",
+          "visual": {
+            "scene": "stat",
+            "text": "UNSAFE",
+            "label": "Owner demolishes at own cost",
+            "icon": "home",
+            "kick": "UNSAFE BUILDINGS: OWNER PAYS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Bengaluru Live, 8 Dec 2026",
+          "url": "https://thebengalurulive.com/greater-bengaluru-governance-amendment-bill-passed-unanimously-in-assembly-commissioners-can-order-owners-to-demolish-unsafe-buildings/"
+        },
+        {
+          "name": "Deccan Chronicle, 8 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/karnataka/greater-bengaluru-governance-amendment-bill-passed-in-assembly-2012123"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 9 Dec 2026 | AMCA Team Picked, Sindarov Leads 7-5 #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. Defence: a consortium led by Bharat Forge, with BEML and Data Patterns, has been selected to build prototypes of India's fifth-generation stealth fighter, the AMCA, defence sources said on December 8. It beat bids from Tata Advanced Systems and an L&T-led team. The ₹15,000 crore project is for five prototypes; the aircraft is designed by the Bengaluru-based Aeronautical Development Agency (ADA). BEML CMD Shantanu Roy confirmed the selection.\n2. Karnataka: after the Assembly, the Legislative Council in Belagavi passed the Karnataka Artificial Intelligence University Bill, 2026 by voice vote on December 8. The bill was moved by IT-BT Minister Priyank Kharge; the state's initial investment is about ₹200 crore. BJP members sought more time for discussion.\n3. Chess: Javokhir Sindarov, playing Black, beat D Gukesh in 33 moves in Game 12 of the World Chess Championship in Geneva on December 8 and now leads 7-5. The first player to 7.5 points wins, so one draw would give Sindarov the title. Game 13 is scheduled for Thursday, December 10, at 7:30 PM IST.\n4. Women's quota: Maharashtra became the sixth state to ratify the Constitution (132nd Amendment) Bill, 2026 on December 8, after Bihar, Assam, Andhra Pradesh, Madhya Pradesh and Manipur. At least 14 of India's 28 states must ratify it; Chhattisgarh, Rajasthan and Meghalaya are lined up for December 9. In Maharashtra, Congress and Shiv Sena (UBT) opposed the delimitation link, while CM Devendra Fadnavis said \"Modi hai toh mumkin hai\".\n5. Bengaluru: the Karnataka Assembly unanimously passed the Greater Bengaluru Governance (Amendment) Bill on December 8, moved by Minister Krishna Byre Gowda. Commissioners can now order owners to demolish unsafe buildings at their own expense, and draft model building bylaws must be published at least a month in advance.",
+    "tags": [
+      "AMCA",
+      "Bharat Forge",
+      "BEML",
+      "Fifth generation fighter",
+      "Karnataka AI University",
+      "Priyank Kharge",
+      "Gukesh",
+      "Sindarov",
+      "World Chess Championship",
+      "Women's reservation bill",
+      "Greater Bengaluru",
+      "Krishna Byre Gowda"
+    ]
+  }
+}
