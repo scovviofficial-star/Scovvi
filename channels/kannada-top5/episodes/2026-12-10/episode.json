@@ -1,0 +1,294 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-10",
+  "date_label": "THU · 10 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "sports",
+      "headline": "Lakshya Sen stuns world No. 1 Kunlavut in Hangzhou",
+      "narration": [
+        {
+          "say": "ಚೀನಾದ ಹ್ಯಾಂಗ್‌ಝೌನಲ್ಲಿ ಬಿಡಬ್ಲ್ಯೂಎಫ್ ವರ್ಲ್ಡ್ ಟೂರ್ ಫೈನಲ್ಸ್‌ನಲ್ಲಿ, ಲಕ್ಷ್ಯ ಸೇನ್ ವಿಶ್ವದ ನಂಬರ್ ಒನ್ ಆಟಗಾರ ಕುನ್ಲಾವುತ್ ವಿಟಿಡ್‌ಸರ್ನ್ ಅವರನ್ನು ಸೋಲಿಸಿದರು.",
+          "caption": "At the BWF World Tour Finals in Hangzhou, China, Lakshya Sen beat world No. 1 Kunlavut Vitidsarn.",
+          "visual": {
+            "scene": "sport",
+            "sport": "badminton",
+            "score": "SEN BEATS NO. 1",
+            "kick": "SEN STUNS WORLD NO. 1"
+          }
+        },
+        {
+          "say": "ಮೂವತ್ತೈದು ನಿಮಿಷಗಳ ಪಂದ್ಯವನ್ನು ಅವರು ಇಪ್ಪತ್ತೊಂದಕ್ಕೆ ಹತ್ತು, ಇಪ್ಪತ್ತೊಂದಕ್ಕೆ ಹನ್ನೆರಡು ಅಂಕಗಳಿಂದ ನೇರ ಗೇಮ್‌ಗಳಲ್ಲಿ ಗೆದ್ದರು.",
+          "caption": "He won the 35-minute match 21-10, 21-12 in straight games.",
+          "visual": {
+            "scene": "trophy",
+            "big": "2–0",
+            "label": "21-10, 21-12 in 35 minutes",
+            "stars": 3,
+            "kick": "STRAIGHT GAMES WIN"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald (PTI), 9 Dec 2026",
+          "url": "https://www.deccanherald.com/sports/badminton/badminton-world-tour-finals-lakshya-sen-shocks-world-no-1-kunlavut-sindhu-loses-opener-4247854"
+        },
+        {
+          "name": "ETV Bharat (PTI), 9 Dec 2026",
+          "url": "https://www.etvbharat.com/en/sports/bwf-world-tour-finals-lakshya-sen-defeat-world-no-1-kunlavut-sindhu-loses-her-opening-fixture-enn26120904511"
+        },
+        {
+          "name": "India TV, 9 Dec 2026",
+          "url": "https://www.indiatvnews.com/sports/other/lakshya-sen-stuns-world-no-1-kunlavut-vitidsarn-in-bwf-world-tour-finals-pv-sindhu-begins-with-defeat-2026-12-09-1061441"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Karnataka textile policy targets 5 lakh jobs",
+      "narration": [
+        {
+          "say": "ಬೆಳಗಾವಿಯಲ್ಲಿ ಮುಖ್ಯಮಂತ್ರಿ ಡಿ ಕೆ ಶಿವಕುಮಾರ್, ಬುಧವಾರ ಹೊಸ ಜವಳಿ ಮತ್ತು ಉಡುಪು ನೀತಿಯನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದರು.",
+          "caption": "In Belagavi, CM D K Shivakumar on Wednesday launched the new Textile and Apparel Policy.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Shivakumar",
+            "quote": "Committed to helping weavers and the textile industry",
+            "kick": "NEW TEXTILE POLICY"
+          }
+        },
+        {
+          "say": "ನಾಲ್ಕು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚದ ಈ ನೀತಿ, ಮುಂದಿನ ಐದು ವರ್ಷಗಳಲ್ಲಿ ಐದು ಲಕ್ಷ ಉದ್ಯೋಗಗಳ ಗುರಿ ಹೊಂದಿದೆ.",
+          "caption": "This ₹4,000 crore policy aims for 5 lakh jobs over the next five years.",
+          "visuals": [
+            {
+              "scene": "money",
+              "amount": 4000,
+              "prefix": "₹",
+              "suffix": " cr",
+              "label": "Textile Policy 2026-31",
+              "backdrop": "city",
+              "kick": "₹4,000 CR POLICY"
+            },
+            {
+              "scene": "factory",
+              "value": 5,
+              "suffix": " lakh",
+              "label": "Jobs target in 5 years",
+              "kick": "5 LAKH JOBS"
+            }
+          ]
+        },
+        {
+          "say": "ಬೆಂಗಳೂರಿನ ಹೊರಗಿನ ಉದ್ಯಮಗಳು ಸೃಷ್ಟಿಸುವ ಪ್ರತಿ ಉದ್ಯೋಗಕ್ಕೆ, ಎರಡು ಸಾವಿರದ ಐದು ನೂರು ರೂಪಾಯಿ ಪ್ರೋತ್ಸಾಹಧನ ಸಿಗಲಿದೆ.",
+          "caption": "For every job created by industries outside Bengaluru, there will be a ₹2,500 incentive.",
+          "visual": {
+            "scene": "stat",
+            "value": 2500,
+            "prefix": "₹",
+            "label": "Incentive per job outside Bengaluru",
+            "icon": "people",
+            "kick": "BEYOND BENGALURU BONUS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Bengaluru Live, 9 Dec 2026",
+          "url": "https://thebengalurulive.com/karnataka-textile-and-apparel-policy-2026-31-launched-cm-dk-shivakumar-targets-5-lakh-jobs-rs-2500-incentive-per-job-created-beyond-bengaluru/"
+        },
+        {
+          "name": "Dynamite News, 9 Dec 2026",
+          "url": "https://www.dynamitenews.com/national/karnataka-govt-targets-5-lakh-textile-jobs-in-five-years-announces-rs-4000-crore-policy"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Cabinet clears ₹8,872 crore Sagarmala 2.0 for ports",
+      "narration": [
+        {
+          "say": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅಧ್ಯಕ್ಷತೆಯ ಕೇಂದ್ರ ಸಚಿವ ಸಂಪುಟ, ಬುಧವಾರ ಸಾಗರಮಾಲಾ ಎರಡು ಪಾಯಿಂಟ್ ಓ ಯೋಜನೆಗೆ ಅನುಮೋದನೆ ನೀಡಿತು.",
+          "caption": "The Union Cabinet chaired by PM Narendra Modi on Wednesday approved the Sagarmala 2.0 scheme.",
+          "visual": {
+            "scene": "warship",
+            "big": "2.0",
+            "label": "Sagarmala · ports and coast",
+            "kick": "SAGARMALA 2.0 CLEARED"
+          }
+        },
+        {
+          "say": "ಎಂಟು ಸಾವಿರದ ಎಂಟು ನೂರ ಎಪ್ಪತ್ತೆರಡು ಕೋಟಿ ರೂಪಾಯಿಯ ಈ ಯೋಜನೆ, ಬಂದರು ಮತ್ತು ಕರಾವಳಿ ಅಭಿವೃದ್ಧಿಗಾಗಿ ಹತ್ತು ವರ್ಷಗಳದ್ದು.",
+          "caption": "The ₹8,872 crore scheme for ports and coastal development runs for 10 years.",
+          "visual": {
+            "scene": "money",
+            "amount": 8872,
+            "prefix": "₹",
+            "suffix": " cr",
+            "label": "10 years · 2026-27 to 2035-36",
+            "backdrop": "city",
+            "kick": "₹8,872 CR FOR PORTS"
+          }
+        },
+        {
+          "say": "ವರ್ಷಕ್ಕೆ ನೂರ ಅರವತ್ತು ದಶಲಕ್ಷ ಟನ್ ಬಂದರು ಸಾಮರ್ಥ್ಯ ಸೇರಿಸುವ ಗುರಿ ಇದೆ.",
+          "caption": "The target is to add 160 million tonnes a year of port capacity.",
+          "visual": {
+            "scene": "stat",
+            "value": 160,
+            "suffix": " MTPA",
+            "label": "Port capacity to be added per year",
+            "icon": "globe",
+            "kick": "+160 MTPA PORT CAPACITY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daily Excelsior, 9 Dec 2026",
+          "url": "https://www.dailyexcelsior.com/cabinet-approves-sagarmala-2-0-scheme-with-rs-8872-cr-outlay-for-10-years"
+        },
+        {
+          "name": "Asianet Newsable (ANI), 9 Dec 2026",
+          "url": "https://newsable.asianetnews.com/business/union-cabinet-approves-sagarmala-2-0-scheme-with-rs-8872-crore-outlay-articleshow-n6drwlb"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Karnataka tables bill to repeal anti-conversion law",
+      "narration": [
+        {
+          "say": "ಬೆಳಗಾವಿ ಅಧಿವೇಶನದಲ್ಲಿ, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆರಡರ ಮತಾಂತರ ನಿಷೇಧ ಕಾಯ್ದೆಯನ್ನು ರದ್ದುಪಡಿಸುವ ಮಸೂದೆಯನ್ನು ರಾಜ್ಯ ಸರ್ಕಾರ ಬುಧವಾರ ಮಂಡಿಸಿತು.",
+          "caption": "At the Belagavi session, the state government on Wednesday tabled a bill to repeal the 2022 anti-conversion law.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Belagavi",
+            "sublabel": "Repeal Bill tabled",
+            "kick": "ANTI-CONVERSION LAW REPEAL"
+          }
+        },
+        {
+          "say": "ಈ ಕಾಯ್ದೆ ಮನಸ್ಸಾಕ್ಷಿಯ ಸ್ವಾತಂತ್ರ್ಯವನ್ನು ದುರ್ಬಲಗೊಳಿಸುತ್ತದೆ ಎಂದು ಸರ್ಕಾರ ಹೇಳಿದರೆ, ಬಿಜೆಪಿ ಮತ್ತು ವಿಎಚ್‌ಪಿ ರದ್ದತಿಯನ್ನು ವಿರೋಧಿಸಿವೆ.",
+          "caption": "The government says the Act weakens freedom of conscience, while the BJP and VHP oppose the repeal.",
+          "visual": {
+            "scene": "debate",
+            "left": "STATE GOVT",
+            "left_quote": "Act weakens freedom of conscience",
+            "right": "BJP · VHP",
+            "right_quote": "We oppose the repeal",
+            "kick": "TWO VIEWS"
+          }
+        },
+        {
+          "say": "ಮಸೂದೆಯ ಮೇಲಿನ ಚರ್ಚೆ ಇಂದು, ಗುರುವಾರ ನಿಗದಿಯಾಗಿದೆ.",
+          "caption": "Debate on the bill is scheduled for today, Thursday.",
+          "visual": {
+            "scene": "calendar",
+            "month": "DEC",
+            "day": 10,
+            "event": "BILL DEBATE",
+            "decor": "none",
+            "kick": "DEBATE TODAY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle (PTI), 9 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-assembly-tables-bill-to-repeal-bjp-era-anti-conversion-law-2012279"
+        },
+        {
+          "name": "The Hawk (IANS), 9 Dec 2026",
+          "url": "https://www.thehawk.in/news/states-and-uts/karnataka/ktaka-govt-tables-bill-to-repeal-anti-conversion-law-amid-stiff-bjp-opposition-discussion-tomorrow"
+        }
+      ]
+    },
+    {
+      "category": "national",
+      "headline": "Copra MSP raised by up to ₹417 a quintal for 2027",
+      "narration": [
+        {
+          "say": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರ ಋತುವಿಗೆ ಕೊಬ್ಬರಿಯ ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆಯನ್ನು, ಕೇಂದ್ರ ಸಂಪುಟ ಬುಧವಾರ ಹೆಚ್ಚಿಸಿತು.",
+          "caption": "For the 2027 season, the minimum support price for copra was raised by the Union Cabinet on Wednesday.",
+          "visual": {
+            "scene": "farm",
+            "mood": "harvest",
+            "kick": "COPRA MSP RAISED"
+          }
+        },
+        {
+          "say": "ಮಿಲ್ಲಿಂಗ್ ಕೊಬ್ಬರಿಗೆ ಕ್ವಿಂಟಾಲ್‌ಗೆ ಹನ್ನೆರಡು ಸಾವಿರದ ನಾಲ್ಕು ನೂರ ಇಪ್ಪತ್ತೆಂಟು ರೂಪಾಯಿ, ಅಂದರೆ ನಾಲ್ಕು ನೂರ ಒಂದು ರೂಪಾಯಿ ಏರಿಕೆ.",
+          "caption": "Milling copra gets ₹12,428 per quintal, a rise of ₹401.",
+          "visual": {
+            "scene": "stat",
+            "value": 12428,
+            "prefix": "₹",
+            "label": "Milling copra per quintal · up ₹401",
+            "icon": "up",
+            "kick": "MILLING COPRA: ₹12,428"
+          }
+        },
+        {
+          "say": "ಉಂಡೆ ಕೊಬ್ಬರಿಗೆ ಹನ್ನೆರಡು ಸಾವಿರದ ಒಂಬೈನೂರ ಹದಿನೇಳು ರೂಪಾಯಿ ನಿಗದಿಯಾಗಿದೆ.",
+          "caption": "Ball copra is set at ₹12,917.",
+          "visual": {
+            "scene": "money",
+            "amount": 12917,
+            "prefix": "₹",
+            "suffix": "",
+            "label": "Ball copra per quintal · up ₹417",
+            "backdrop": "village",
+            "kick": "BALL COPRA: ₹12,917"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Free Press Journal (IANS), 9 Dec 2026",
+          "url": "https://www.freepressjournal.in/business/cabinet-raises-copra-msp-by-over-400-per-quintal-for-2027-season-milling-at-12428-ball-at-12917"
+        },
+        {
+          "name": "ETV Bharat, 9 Dec 2026",
+          "url": "https://www.etvbharat.com/en/bharat/cabinet-okays-msp-for-copra-gumani-malda-rail-lines-schemes-under-mdoner-and-heritage-ppp-enn26120905792"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 10 Dec 2026 | Lakshya Stuns No. 1, Textile Policy #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. Badminton: Lakshya Sen beat world No. 1 Kunlavut Vitidsarn 21-10, 21-12 in 35 minutes at the BWF World Tour Finals in Hangzhou, China, on December 9. He next faces world No. 3 Anders Antonsen of Denmark. PV Sindhu lost her opener to China's Chen Yu Fei 19-21, 18-21.\n2. Karnataka: CM D K Shivakumar launched the Karnataka Textile and Apparel Policy 2026-31 at Suvarna Vidhana Soudha in Belagavi on December 9. The ₹4,000 crore policy targets five lakh jobs over five years, and the state will give ₹2,500 for every job created by industries set up outside Bengaluru. 95 MoUs worth ₹6,300 crore, for about 21,000 jobs, were signed.\n3. Ports: the Union Cabinet chaired by PM Narendra Modi approved Sagarmala 2.0 on December 9, with an outlay of ₹8,872.85 crore from 2026-27 to 2035-36. It covers port-led development, island development, coastal communities and coastal shipping, port modernisation and port connectivity, including about 160 MTPA of new port capacity and 18 island projects in Andaman & Nicobar and Lakshadweep.\n4. Karnataka: the state government tabled the Karnataka Protection of Right to Freedom of Religion (Repeal) Bill, 2026 in the Assembly in Belagavi on December 9, to repeal the 2022 anti-conversion law. The government says the Act weakens the constitutional guarantee of freedom of conscience; the BJP and VHP oppose the repeal. Debate is scheduled for Thursday, December 10.\n5. Farmers: the Union Cabinet raised the MSP for copra for the 2027 season to ₹12,428 per quintal for milling copra (up ₹401) and ₹12,917 per quintal for ball copra (up ₹417). NAFED and NCCF will continue to procure copra under the Price Support Scheme.",
+    "tags": [
+      "Lakshya Sen",
+      "BWF World Tour Finals",
+      "Kunlavut Vitidsarn",
+      "Karnataka textile policy",
+      "D K Shivakumar",
+      "Belagavi",
+      "Sagarmala 2.0",
+      "Indian ports",
+      "Anti-conversion law",
+      "Copra MSP",
+      "Coconut farmers",
+      "Union Cabinet"
+    ]
+  }
+}
