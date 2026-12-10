@@ -1,0 +1,295 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-10",
+  "date_label": "THU · 10 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "telangana",
+      "headline": "Telangana Summit ends with ₹9.70 lakh crore in commitments",
+      "narration": [
+        {
+          "say": "భారత్ ఫ్యూచర్ సిటీలో జరిగిన ఇన్వెస్ట్ తెలంగాణ గ్లోబల్ సమ్మిట్, బుధవారం ముగిసింది, మొత్తం తొమ్మిది లక్షల డెబ్బై వేల కోట్ల రూపాయల పెట్టుబడి హామీలు వచ్చాయి.",
+          "caption": "The Invest Telangana Global Summit at Bharat Future City ended on Wednesday, with investment commitments worth ₹9.70 lakh crore in all.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "tg",
+              "label": "Bharat Future City",
+              "sublabel": "Invest Telangana Summit · Final day",
+              "kick": "TELANGANA SUMMIT ENDS"
+            },
+            {
+              "scene": "money",
+              "amount": 9.7,
+              "suffix": " lakh cr",
+              "label": "commitments & launches · 3 days",
+              "backdrop": "city",
+              "kick": "₹9.70 LAKH CRORE"
+            }
+          ]
+        },
+        {
+          "say": "శ్రీకారం పేరుతో, ఒక లక్ష నలభై వేల కోట్ల రూపాయల విలువైన ఇరవై మూడు ప్రాజెక్టులు కూడా ప్రారంభమయ్యాయి, వీటితో నలభై తొమ్మిది వేలకు పైగా ఉద్యోగాలు వస్తాయని అంచనా.",
+          "caption": "Under 'Sreekaram', 23 projects worth ₹1.40 lakh crore were also launched, expected to create over 49,000 jobs.",
+          "visual": {
+            "scene": "factory",
+            "value": 1.4,
+            "prefix": "₹",
+            "suffix": " lakh cr",
+            "label": "23 projects · 49,000+ jobs",
+            "kick": "SREEKARAM: 23 PROJECTS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "NewsMeter, 9 Dec 2026",
+          "url": "https://newsmeter.in/top-stories/rs-970-lakh-crore-in-3-days-telangana-wraps-up-global-summit-with-304-investment-agreements-780967"
+        },
+        {
+          "name": "Nation Press, 9 Dec 2026",
+          "url": "https://www.nationpress.com/national/telangana-bags-indian-rupee970-lakh-crore-at-summit"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Naidu: all AP land disputes to be resolved by July 2027",
+      "narration": [
+        {
+          "say": "అనంతపురం జిల్లా పామిడిలో, ముఖ్యమంత్రి చంద్రబాబు నాయుడు, తొమ్మిది వేల ఆరు వందల డెబ్బై ఆరు మంది రైతులకు కొత్త పట్టాదారు పాస్ పుస్తకాలు అందించారు.",
+          "caption": "In Pamidi, Anantapur district, CM Chandrababu Naidu gave new pattadar passbooks to 9,676 farmers.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Pamidi, Anantapur",
+              "sublabel": "Mee Bhoomi–Mee Hakku · 9 Dec",
+              "kick": "NEW PASSBOOKS FOR FARMERS"
+            },
+            {
+              "scene": "stat",
+              "value": 9676,
+              "label": "farmers get new pattadar passbooks",
+              "icon": "people",
+              "kick": "9,676 FARMERS"
+            }
+          ]
+        },
+        {
+          "say": "రాష్ట్రంలోని భూ వివాదాలన్నింటినీ, రెండు వేల ఇరవై ఏడు జూలై నాటికి పరిష్కరిస్తామని ఆయన చెప్పారు.",
+          "caption": "All land disputes in the state will be resolved by July 2027, he said.",
+          "visual": {
+            "scene": "speaker",
+            "who": "CM Naidu",
+            "quote": "All land disputes in the state resolved by July 2027",
+            "kick": "DEADLINE: JULY 2027"
+          }
+        },
+        {
+          "say": "అనంతపురం, శ్రీ సత్యసాయి జిల్లాల్లో, మూడు వేల రెండు వందల కోట్ల రూపాయలకు పైగా విలువైన ప్రాజెక్టులను కూడా ఆయన ప్రారంభించారు.",
+          "caption": "In Anantapur and Sri Sathya Sai districts, he also launched projects worth over ₹3,200 crore.",
+          "visual": {
+            "scene": "factory",
+            "value": 3200,
+            "prefix": "₹",
+            "suffix": " cr+",
+            "label": "2,020 jobs expected",
+            "kick": "₹3,200 CRORE+ PROJECTS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Hans India, 10 Dec 2026",
+          "url": "https://www.thehansindia.com/news/cities/anantapur/cm-naidu-sets-july-2027-deadline-to-settle-all-land-disputes-1149960"
+        },
+        {
+          "name": "Nation Press, 9 Dec 2026",
+          "url": "https://www.nationpress.com/national/naidu-vows-end-to-ap-land-disputes-by-july-2027"
+        },
+        {
+          "name": "Deccan Chronicle, 9 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/anantapur-to-emerge-as-top-district-in-next-10-years-cm-naidu-2012368"
+        }
+      ]
+    },
+    {
+      "category": "national",
+      "headline": "Cabinet clears Sagarmala 2.0 with ₹8,872 crore for ports",
+      "narration": [
+        {
+          "say": "ఓడరేవుల అభివృద్ధి కోసం, ఎనిమిది వేల ఎనిమిది వందల డెబ్బై రెండు కోట్ల రూపాయలతో, సాగరమాల రెండో దశ పథకానికి కేంద్ర మంత్రివర్గం బుధవారం ఆమోదం తెలిపింది.",
+          "caption": "For port development, with ₹8,872 crore, the Union Cabinet on Wednesday approved the Sagarmala 2.0 scheme.",
+          "visual": {
+            "scene": "money",
+            "amount": 8872,
+            "suffix": " cr",
+            "label": "Sagarmala 2.0 · ports · 10 years",
+            "backdrop": "city",
+            "kick": "SAGARMALA 2.0 APPROVED"
+          }
+        },
+        {
+          "say": "పదేళ్ల ఈ పథకంతో, ఏటా సుమారు నూట అరవై మిలియన్ టన్నుల ఓడరేవు సామర్థ్యం పెంచాలన్నది లక్ష్యం.",
+          "caption": "Over ten years, this scheme aims to add about 160 million tonnes a year of port capacity.",
+          "visual": {
+            "scene": "stat",
+            "value": 160,
+            "suffix": " MTPA",
+            "label": "Port capacity to be added",
+            "icon": "globe",
+            "kick": "~160 MTPA MORE CAPACITY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ETV Bharat, 9 Dec 2026",
+          "url": "https://www.etvbharat.com/en/bharat/union-cabinet-decisions-december-9-press-briefing-by-piyush-goyal-enn26120904446"
+        },
+        {
+          "name": "Daily Excelsior, 10 Dec 2026",
+          "url": "https://www.dailyexcelsior.com/cabinet-approves-sagarmala-2-0-scheme-with-rs-8872-cr-outlay-for-10-years"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Lakshya Sen stuns world No. 1 Kunlavut at World Tour Finals",
+      "narration": [
+        {
+          "say": "చైనాలోని హాంగ్జౌలో జరుగుతున్న బీడబ్ల్యూఎఫ్ వరల్డ్ టూర్ ఫైనల్స్ లో, లక్ష్యసేన్, ప్రపంచ నంబర్ వన్ కున్లావుట్ వితిద్సర్న్ ను ఓడించాడు.",
+          "caption": "At the BWF World Tour Finals in Hangzhou, China, Lakshya Sen beat world No. 1 Kunlavut Vitidsarn.",
+          "visual": {
+            "scene": "sport",
+            "sport": "badminton",
+            "score": "LAKSHYA BEATS NO. 1",
+            "kick": "LAKSHYA STUNS WORLD NO. 1"
+          }
+        },
+        {
+          "say": "కేవలం ముప్పై ఐదు నిమిషాల్లో, ఇరవై ఒకటి పది, ఇరవై ఒకటి పన్నెండు తేడాతో, వరుస గేముల్లో గెలిచాడు.",
+          "caption": "In just 35 minutes, by 21–10, 21–12, he won in straight games.",
+          "visual": {
+            "scene": "stat",
+            "text": "21–10 · 21–12",
+            "label": "Straight games in 35 minutes",
+            "icon": "up",
+            "kick": "WON IN 35 MINUTES"
+          }
+        },
+        {
+          "say": "హైదరాబాద్ కు చెందిన పీవీ సింధు మాత్రం, చెన్ యుఫెయ్ చేతిలో ఓడిపోయింది, గురువారం ఆమె అకానె యమగూచితో ఆడనుంది.",
+          "caption": "Hyderabad's PV Sindhu, however, lost to Chen Yu Fei; on Thursday she plays Akane Yamaguchi.",
+          "visuals": [
+            {
+              "scene": "sport",
+              "sport": "badminton",
+              "score": "SINDHU 19–21, 18–21",
+              "kick": "SINDHU LOSES OPENER"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "10",
+              "event": "Sindhu vs Akane Yamaguchi",
+              "decor": "none",
+              "kick": "NEXT: YAMAGUCHI"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ETV Bharat (PTI), 9 Dec 2026",
+          "url": "https://www.etvbharat.com/en/sports/bwf-world-tour-finals-lakshya-sen-defeat-world-no-1-kunlavut-sindhu-loses-her-opening-fixture-enn26120904511"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex ends 105 points higher at 84,512; IT stocks gain",
+      "narration": [
+        {
+          "say": "బుధవారం స్టాక్ మార్కెట్లు స్వల్ప లాభాలతో ముగిశాయి, సెన్సెక్స్ నూట ఐదు పాయింట్లు పెరిగి, ఎనభై నాలుగు వేల ఐదు వందల పన్నెండు వద్ద ముగిసింది.",
+          "caption": "On Wednesday, stock markets closed with small gains; the Sensex rose 105 points to close at 84,512.",
+          "visual": {
+            "scene": "market",
+            "direction": "up",
+            "index": "SENSEX",
+            "value": "84,512",
+            "change": "+105 pts (0.13%)",
+            "kick": "SENSEX UP 105 POINTS"
+          }
+        },
+        {
+          "say": "నిఫ్టీ ఇరవై ఎనిమిది పాయింట్లు పెరిగి, ఇరవై ఐదు వేల తొమ్మిది వందల అరవై మూడు వద్ద నిలిచింది.",
+          "caption": "The Nifty rose 28 points to settle at 25,963.",
+          "visual": {
+            "scene": "stat",
+            "value": 25963,
+            "label": "Nifty 50 · up 28 points",
+            "icon": "up",
+            "kick": "NIFTY AT 25,963"
+          }
+        },
+        {
+          "say": "ఐటీ షేర్లు లాభపడగా, అమెరికా ఫెడ్ వడ్డీ రేట్ల నిర్ణయం ముందు మదుపరులు జాగ్రత్త పాటించారు.",
+          "caption": "IT stocks gained, while investors stayed cautious ahead of the US Fed's interest rate decision.",
+          "visual": {
+            "scene": "tech",
+            "kick": "IT STOCKS UP 1.4%"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "StockPil, 9 Dec 2026",
+          "url": "https://stockpil.com/sensex-nifty-close-december-9-2026"
+        },
+        {
+          "name": "HDFC Sky, 9 Dec 2026",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-9-2026-sensex-nifty-end-marginally-higher-ahead-of-fed-rate-decision"
+        },
+        {
+          "name": "Kotak Neo, 9 Dec 2026",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 10 Dec 2026 | ₹9.70 Lakh Cr for Telangana, Lakshya Stuns No. 1 #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. The three-day Invest Telangana Global Summit at Bharat Future City ended on Wednesday, 9 December, with investment commitments and project launches worth about Rs 9.70 lakh crore, according to the state government. Data centres accounted for Rs 4.30 lakh crore and power for Rs 2.40 lakh crore. Under the 'Sreekaram' initiative, 23 projects worth Rs 1.40 lakh crore were launched during the summit, expected to create over 49,000 jobs.\n2. At the Mee Bhoomi-Mee Hakku programme in Vankarajukalva village, Pamidi mandal, Anantapur district, Andhra Pradesh CM N. Chandrababu Naidu distributed new pattadar passbooks to 9,676 farmers and said all pending land disputes in the state will be resolved by July 2027. He also inaugurated and laid foundation stones for projects worth over Rs 3,200 crore in Anantapur and Sri Sathya Sai districts, expected to generate 2,020 jobs.\n3. The Union Cabinet on Wednesday approved Sagarmala 2.0 with a budgetary outlay of about Rs 8,872 crore for 10 years (FY 2026-27 to FY 2035-36), aiming to add about 160 MTPA of port capacity and benefit an estimated 35,000 to 50,000 fishermen.\n4. At the BWF World Tour Finals in Hangzhou, China, Lakshya Sen beat world No. 1 Kunlavut Vitidsarn 21-10, 21-12 in 35 minutes in his opening Group B match. PV Sindhu lost her Group A opener to Chen Yu Fei 19-21, 18-21 and is next scheduled to face Akane Yamaguchi on Thursday.\n5. The Sensex rose 105.51 points (0.13%) to close at 84,512.45 on Wednesday and the Nifty gained 28 points to 25,963.35, led by IT stocks (Nifty IT up about 1.4%), as investors stayed cautious ahead of the US Federal Reserve's interest rate decision.",
+    "tags": [
+      "Invest Telangana Global Summit",
+      "Telangana investments",
+      "Chandrababu Naidu",
+      "Mee Bhoomi Mee Hakku",
+      "Anantapur",
+      "Sagarmala 2.0",
+      "Union Cabinet decisions",
+      "Lakshya Sen",
+      "PV Sindhu",
+      "BWF World Tour Finals",
+      "Sensex Nifty today"
+    ]
+  }
+}
