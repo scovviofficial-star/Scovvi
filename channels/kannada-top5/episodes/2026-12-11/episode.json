@@ -1,0 +1,288 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-11",
+  "date_label": "FRI · 11 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "sports",
+      "headline": "Harmanpreet's maiden Test ton puts India 112 ahead",
+      "narration": [
+        {
+          "say": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ವಿರುದ್ಧದ ಏಕೈಕ ಮಹಿಳಾ ಟೆಸ್ಟ್ ಪಂದ್ಯದಲ್ಲಿ, ಹರ್ಮನ್‌ಪ್ರೀತ್ ಕೌರ್ ತಮ್ಮ ಮೊದಲ ಟೆಸ್ಟ್ ಶತಕ ಬಾರಿಸಿದರು.",
+          "caption": "In the one-off women's Test against South Africa, Harmanpreet Kaur hit her maiden Test century.",
+          "visual": {
+            "scene": "sport",
+            "sport": "cricket",
+            "score": "IND 388/6",
+            "kick": "HARMANPREET'S MAIDEN TON"
+          }
+        },
+        {
+          "say": "ಎರಡನೇ ದಿನದಾಟದ ಅಂತ್ಯಕ್ಕೆ, ಅವರು ನೂರ ತೊಂಬತ್ತು ಎಸೆತಗಳಲ್ಲಿ ನೂರ ಇಪ್ಪತ್ತೆರಡು ರನ್ ಗಳಿಸಿ ಔಟಾಗದೆ ಉಳಿದಿದ್ದಾರೆ.",
+          "caption": "At stumps on day two, she was unbeaten on 122 off 190 balls.",
+          "visual": {
+            "scene": "trophy",
+            "big": "122*",
+            "label": "Not out · off 190 balls",
+            "stars": 3,
+            "kick": "MAIDEN TEST CENTURY"
+          }
+        },
+        {
+          "say": "ಭಾರತ ಆರು ವಿಕೆಟ್‌ಗೆ ಮುನ್ನೂರ ಎಂಬತ್ತೆಂಟು ರನ್ ಗಳಿಸಿ, ನೂರ ಹನ್ನೆರಡು ರನ್‌ಗಳ ಮುನ್ನಡೆ ಪಡೆದಿದೆ.",
+          "caption": "India made 388 for 6, taking a 112-run lead.",
+          "visual": {
+            "scene": "stat",
+            "value": 112,
+            "prefix": "+",
+            "label": "Lead over South Africa's 276",
+            "icon": "up",
+            "bars": [
+              276,
+              388
+            ],
+            "kick": "112-RUN LEAD"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Millennium Post (PTI), 11 Dec 2026",
+          "url": "https://www.millenniumpost.in/sports/harmanpreet-kaur-scores-maiden-test-century-on-2nd-day-in-gqeberha-686538"
+        },
+        {
+          "name": "Cricket Times, 10 Dec 2026",
+          "url": "https://crickettimes.com/2026/12/india-takes-112-runs-lead-over-south-africa-after-harmanpreet-kaur-slams-maiden-test-century/"
+        },
+        {
+          "name": "CricTracker, 10 Dec 2026",
+          "url": "https://www.crictracker.com/cricket-news/harmanpreet-kaur-brings-up-maiden-test-hundred-at-37-years-and-277-days-3312/"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Karnataka Assembly passes anti-conversion law repeal",
+      "narration": [
+        {
+          "say": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆರಡರ ಮತಾಂತರ ನಿಷೇಧ ಕಾಯ್ದೆಯ ರದ್ದತಿ ಮಸೂದೆಯನ್ನು, ಬೆಳಗಾವಿಯಲ್ಲಿ ವಿಧಾನಸಭೆ ಗುರುವಾರ ಧ್ವನಿಮತದಿಂದ ಅಂಗೀಕರಿಸಿತು.",
+          "caption": "The bill to repeal the 2022 anti-conversion law was passed in Belagavi by the Assembly on Thursday by voice vote.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Belagavi",
+            "sublabel": "Repeal Bill passed",
+            "kick": "REPEAL BILL PASSED"
+          }
+        },
+        {
+          "say": "ಈ ಕಾಯ್ದೆ ಸಂವಿಧಾನದ ಇಪ್ಪತ್ತೈದನೇ ವಿಧಿಯ ಉಲ್ಲಂಘನೆ ಎಂದು ಸರ್ಕಾರ ಹೇಳಿದರೆ, ಬಿಜೆಪಿ ಸದನದ ಬಾವಿಗಿಳಿದು ಪ್ರತಿಭಟಿಸಿತು.",
+          "caption": "The government says the Act violates Article 25 of the Constitution, while the BJP protested in the well of the House.",
+          "visual": {
+            "scene": "debate",
+            "left": "STATE GOVT",
+            "left_quote": "2022 Act violates Article 25",
+            "right": "BJP",
+            "right_quote": "Protest against the repeal",
+            "kick": "TWO VIEWS"
+          }
+        },
+        {
+          "say": "ಮಸೂದೆಗೆ ಈಗ ವಿಧಾನ ಪರಿಷತ್ತಿನ ಅನುಮೋದನೆ ಮತ್ತು ರಾಜ್ಯಪಾಲರ ಒಪ್ಪಿಗೆ ಬೇಕಾಗಿದೆ.",
+          "caption": "The bill now needs the Legislative Council's approval and the Governor's assent.",
+          "visual": {
+            "scene": "stat",
+            "text": "COUNCIL",
+            "label": "Next: Council, then Governor",
+            "icon": "people",
+            "kick": "NEXT STEPS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald, 11 Dec 2026",
+          "url": "https://www.deccanherald.com/india/karnataka/karnataka-assembly-passes-bill-to-repeal-2022-anti-conversion-law-amid-noisy-protests-in-belagavi-4249992"
+        },
+        {
+          "name": "The News Minute, 10 Dec 2026",
+          "url": "https://www.thenewsminute.com/karnataka/karnataka-assembly-passes-bill-to-repeal-bjp-era-anti-conversion-law"
+        },
+        {
+          "name": "Deccan Chronicle (PTI), 10 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-assembly-repeals-anti-conversion-law-passes-govt-premises-bill-amid-uproar-2012658"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex sheds 673 points after US Fed rate hike",
+      "narration": [
+        {
+          "say": "ಅಮೆರಿಕದ ಫೆಡರಲ್ ರಿಸರ್ವ್ ಬಡ್ಡಿ ದರ ಏರಿಸಿದ ನಂತರ, ಗುರುವಾರ ಸೆನ್ಸೆಕ್ಸ್ ಆರು ನೂರ ಎಪ್ಪತ್ತಮೂರು ಅಂಕ ಕುಸಿಯಿತು.",
+          "caption": "After the US Federal Reserve raised interest rates, the Sensex fell 673 points on Thursday.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 25,
+              "suffix": " bps",
+              "label": "US Fed hike · now 4–4.25%",
+              "icon": "globe",
+              "kick": "US FED HIKES RATES"
+            },
+            {
+              "scene": "market",
+              "direction": "down",
+              "index": "Sensex",
+              "value": "83,839.77",
+              "change": "672.68 (0.80%)",
+              "kick": "SENSEX DOWN 673"
+            }
+          ]
+        },
+        {
+          "say": "ನಿಫ್ಟಿ ಇನ್ನೂರ ನಲವತ್ತನಾಲ್ಕು ಅಂಕ ಇಳಿಯಿತು, ಐಟಿ ಮತ್ತು ರಿಲಯನ್ಸ್ ಷೇರುಗಳು ಮಾರುಕಟ್ಟೆಯನ್ನು ಕೆಳಗೆಳೆದವು.",
+          "caption": "Nifty fell 244 points, as IT and Reliance shares dragged the market down.",
+          "visual": {
+            "scene": "stat",
+            "value": 244,
+            "prefix": "−",
+            "label": "Nifty points · closes 25,719",
+            "icon": "down",
+            "kick": "NIFTY DOWN 244"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky, 10 Dec 2026",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets"
+        },
+        {
+          "name": "Kotak Neo, 10 Dec 2026",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade/"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Karnataka promises elephant zones within a month",
+      "narration": [
+        {
+          "say": "ಮಾನವ ಆನೆ ಸಂಘರ್ಷದ ಕುರಿತು ಉತ್ತರಿಸಿದ ರಾಜ್ಯ ಸರ್ಕಾರ, ಒಂದು ತಿಂಗಳೊಳಗೆ ಆನೆಧಾಮ ವಲಯಗಳನ್ನು ಸ್ಥಾಪಿಸುವುದಾಗಿ ವಿಧಾನಸಭೆಯಲ್ಲಿ ಹೇಳಿತು.",
+          "caption": "Replying on human-elephant conflict, the state government told the Assembly it will set up Aane Dhaama elephant zones within a month.",
+          "visual": {
+            "scene": "speaker",
+            "who": "State Govt",
+            "quote": "Aane Dhaama elephant zones within a month",
+            "kick": "ELEPHANT ZONES IN A MONTH"
+          }
+        },
+        {
+          "say": "ಇದಕ್ಕಾಗಿ ಮೂರರಿಂದ ನಾಲ್ಕು ಸ್ಥಳಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದ್ದು, ಆನೆ ಕಾರಿಡಾರ್‌ಗಳ ಬಗ್ಗೆ ವೈಜ್ಞಾನಿಕ ಮೌಲ್ಯಮಾಪನದ ನಂತರ ನಿರ್ಧರಿಸಲಾಗುವುದು.",
+          "caption": "Three to four locations are being examined, and elephant corridors will be decided after a scientific assessment.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Karnataka",
+            "sublabel": "3–4 sites under study",
+            "kick": "3–4 SITES UNDER STUDY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Hans India (IANS), 10 Dec 2026",
+          "url": "https://www.thehansindia.com/karnataka/winter-session-karnataka-govt-promises-exclusive-elephant-zones-within-month-to-decide-on-tusker-corridors-1150163"
+        },
+        {
+          "name": "Punjab Kesari (IANS), 10 Dec 2026",
+          "url": "https://english.punjabkesari.com/india/winter-session-karnataka-government-promises-exclusive-elephant-zones-or-aane-dhaama-within-a-month-to-decide-on-elephant-corridors"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "headline": "UK's BII plans £1.7 billion investment in India by 2031",
+      "narration": [
+        {
+          "say": "ನವದೆಹಲಿಯಲ್ಲಿ ಗುರುವಾರ ನಡೆದ ಭಾರತ ಬ್ರಿಟನ್ ಆರ್ಥಿಕ ಮತ್ತು ಹಣಕಾಸು ಸಂವಾದದ ನೇತೃತ್ವವನ್ನು, ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಮತ್ತು ಬ್ರಿಟನ್ ಚಾನ್ಸೆಲರ್ ಜಾನ್ ಹೀಲಿ ವಹಿಸಿದ್ದರು.",
+          "caption": "The India-UK Economic and Financial Dialogue in New Delhi on Thursday was led by Nirmala Sitharaman and UK Chancellor John Healey.",
+          "visual": {
+            "scene": "handshake",
+            "left": "",
+            "right": "",
+            "kick": "INDIA–UK DIALOGUE"
+          }
+        },
+        {
+          "say": "ಬ್ರಿಟನ್‌ನ ಬ್ರಿಟಿಷ್ ಇಂಟರ್‌ನ್ಯಾಷನಲ್ ಇನ್ವೆಸ್ಟ್‌ಮೆಂಟ್ ಸಂಸ್ಥೆ, ಐದು ವರ್ಷಗಳಲ್ಲಿ ಭಾರತದಲ್ಲಿ ಒಂದು ಪಾಯಿಂಟ್ ಏಳು ಬಿಲಿಯನ್ ಪೌಂಡ್ ಹೂಡಿಕೆಗೆ ಯೋಜಿಸಿದೆ, ಶುದ್ಧ ಇಂಧನ ಮತ್ತು ವಿದ್ಯುತ್ ವಾಹನ ಇದರ ಪ್ರಮುಖ ಕ್ಷೇತ್ರಗಳು.",
+          "caption": "The UK's British International Investment plans to invest £1.7 billion in India over five years, with clean energy and electric mobility among key sectors.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 1.7,
+              "prefix": "£",
+              "suffix": " bn",
+              "label": "BII plan · 2026–2031",
+              "icon": "globe",
+              "kick": "£1.7 BILLION BY 2031"
+            },
+            {
+              "scene": "factory",
+              "label": "Clean energy · electric mobility"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard (PTI), 10 Dec 2026",
+          "url": "https://www.business-standard.com/amp/economy/news/uk-development-finance-body-plans-1-7bn-investment-in-india-by-2031-126121001264_1.html"
+        },
+        {
+          "name": "The Tribune (ANI), 10 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/business/india-uk-reaffirm-commitment-to-deepen-economic-and-financial-cooperation-under-vision-2035/"
+        },
+        {
+          "name": "Deccan Herald (Reuters), 10 Dec 2026",
+          "url": "https://www.deccanherald.com/india/britain-plans-22-billion-investment-in-india-over-five-years-4249484"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 11 Dec 2026 | Harmanpreet's Maiden Ton, Sensex Dips #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. Cricket: Harmanpreet Kaur scored her maiden Test century in the one-off women's Test against South Africa in Gqeberha. At stumps on day two (December 10) she was unbeaten on 122 off 190 balls, and India were 388 for 6, a 112-run lead over South Africa's 276. Smriti Mandhana made 95 and Richa Ghosh 88.\n2. Karnataka: the Assembly in Belagavi passed the Karnataka Protection of Right to Freedom of Religion (Repeal) Bill, 2026 by voice vote on December 10, to repeal the 2022 anti-conversion law. Home Minister Priyank Kharge said the 2022 Act violates Article 25 of the Constitution; BJP members protested in the well of the House. The bill now needs the Legislative Council's approval and the Governor's assent.\n3. Markets: after the US Federal Reserve raised its benchmark rate by 25 basis points to 4%-4.25%, the Sensex fell 672.68 points (0.80%) to 83,839.77 and the Nifty fell 243.90 points (0.94%) to 25,719.45 on December 10. All 16 sectoral indices ended lower, with IT stocks and Reliance Industries among the biggest drags.\n4. Karnataka: answering on human-elephant conflict in the Assembly on December 10, the state government promised exclusive elephant zones, 'Aane Dhaama', within a month. Three to four locations are being examined, and elephant corridors will be decided after a scientific assessment. A 40-member task force monitors elephants, and radio collars have been fitted.\n5. India-UK: at the 14th India-UK Economic and Financial Dialogue in New Delhi on December 10, co-chaired by Finance Minister Nirmala Sitharaman and UK Chancellor of the Exchequer John Healey, both sides welcomed British International Investment's plan to invest £1.7 billion in India over 2026-2031, in clean energy, electric mobility, industrial decarbonisation, advanced technologies and sustainable agriculture.",
+    "tags": [
+      "Harmanpreet Kaur",
+      "India women Test",
+      "India vs South Africa",
+      "Anti-conversion law",
+      "Karnataka Assembly",
+      "Belagavi session",
+      "Sensex",
+      "Nifty",
+      "US Fed rate hike",
+      "Aane Dhaama",
+      "Elephant zones",
+      "India UK investment"
+    ]
+  }
+}
