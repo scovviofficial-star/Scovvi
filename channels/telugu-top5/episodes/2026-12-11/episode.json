@@ -1,0 +1,311 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-11",
+  "date_label": "FRI · 11 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "andhra",
+      "headline": "AP grew 9.80% in 2025-26, above national 8.61%",
+      "narration": [
+        {
+          "say": "రెండు వేల ఇరవై ఐదు, ఇరవై ఆరు సంవత్సరంలో, ఆంధ్రప్రదేశ్ తొమ్మిది పాయింట్ ఎనిమిది శాతం వృద్ధి సాధించిందని, ముఖ్యమంత్రి చంద్రబాబు నాయుడు గురువారం చెప్పారు.",
+          "caption": "In 2025–26, Andhra Pradesh grew 9.80%, CM Chandrababu Naidu said on Thursday.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Andhra Pradesh",
+              "sublabel": "CM Naidu press meet · 10 Dec",
+              "kick": "AP GROWTH AT 9.80%"
+            },
+            {
+              "scene": "stat",
+              "label": "AP growth rate · 2025–26",
+              "icon": "up",
+              "kick": "9.80% GROWTH",
+              "text": "9.80%"
+            }
+          ]
+        },
+        {
+          "say": "ఇది జాతీయ వృద్ధి రేటు ఎనిమిది పాయింట్ ఆరు ఒకటి శాతం కంటే ఎక్కువ అని ఆయన తెలిపారు.",
+          "caption": "This is higher than the national growth rate of 8.61%, he said.",
+          "visual": {
+            "scene": "speaker",
+            "who": "CM Naidu",
+            "quote": "AP grew 9.80%, ahead of India's 8.61%",
+            "kick": "AHEAD OF NATIONAL 8.61%"
+          }
+        },
+        {
+          "say": "రాష్ట్ర జీఎస్డీపీ పదహారు లక్షల ఇరవై ఐదు వేల కోట్ల రూపాయలకు చేరగా, తలసరి ఆదాయం రెండు లక్షల డెబ్బై వేల ఐదు వందల ఎనిమిది రూపాయలకు పెరిగింది.",
+          "caption": "The state's GSDP reached ₹16.25 lakh crore, and per capita income rose to ₹2,70,508.",
+          "visuals": [
+            {
+              "scene": "money",
+              "amount": 16.25,
+              "suffix": " lakh cr",
+              "label": "AP GSDP · 2025–26",
+              "backdrop": "city",
+              "kick": "GSDP ₹16.25 LAKH CRORE"
+            },
+            {
+              "scene": "stat",
+              "value": 270508,
+              "prefix": "₹",
+              "label": "Per capita income · India ₹2,08,501",
+              "icon": "people",
+              "kick": "PER CAPITA ₹2,70,508"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Social News XYZ (IANS), 10 Dec 2026",
+          "url": "https://www.socialnews.xyz/2026/12/10/andhra-records-higher-growth-per-capita-income-compared-to-national-average-cm-naidu/"
+        },
+        {
+          "name": "UNI India, 10 Dec 2026",
+          "url": "https://www.uniindia.com/south-india/admin-ap-cm-gsdp/273395"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "headline": "Modi in Prague: first Indian PM visit to Czech Republic",
+      "narration": [
+        {
+          "say": "ప్రధాని నరేంద్ర మోదీ గురువారం చెక్ రిపబ్లిక్ రాజధాని ప్రాగ్ చేరుకున్నారు, ఆ దేశాన్ని సందర్శించిన తొలి భారత ప్రధాని ఆయనే.",
+          "caption": "PM Narendra Modi reached Prague, capital of the Czech Republic, on Thursday, the first Indian PM to visit the country.",
+          "visuals": [
+            {
+              "scene": "transport",
+              "mode": "plane",
+              "kick": "MODI LANDS IN PRAGUE"
+            },
+            {
+              "scene": "stat",
+              "text": "FIRST",
+              "label": "Indian PM to visit Czech Republic",
+              "icon": "plane",
+              "kick": "A HISTORIC FIRST"
+            }
+          ]
+        },
+        {
+          "say": "అక్కడ ప్రధాని ఆండ్రెజ్ బాబిష్ తో చర్చలు జరిపి, అధ్యక్షుడు పెట్ర్ పావెల్ ను ఆయన కలవనున్నారు.",
+          "caption": "There, he is set to hold talks with PM Andrej Babis and call on President Petr Pavel.",
+          "visual": {
+            "scene": "handshake",
+            "kick": "TALKS WITH PM BABIS"
+          }
+        },
+        {
+          "say": "నాలుగు దేశాల ఈ పర్యటనలో కెనడా, అమెరికాలో జీ ట్వంటీ సదస్సు, బెల్జియం కూడా ఉన్నాయి, పర్యటన డిసెంబర్ పదిహేడున ముగుస్తుంది.",
+          "caption": "This four-nation tour also covers Canada, the G20 summit in the US, and Belgium, ending on December 17.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "17",
+            "event": "Canada · G20 in Miami · Belgium",
+            "decor": "none",
+            "kick": "4-NATION TOUR"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald (PTI), 10 Dec 2026",
+          "url": "https://www.deccanherald.com/india/pm-modi-receives-warm-welcome-as-he-arrives-in-czech-republic-on-the-first-leg-of-his-four-nation-tour-4249844"
+        },
+        {
+          "name": "Daily Excelsior (PTI), 11 Dec 2026",
+          "url": "https://www.dailyexcelsior.com/pm-modi-arrives-in-czech-republic-on-the-first-leg-of-his-four-nation-tour"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Lakshya Sen beats world No. 3 Antonsen; Sindhu out",
+      "narration": [
+        {
+          "say": "హాంగ్జౌలో జరుగుతున్న బీడబ్ల్యూఎఫ్ వరల్డ్ టూర్ ఫైనల్స్ లో, లక్ష్యసేన్ ప్రపంచ మూడో ర్యాంకర్ ఆండర్స్ ఆంటోన్సెన్ ను ఓడించాడు.",
+          "caption": "At the BWF World Tour Finals in Hangzhou, Lakshya Sen beat world No. 3 Anders Antonsen.",
+          "visual": {
+            "scene": "sport",
+            "sport": "badminton",
+            "score": "LAKSHYA BEATS NO. 3",
+            "kick": "LAKSHYA TOPPLES NO. 3"
+          }
+        },
+        {
+          "say": "తొలి గేమ్ ను పద్దెనిమిది ఇరవై ఒకటితో కోల్పోయినా, ఇరవై ఒకటి పంతొమ్మిది, ఇరవై ఒకటి పదిహేనుతో గెలిచాడు, ఇది అతనికి వరుసగా రెండో విజయం.",
+          "caption": "After losing the first game 18–21, he won 21–19, 21–15, his second straight win.",
+          "visual": {
+            "scene": "stat",
+            "text": "WON 2–1",
+            "label": "18–21, 21–19, 21–15 · 81 min",
+            "icon": "up",
+            "kick": "COMEBACK WIN"
+          }
+        },
+        {
+          "say": "పీవీ సింధు మాత్రం అకానె యమగూచి చేతిలో ఓడి, నాకౌట్ రేసు నుంచి నిష్క్రమించింది.",
+          "caption": "PV Sindhu, however, lost to Akane Yamaguchi and is out of the knockout race.",
+          "visual": {
+            "scene": "sport",
+            "sport": "badminton",
+            "score": "SINDHU 17–21, 12–21",
+            "kick": "SINDHU OUT"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Bridge, 10 Dec 2026",
+          "url": "https://thebridge.in/badminton/bwf-world-tour-finals-lakshya-sen-wins-pv-sindhu-knocked-out-58659"
+        },
+        {
+          "name": "Deccan Chronicle (PTI), 10 Dec 2026",
+          "url": "https://www.deccanchronicle.com/sports/bwf-world-tour-finals-lakshya-sen-stuns-world-no-3-antonsen-to-book-semis-berth-2012637"
+        },
+        {
+          "name": "The Hans India (IANS), 10 Dec 2026",
+          "url": "https://www.thehansindia.com/sports/world-tour-finals-lakshya-beats-antonsen-in-thriller-moves-closer-to-sf-berth-1150222"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "₹200 crore four-lane road to Kondagattu temple",
+      "narration": [
+        {
+          "say": "జగిత్యాల జిల్లా కొండగట్టు శ్రీ ఆంజనేయ స్వామి ఆలయానికి నాలుగు లేన్ల రోడ్డు కోసం, తెలంగాణ ప్రభుత్వం రెండు వందల కోట్ల రూపాయలు మంజూరు చేసింది.",
+          "caption": "For a four-lane road to the Kondagattu Sri Anjaneya Swamy temple in Jagtial district, the Telangana government sanctioned ₹200 crore.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "tg",
+              "label": "Kondagattu, Jagtial",
+              "sublabel": "Sri Anjaneya Swamy temple",
+              "kick": "KONDAGATTU ROAD"
+            },
+            {
+              "scene": "money",
+              "amount": 200,
+              "suffix": " cr",
+              "label": "Four-lane road to Kondagattu",
+              "backdrop": "village",
+              "kick": "₹200 CRORE SANCTIONED"
+            }
+          ]
+        },
+        {
+          "say": "దొంగలమర్రి నుంచి కొండగట్టు వరకు వచ్చే ఈ కొత్త రోడ్డు, ప్రమాదకరమైన మలుపులున్న పాత ఘాట్ రోడ్డు స్థానంలో వస్తుంది.",
+          "caption": "This new road from Dongalamarri to Kondagattu will replace the old ghat road with its dangerous curves.",
+          "visual": {
+            "scene": "transport",
+            "mode": "road",
+            "kick": "NO MORE SHARP CURVES"
+          }
+        },
+        {
+          "say": "భక్తులు, ప్రయాణికుల భద్రత కోసమే ఈ పనులు చేపడుతున్నారు.",
+          "caption": "The work is aimed at the safety of devotees and commuters.",
+          "visual": {
+            "scene": "temple",
+            "kick": "SAFER RIDE FOR DEVOTEES"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNI India, 10 Dec 2026",
+          "url": "https://www.uniindia.com/south-india/httpswwwuniindiacomsouth-indiaevent-telangana-pinkathon272788/273396"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex sheds 673 points to 83,840 after US Fed hike",
+      "narration": [
+        {
+          "say": "అమెరికా ఫెడ్ వడ్డీ రేట్లు పెంచడంతో, గురువారం సెన్సెక్స్ ఆరు వందల డెబ్బై మూడు పాయింట్లు పడిపోయి, ఎనభై మూడు వేల ఎనిమిది వందల నలభై వద్ద ముగిసింది.",
+          "caption": "After the US Fed raised interest rates, the Sensex fell 673 points on Thursday to close at 83,840.",
+          "visual": {
+            "scene": "market",
+            "direction": "down",
+            "index": "SENSEX",
+            "value": "83,839.77",
+            "change": "−672.68 pts (0.80%)",
+            "kick": "SENSEX DOWN 673 POINTS"
+          }
+        },
+        {
+          "say": "నిఫ్టీ రెండు వందల నలభై నాలుగు పాయింట్లు తగ్గి, ఇరవై ఐదు వేల ఏడు వందల పందొమ్మిది వద్ద నిలిచింది.",
+          "caption": "The Nifty fell 244 points to settle at 25,719.",
+          "visual": {
+            "scene": "stat",
+            "value": 25719,
+            "label": "Nifty 50 · down 244 points",
+            "icon": "down",
+            "kick": "NIFTY AT 25,719"
+          }
+        },
+        {
+          "say": "ఐటీ, మెటల్, మీడియా షేర్లు ఒక శాతానికి పైగా నష్టపోగా, రిలయన్స్ షేరు మూడున్నర శాతం పడిపోయింది.",
+          "caption": "IT, metal and media stocks lost over 1%, while Reliance shares fell 3.5%.",
+          "visual": {
+            "scene": "tech",
+            "kick": "IT, METAL, MEDIA SLIP"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky, 10 Dec 2026",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets"
+        },
+        {
+          "name": "Kotak Neo, 10 Dec 2026",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade/"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 11 Dec 2026 | AP Grows 9.80%, Modi in Prague, Lakshya Beats No. 3 #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. Andhra Pradesh CM N. Chandrababu Naidu said on Thursday, 10 December, that the state recorded 9.80% growth in 2025-26, against the national growth rate of 8.61%. The state's GSDP rose to Rs 16.25 lakh crore in 2025-26, and per capita income rose to Rs 2,70,508, against the national figure of Rs 2,08,501.\n2. PM Narendra Modi arrived in Prague on Thursday on the first leg of his four-nation tour, the first visit by an Indian prime minister to the Czech Republic. He is to hold talks with PM Andrej Babis and call on President Petr Pavel. The tour also covers Canada (11-12 Dec), the G20 Leaders' Summit in Miami, US (14-15 Dec) and Belgium (16-17 Dec).\n3. At the BWF World Tour Finals in Hangzhou, China, Lakshya Sen came from behind to beat world No. 3 Anders Antonsen of Denmark 18-21, 21-19, 21-15 in 81 minutes for his second straight win, moving closer to a semi-final berth. PV Sindhu lost 17-21, 12-21 to world No. 2 Akane Yamaguchi and is out of knockout contention.\n4. The Telangana government sanctioned Rs 200 crore for a four-lane road from Dongalamarri to the Sri Anjaneya Swamy temple at Kondagattu in Jagtial district, replacing the existing accident-prone ghat road with sharp curves, for the safety of pilgrims and commuters.\n5. The Sensex fell 672.68 points (0.80%) to close at 83,839.77 on Thursday and the Nifty lost 243.90 points (0.94%) to 25,719.45, after a hawkish US Federal Reserve rate hike. All sectoral indices ended lower; IT, metal and media fell more than 1%, and Reliance Industries fell 3.5%.",
+    "tags": [
+      "Andhra Pradesh GSDP",
+      "Chandrababu Naidu",
+      "AP per capita income",
+      "PM Modi Czech Republic",
+      "Modi Prague visit",
+      "Lakshya Sen",
+      "PV Sindhu",
+      "BWF World Tour Finals",
+      "Kondagattu",
+      "Telangana roads",
+      "Sensex Nifty today",
+      "US Fed rate hike"
+    ]
+  }
+}
