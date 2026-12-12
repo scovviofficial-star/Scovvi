@@ -1,0 +1,278 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-12",
+  "date_label": "SAT · 12 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "sports",
+      "headline": "Lakshya Sen beats world champion Lanier, reaches semis",
+      "narration": [
+        {
+          "say": "ಹ್ಯಾಂಗ್‌ಝೌನಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ಬಿಡಬ್ಲ್ಯೂಎಫ್ ವರ್ಲ್ಡ್ ಟೂರ್ ಫೈನಲ್ಸ್‌ನಲ್ಲಿ, ಲಕ್ಷ್ಯ ಸೇನ್ ವಿಶ್ವ ಚಾಂಪಿಯನ್ ಅಲೆಕ್ಸ್ ಲ್ಯಾನಿಯರ್ ಅವರನ್ನು, ಇಪ್ಪತ್ತೊಂದಕ್ಕೆ ಹನ್ನೆರಡು, ಇಪ್ಪತ್ತೊಂದಕ್ಕೆ ಹದಿಮೂರು ಅಂತರದಲ್ಲಿ ಸೋಲಿಸಿದರು.",
+          "caption": "At the BWF World Tour Finals in Hangzhou, Lakshya Sen beat world champion Alex Lanier 21–12, 21–13.",
+          "visual": {
+            "scene": "sport",
+            "sport": "badminton",
+            "score": "21–12 · 21–13",
+            "kick": "LAKSHYA BEATS WORLD CHAMP"
+          }
+        },
+        {
+          "say": "ಗುಂಪಿನ ಮೂರೂ ಪಂದ್ಯಗಳನ್ನು ಗೆದ್ದ ಅವರು, ಇಂದು ಸೆಮಿಫೈನಲ್ ಆಡಲಿದ್ದಾರೆ.",
+          "caption": "Having won all three group matches, he plays the semi-final today.",
+          "visual": {
+            "scene": "trophy",
+            "big": "3–0",
+            "label": "Unbeaten in Group B · into semis",
+            "stars": 3,
+            "kick": "SEMI-FINAL TODAY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald (PTI), 11 Dec 2026",
+          "url": "https://www.deccanherald.com/sports/badminton/bwf-world-tour-finals-lakshya-sen-storms-into-last-four-crushes-world-champion-lanier-4250690"
+        },
+        {
+          "name": "The Statesman, 11 Dec 2026",
+          "url": "https://www.thestatesman.com/cities/delhi/bwf-world-tour-finals-lakshya-enters-semis-sindhu-signs-off-with-win-1503673555.html"
+        },
+        {
+          "name": "Telangana Today (IANS), 11 Dec 2026",
+          "url": "https://telanganatoday.com/lakshya-sen-storms-into-bwf-world-tour-finals-semifinals-with-third-straight-win"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Karnataka passes new cow protection law, tougher fines",
+      "narration": [
+        {
+          "say": "ಬೆಳಗಾವಿ ಅಧಿವೇಶನದ ಕೊನೆಯ ದಿನವಾದ ಶುಕ್ರವಾರ, ವಿಧಾನಸಭೆ ಮತ್ತು ವಿಧಾನ ಪರಿಷತ್ತು, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತರ ಕಾಯ್ದೆಯ ಬದಲಿಗೆ ಹೊಸ ಗೋ ಸಂರಕ್ಷಣಾ ಮಸೂದೆಯನ್ನು ಅಂಗೀಕರಿಸಿದವು.",
+          "caption": "On Friday, the last day of the Belagavi session, the Assembly and the Council passed a new cow protection bill replacing the 2020 Act.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Belagavi",
+            "sublabel": "New cow protection bill",
+            "kick": "NEW CATTLE LAW PASSED"
+          }
+        },
+        {
+          "say": "ಗೋಹತ್ಯೆಗೆ ಮೂರರಿಂದ ಏಳು ವರ್ಷ ಜೈಲು, ಪ್ರತಿ ಜಾನುವಾರಿಗೆ ಎರಡರಿಂದ ಐದು ಲಕ್ಷ ರೂಪಾಯಿ ದಂಡ, ಅಥವಾ ಎರಡೂ ಶಿಕ್ಷೆ ವಿಧಿಸಬಹುದು.",
+          "caption": "Slaughter can bring 3 to 7 years in jail, a fine of ₹2 to 5 lakh per animal, or both.",
+          "visual": {
+            "scene": "stat",
+            "value": 7,
+            "from": 0,
+            "suffix": " yrs",
+            "label": "Max jail · fine ₹2–5 lakh per animal",
+            "icon": "people",
+            "kick": "UP TO 7 YEARS' JAIL"
+          }
+        },
+        {
+          "say": "ಹಳೆಯ ಕಾಯ್ದೆಯ ದಂಡ ಸಾಕಾಗಿರಲಿಲ್ಲ ಎಂದು ಸರ್ಕಾರ ಹೇಳಿದರೆ, ಇದು ಗೋವುಗಳನ್ನು ಕೊಲ್ಲಲು ಪರವಾನಗಿ ಎಂದು ಬಿಜೆಪಿ ಪ್ರತಿಭಟಿಸಿತು.",
+          "caption": "The government says the old law's penalties were not enough, while the BJP protested, calling it a licence to kill cows.",
+          "visual": {
+            "scene": "debate",
+            "left": "STATE GOVT",
+            "left_quote": "Old penalties were not enough",
+            "right": "BJP",
+            "right_quote": "A 'licence to kill cows'",
+            "kick": "TWO VIEWS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The News Minute, 11 Dec 2026",
+          "url": "https://www.thenewsminute.com/karnataka/karnataka-assembly-passes-new-cattle-protection-bill-hikes-penalties"
+        },
+        {
+          "name": "The Week, 11 Dec 2026",
+          "url": "https://www.theweek.in/news/india/2026/12/11/has-congress-come-up-with-a-stricter-cow-protection-law-than-the-bjp-what-karnatakas-new-bill-says.html"
+        },
+        {
+          "name": "The Wire, 11 Dec 2026",
+          "url": "https://thewire.in/law/karnataka-bill-replacing-cattle-law-criminalising-vigilantism-bjp-uproar"
+        },
+        {
+          "name": "Oneindia, 11 Dec 2026",
+          "url": "https://www.oneindia.com/bengaluru/karnataka-clears-cow-protection-bill-amid-bjp-protests-without-discussion-8286261.html"
+        },
+        {
+          "name": "ThePrint (PTI), 11 Dec 2026",
+          "url": "https://theprint.in/india/karnataka-assembly-adjourned-sine-die-21-of-23-bills-passed-in-eight-day-belagavi-session/3123893/"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "headline": "Modi begins Canada visit; Carney talks in Ottawa today",
+      "narration": [
+        {
+          "say": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಎರಡು ದಿನಗಳ ಭೇಟಿಗಾಗಿ ಶುಕ್ರವಾರ ಕೆನಡಾದ ಟೊರಂಟೊಗೆ ಬಂದಿಳಿದರು, ಅಲ್ಲಿನ ಭಾರತೀಯ ಸಮುದಾಯದ ಕಾರ್ಯಕ್ರಮಕ್ಕೆ ಸುಮಾರು ಮೂವತ್ತು ಸಾವಿರ ಜನರ ನಿರೀಕ್ಷೆ ಇತ್ತು.",
+          "caption": "PM Narendra Modi landed in Toronto, Canada on Friday for a two-day visit, where about 30,000 people were expected at an Indian community event.",
+          "visuals": [
+            {
+              "scene": "transport",
+              "mode": "plane",
+              "kick": "MODI IN CANADA"
+            },
+            {
+              "scene": "stat",
+              "value": 30000,
+              "label": "Expected at Toronto's Rogers Centre",
+              "icon": "people",
+              "kick": "30,000 EXPECTED"
+            }
+          ]
+        },
+        {
+          "say": "ಶನಿವಾರ ಒಟ್ಟಾವದಲ್ಲಿ ಕೆನಡಾ ಪ್ರಧಾನಿ ಮಾರ್ಕ್ ಕಾರ್ನಿ ಜೊತೆ ಮಾತುಕತೆ ನಿಗದಿಯಾಗಿದ್ದು, ಹಲವು ಒಪ್ಪಂದಗಳಿಗೆ ಸಹಿ ಬೀಳುವ ನಿರೀಕ್ಷೆಯಿದೆ.",
+          "caption": "On Saturday in Ottawa, talks with Canadian PM Mark Carney are scheduled, and several agreements are expected to be signed.",
+          "visual": {
+            "scene": "handshake",
+            "left": "",
+            "right": "",
+            "kick": "MODI–CARNEY TALKS TODAY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Webindia123 (IANS), 12 Dec 2026",
+          "url": "https://news.webindia123.com/news/Articles/World/20261212/4531579.html"
+        },
+        {
+          "name": "Daily Jagran, 12 Dec 2026",
+          "url": "https://www.thedailyjagran.com/world/news/pm-modi-canada-visit-2026-live-updates-toronto-rally-four-nation-tour-trade-deals-mark-carney-latest-news-lb-30000368"
+        },
+        {
+          "name": "Nation Press, 12 Dec 2026",
+          "url": "https://www.nationpress.com/national/toronto-diaspora-abuzz-ahead-of-modis-address"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex jumps 765 points as crude oil prices fall",
+      "narration": [
+        {
+          "say": "ಕಚ್ಚಾ ತೈಲ ಬೆಲೆ ತೀವ್ರವಾಗಿ ಇಳಿದ ಕಾರಣ, ಶುಕ್ರವಾರ ಸೆನ್ಸೆಕ್ಸ್ ಏಳು ನೂರ ಅರವತ್ತೈದು ಅಂಕ ಏರಿ, ಎಂಬತ್ತನಾಲ್ಕು ಸಾವಿರದ ಆರು ನೂರ ಐದಕ್ಕೆ ತಲುಪಿತು.",
+          "caption": "With crude oil prices falling sharply, the Sensex rose 765 points on Friday to close at 84,605.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 4.58,
+              "prefix": "−",
+              "suffix": "%",
+              "label": "Brent crude · $86.05 a barrel",
+              "icon": "down",
+              "kick": "CRUDE OIL FALLS"
+            },
+            {
+              "scene": "market",
+              "direction": "up",
+              "index": "Sensex",
+              "value": "84,605.19",
+              "change": "765.42 (0.91%)",
+              "kick": "SENSEX UP 765"
+            }
+          ]
+        },
+        {
+          "say": "ನಿಫ್ಟಿ ಇನ್ನೂರ ಎರಡು ಅಂಕ ಏರಿತು, ವಾಹನ ಮತ್ತು ಬ್ಯಾಂಕ್ ಷೇರುಗಳು ಏರಿಕೆಗೆ ನೆರವಾದವು.",
+          "caption": "Nifty gained 202 points, helped by auto and bank stocks.",
+          "visual": {
+            "scene": "stat",
+            "value": 202,
+            "prefix": "+",
+            "label": "Nifty points · closes 25,921.80",
+            "icon": "up",
+            "kick": "NIFTY UP 202"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ETV Bharat (PTI), 11 Dec 2026",
+          "url": "https://www.etvbharat.com/en/business/stock-market-on-december-11-bse-sensex-nifty-fii-buying-top-stocks-and-laggards-enn26121101246"
+        },
+        {
+          "name": "Kotak Neo, 11 Dec 2026",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"
+        }
+      ]
+    },
+    {
+      "category": "bengaluru",
+      "headline": "Bengaluru to see chilly, misty mornings: IMD",
+      "narration": [
+        {
+          "say": "ಮುಂದಿನ ಕೆಲವು ದಿನ ಬೆಂಗಳೂರಿನಲ್ಲಿ ಚಳಿಯ ಮುಂಜಾನೆಗಳು ಮುಂದುವರಿಯಲಿವೆ ಎಂದು ಹವಾಮಾನ ಇಲಾಖೆ ಹೇಳಿದೆ.",
+          "caption": "Chilly mornings will continue in Bengaluru over the next few days, says the weather department.",
+          "visual": {
+            "scene": "weather",
+            "kind": "cold",
+            "label": "Bengaluru",
+            "kick": "CHILLY BENGALURU MORNINGS"
+          }
+        },
+        {
+          "say": "ಕನಿಷ್ಠ ತಾಪಮಾನ ಹದಿನಾಲ್ಕರಿಂದ ಹದಿನೈದು ಡಿಗ್ರಿ ಸೆಲ್ಸಿಯಸ್ ಇರುವ ಮುನ್ಸೂಚನೆ ಇದ್ದು, ಮುಂಜಾನೆ ಕೆಲವೆಡೆ ಮಂಜು ಕವಿಯುವ ಸಾಧ್ಯತೆ ಇದೆ.",
+          "caption": "Minimum temperatures are forecast at 14 to 15°C, with mist or fog likely in some areas early in the morning.",
+          "visual": {
+            "scene": "stat",
+            "text": "14–15°C",
+            "label": "Forecast minimum · Dec 11–16",
+            "icon": "down",
+            "kick": "14–15°C MORNINGS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald, 11 Dec 2026",
+          "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-will-continue-to-experience-chilly-mornings-imd-4251031"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 12 Dec 2026 | Lakshya Into Semis, Sensex Jumps 765 #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. Badminton: at the BWF World Tour Finals in Hangzhou on December 11, Lakshya Sen beat reigning world champion Alex Lanier of France 21-12, 21-13 in 45 minutes. He topped Group B with three wins from three matches and plays his semi-final on Saturday, his first semi-final at the season-ending event since 2021.\n2. Karnataka: on December 11, the last day of the Belagavi session, the Assembly and the Legislative Council passed the Karnataka Protection of Cow and Preservation of Cattle Bill, 2026, which repeals the 2020 Act. Slaughter can bring three to seven years in jail, a fine of Rs 2 lakh to Rs 5 lakh per animal, or both, and private individuals or groups are barred from stopping, searching or seizing in the name of enforcement. The government says the old penalties were not commensurate with cattle protection; BJP members protested, and Leader of Opposition R Ashoka called it a 'licence to kill cows'. The Assembly was adjourned sine die after passing 21 of the 23 Bills introduced in the session.\n3. India-Canada: PM Narendra Modi arrived in Toronto on Friday for a two-day visit, with around 30,000 people expected at a diaspora event at the Rogers Centre. He is scheduled to hold talks with Canadian PM Mark Carney in Ottawa on Saturday, and the two leaders are expected to oversee the signing of agreements in several areas.\n4. Markets: the Sensex rose 765.42 points (0.91%) to 84,605.19 and the Nifty rose 202.35 points (0.79%) to 25,921.80 on December 11, helped by a sharp fall in crude oil prices (Brent down 4.58% to $86.05 a barrel) and buying in auto, banking and realty stocks.\n5. Bengaluru: the India Meteorological Department says the city will keep having chilly mornings. Its forecast for December 11-16 is a minimum of 14-15°C and a maximum of 29-30°C for Bengaluru Urban and Rural, with fog or mist likely in some areas in the early morning.",
+    "tags": [
+      "Lakshya Sen",
+      "BWF World Tour Finals",
+      "Alex Lanier",
+      "Karnataka cow protection bill",
+      "Belagavi session",
+      "Karnataka Assembly",
+      "Modi Canada visit",
+      "Mark Carney",
+      "Sensex",
+      "Nifty",
+      "Bengaluru weather",
+      "IMD Bengaluru"
+    ]
+  }
+}
