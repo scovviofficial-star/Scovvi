@@ -1,0 +1,309 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-12",
+  "date_label": "SAT · 12 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Modi in Canada: first bilateral visit since 2015",
+      "narration": [
+        {
+          "say": "నాలుగు దేశాల పర్యటనలో భాగంగా, ప్రధాని నరేంద్ర మోదీ శుక్రవారం కెనడాలోని టొరంటో నగరానికి చేరుకున్నారు.",
+          "caption": "As part of his four-nation tour, PM Narendra Modi reached Toronto, Canada, on Friday.",
+          "visual": {
+            "scene": "transport",
+            "mode": "plane",
+            "kick": "MODI LANDS IN TORONTO"
+          }
+        },
+        {
+          "say": "రెండు వేల పదిహేను తర్వాత, ఒక భారత ప్రధాని కెనడాలో ద్వైపాక్షిక పర్యటన చేయడం ఇదే మొదటిసారి.",
+          "caption": "Since 2015, this is the first bilateral visit to Canada by an Indian PM.",
+          "visual": {
+            "scene": "stat",
+            "text": "FIRST",
+            "label": "Indian PM bilateral visit since 2015",
+            "icon": "plane",
+            "kick": "FIRST IN OVER A DECADE"
+          }
+        },
+        {
+          "say": "శనివారం ఒట్టావాలో కెనడా ప్రధాని మార్క్ కార్నీతో భేటీలో, వాణిజ్య ఒప్పందం చర్చలు పూర్తైనట్లు ఇద్దరూ ప్రకటించే అవకాశం ఉంది.",
+          "caption": "On Saturday in Ottawa, meeting Canadian PM Mark Carney, the two are expected to announce that trade deal talks are complete.",
+          "visual": {
+            "scene": "handshake",
+            "kick": "TRADE DEAL IN SIGHT"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP via 2news.com, 11 Dec 2026",
+          "url": "https://www.2news.com/news/national/india-s-modi-arrives-in-canada-with-a-trade-deal-in-sight-2-years-after/article_b55ec2ac-682b-58e7-9ff7-df9dc63b1d90.html"
+        },
+        {
+          "name": "Social News XYZ (IANS), 11 Dec 2026",
+          "url": "https://www.socialnews.xyz/2026/12/11/pm-modi-arrives-in-toronto-begins-first-leg-of-special-canada-visit/"
+        },
+        {
+          "name": "The Tribune (ANI), 12 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/bhangra-performance/pm-modi-arrives-in-canada-to-begin-two-day-official-visit-cepa-energy-and-defence-deals-on-cards"
+        },
+        {
+          "name": "Prime Minister of Canada, 4 Dec 2026",
+          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Khelo India Youth Games open in Hyderabad",
+      "narration": [
+        {
+          "say": "ఎనిమిదో ఖేలో ఇండియా యూత్ గేమ్స్, శుక్రవారం హైదరాబాద్ ఎల్బీ స్టేడియంలో ఘనంగా ప్రారంభమయ్యాయి.",
+          "caption": "The 8th Khelo India Youth Games opened in grand style at Hyderabad's LB Stadium on Friday.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "tg",
+            "label": "Hyderabad",
+            "sublabel": "LB Stadium · Khelo India Youth Games",
+            "kick": "KHELO INDIA IN HYDERABAD"
+          }
+        },
+        {
+          "say": "ఈ క్రీడలకు తెలంగాణ ఆతిథ్యం ఇవ్వడం ఇదే తొలిసారి, ఇరవై ఏడు క్రీడాంశాల్లో పోటీలు డిసెంబర్ ఇరవై రెండు వరకు జరుగుతాయి.",
+          "caption": "Telangana is hosting the Games for the first time, with 27 disciplines running till December 22.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "22",
+            "event": "Games run till Dec 22 · 27 disciplines",
+            "decor": "none",
+            "kick": "FIRST TIME IN TELANGANA"
+          }
+        },
+        {
+          "say": "గవర్నర్ శివ ప్రతాప్ శుక్లా క్రీడలను ప్రారంభించగా, ఒలింపిక్ పతకాల కోసం క్రీడాకారులను సిద్ధం చేస్తున్నామని ముఖ్యమంత్రి రేవంత్ రెడ్డి చెప్పారు.",
+          "caption": "Governor Shiv Pratap Shukla declared the Games open, and CM Revanth Reddy said the state is preparing athletes for Olympic medals.",
+          "visual": {
+            "scene": "speaker",
+            "who": "CM Revanth",
+            "quote": "Preparing our athletes for Olympic medals",
+            "kick": "EYES ON OLYMPIC MEDALS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Siasat, 11 Dec 2026",
+          "url": "https://www.siasat.com/telangana-working-to-help-athletes-win-olympic-medals-cm-reddy-3598689/"
+        },
+        {
+          "name": "Telangana Today, 11 Dec 2026",
+          "url": "https://telanganatoday.com/khelo-india-youth-games-2026-begin-with-grand-opening-ceremony-in-hyderabad"
+        },
+        {
+          "name": "The Pioneer, 11 Dec 2026",
+          "url": "https://dailypioneer.com/telangana/hyderabad-hosts-grand-opening-of-8th-khelo-india-youth-games"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Naidu orders action plan to make AP a green hydrogen hub",
+      "narration": [
+        {
+          "say": "ఆంధ్రప్రదేశ్ ను గ్రీన్ హైడ్రోజన్ కేంద్రంగా మార్చేందుకు, సమగ్ర కార్యాచరణ ప్రణాళిక సిద్ధం చేయాలని ముఖ్యమంత్రి చంద్రబాబు నాయుడు శుక్రవారం అధికారులను ఆదేశించారు.",
+          "caption": "To make Andhra Pradesh a green hydrogen hub, CM Chandrababu Naidu on Friday told officials to prepare a comprehensive action plan.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Andhra Pradesh",
+              "sublabel": "Green hydrogen review · 11 Dec",
+              "kick": "AP GREEN HYDROGEN PUSH"
+            },
+            {
+              "scene": "speaker",
+              "who": "CM Naidu",
+              "quote": "Prepare a full action plan for green hydrogen",
+              "kick": "ACTION PLAN ORDERED"
+            }
+          ]
+        },
+        {
+          "say": "రెండు గిగావాట్ల ఎలక్ట్రోలైజర్ యూనిట్ కు ఇప్పటికే అనుమతులు ఇవ్వగా, ఏడాదికి పన్నెండు లక్షల అరవై వేల టన్నుల ఉత్పత్తికి పెట్టుబడులు వచ్చాయి.",
+          "caption": "A 2 GW electrolyser unit has already been approved, and investments have been secured for 1.26 million tonnes of output a year.",
+          "visuals": [
+            {
+              "scene": "factory",
+              "value": 2,
+              "suffix": " GW",
+              "label": "Electrolyser unit · approved",
+              "kick": "2 GW ELECTROLYSER"
+            },
+            {
+              "scene": "stat",
+              "text": "1.26 MMTPA",
+              "label": "Production · investments secured",
+              "icon": "bolt",
+              "kick": "1.26 MILLION TONNES A YEAR"
+            }
+          ]
+        },
+        {
+          "say": "రెండు లక్షల ఇరవై వేల కోట్ల రూపాయల ప్రాజెక్టులు వచ్చాయని, వీటితో తొంభై రెండు వేల మందికి ఉపాధి లభిస్తుందని అధికారులు తెలిపారు.",
+          "caption": "Officials said projects worth ₹2.2 lakh crore have come in, with jobs for 92,000 people.",
+          "visual": {
+            "scene": "money",
+            "amount": 2.2,
+            "suffix": " lakh cr",
+            "label": "Projects attracted · 92,000 jobs",
+            "backdrop": "city",
+            "kick": "₹2.2 LAKH CRORE"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI), 11 Dec 2026",
+          "url": "https://theprint.in/india/cm-naidu-pushes-andhra-to-become-green-hydrogen-hub/3124126/"
+        },
+        {
+          "name": "MENAFN (IANS), 11 Dec 2026",
+          "url": "https://menafn.com/1112101809/Andhra-Pradesh-Aims-To-Become-Green-Hydrogen-Production-Hub"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Lakshya Sen beats world champion Lanier, reaches semis",
+      "narration": [
+        {
+          "say": "హాంగ్జౌలో జరుగుతున్న బీడబ్ల్యూఎఫ్ వరల్డ్ టూర్ ఫైనల్స్ లో, లక్ష్యసేన్ ప్రపంచ చాంపియన్ అలెక్స్ లానియర్ ను ఓడించాడు.",
+          "caption": "At the BWF World Tour Finals in Hangzhou, Lakshya Sen beat world champion Alex Lanier.",
+          "visual": {
+            "scene": "sport",
+            "sport": "badminton",
+            "score": "SEN 2–0 LANIER",
+            "kick": "LAKSHYA BEATS WORLD CHAMP"
+          }
+        },
+        {
+          "say": "కేవలం నలభై ఐదు నిమిషాల్లో ఇరవై ఒకటి పన్నెండు, ఇరవై ఒకటి పదమూడుతో గెలిచి, గ్రూప్ లో అజేయంగా అగ్రస్థానంలో నిలిచాడు.",
+          "caption": "In just 45 minutes, he won 21–12, 21–13 to top his group unbeaten.",
+          "visual": {
+            "scene": "stat",
+            "text": "21–12, 21–13",
+            "label": "45 minutes · tops Group B unbeaten",
+            "icon": "up",
+            "kick": "STRAIGHT-GAMES WIN"
+          }
+        },
+        {
+          "say": "రెండు వేల ఇరవై ఒకటి తర్వాత, ఈ టోర్నీలో అతను సెమీఫైనల్ చేరడం ఇదే మొదటిసారి.",
+          "caption": "Since 2021, this is the first time he has reached the semi-finals of this event.",
+          "visual": {
+            "scene": "trophy",
+            "big": "SEMIS",
+            "label": "First Finals semi since 2021",
+            "stars": 3,
+            "kick": "INTO THE SEMI-FINALS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald, 11 Dec 2026",
+          "url": "https://www.deccanherald.com/sports/badminton/bwf-world-tour-finals-lakshya-sen-storms-into-last-four-consolation-win-for-sindhu-4250690"
+        },
+        {
+          "name": "Outlook India, 11 Dec 2026",
+          "url": "https://www.outlookindia.com/sports/badminton/lakshya-sen-vs-alex-lanier-bwf-world-tour-2026-finals-report"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex jumps 765 points to 84,605 as oil prices fall",
+      "narration": [
+        {
+          "say": "ఉదయం నష్టాల నుంచి కోలుకుని, శుక్రవారం సెన్సెక్స్ ఏడు వందల అరవై ఐదు పాయింట్లు పెరిగి, ఎనభై నాలుగు వేల ఆరు వందల ఐదు వద్ద ముగిసింది.",
+          "caption": "Recovering from early losses, the Sensex rose 765 points on Friday to close at 84,605.",
+          "visual": {
+            "scene": "market",
+            "direction": "up",
+            "index": "SENSEX",
+            "value": "84,605.19",
+            "change": "+765.42 pts (0.91%)",
+            "kick": "SENSEX UP 765 POINTS"
+          }
+        },
+        {
+          "say": "నిఫ్టీ రెండు వందల రెండు పాయింట్లు లాభపడి, ఇరవై ఐదు వేల తొమ్మిది వందల ఇరవై రెండు వద్ద నిలిచింది.",
+          "caption": "The Nifty gained 202 points to settle at 25,922.",
+          "visual": {
+            "scene": "stat",
+            "value": 25922,
+            "label": "Nifty 50 · up 202 points",
+            "icon": "up",
+            "kick": "NIFTY AT 25,922"
+          }
+        },
+        {
+          "say": "ముడి చమురు ధరలు తగ్గడంతో, ఆటో, బ్యాంకు షేర్లు లాభాల్లో ముందున్నాయి.",
+          "caption": "As crude oil prices fell, auto and bank stocks led the gains.",
+          "visual": {
+            "scene": "transport",
+            "mode": "road",
+            "kick": "AUTO, BANKS LEAD GAINS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ETV Bharat (PTI), 11 Dec 2026",
+          "url": "https://www.etvbharat.com/en/business/stock-market-on-december-11-bse-sensex-nifty-fii-buying-top-stocks-and-laggards-enn26121101246"
+        },
+        {
+          "name": "Kotak Neo, 11 Dec 2026",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 12 Dec 2026 | Modi in Canada, Khelo India Opens, Lakshya in Semis #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. PM Narendra Modi arrived in Toronto on Friday, 11 December, for a two-day visit to Canada, the first bilateral visit to Canada by an Indian prime minister since 2015. He is to hold talks with PM Mark Carney in Ottawa on Saturday, where the two are expected to announce that they have concluded negotiations on a trade agreement. Canada is the second leg of his four-nation tour, which also covers the G20 Leaders' Summit in Miami and Belgium.\n2. The eighth Khelo India Youth Games opened at LB Stadium in Hyderabad on Friday, the first time Telangana is hosting the Games, with 27 medal disciplines running till 22 December. Governor Shiv Pratap Shukla declared the Games open in the presence of Union Sports Minister Mansukh Mandaviya and CM A. Revanth Reddy, who said the state is grooming athletes to win Olympic medals.\n3. Andhra Pradesh CM N. Chandrababu Naidu on Friday directed officials to prepare a comprehensive action plan to make the state a green hydrogen hub. Officials said approvals have been granted for a 2 GW electrolyser unit, investments secured for 1.26 MMTPA of production, and projects worth Rs 2.2 lakh crore attracted, with employment for 92,000 people. A 48.8 GW Green Energy Corridor is under consideration.\n4. At the BWF World Tour Finals in Hangzhou, China, Lakshya Sen beat reigning world champion Alex Lanier of France 21-12, 21-13 in 45 minutes to top Group B unbeaten and reach the semi-finals of the season-ending event for the first time since 2021.\n5. The Sensex rose 765.42 points (0.91%) to close at 84,605.19 on Friday and the Nifty gained 202.35 points (0.79%) to 25,921.80, recovering from early losses as crude oil prices fell sharply, with auto and bank stocks leading the gains.",
+    "tags": [
+      "PM Modi Canada visit",
+      "Modi Carney",
+      "India Canada trade deal",
+      "Khelo India Youth Games 2026",
+      "Hyderabad",
+      "Revanth Reddy",
+      "Andhra Pradesh green hydrogen",
+      "Chandrababu Naidu",
+      "Lakshya Sen",
+      "BWF World Tour Finals",
+      "Sensex Nifty today",
+      "Stock market India"
+    ]
+  }
+}
