@@ -1,0 +1,296 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-13",
+  "date_label": "SUN · 13 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "world",
+      "headline": "India and Canada conclude trade deal talks in Ottawa",
+      "narration": [
+        {
+          "say": "ಶನಿವಾರ ಒಟ್ಟಾವದಲ್ಲಿ ಪ್ರಧಾನಿ ಮೋದಿ ಮತ್ತು ಕೆನಡಾ ಪ್ರಧಾನಿ ಮಾರ್ಕ್ ಕಾರ್ನಿ ಮಾತುಕತೆ ಬಳಿಕ, ಭಾರತ ಮತ್ತು ಕೆನಡಾ ವ್ಯಾಪಾರ ಒಪ್ಪಂದದ ಮಾತುಕತೆ ಪೂರ್ಣಗೊಳಿಸಿದವು.",
+          "caption": "On Saturday in Ottawa, after talks between PM Modi and Canada's PM Mark Carney, India and Canada concluded negotiations on a trade deal.",
+          "visual": {
+            "scene": "handshake",
+            "left": "",
+            "right": "",
+            "kick": "INDIA–CANADA TRADE DEAL"
+          }
+        },
+        {
+          "say": "ಶೇಕಡಾ ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಹೆಚ್ಚು ವ್ಯಾಪಾರದ ಮೇಲಿನ ಸುಂಕಗಳು ಕಡಿಮೆಯಾಗಲಿವೆ ಅಥವಾ ರದ್ದಾಗಲಿವೆ ಎಂದು ಕಾರ್ನಿ ಹೇಳಿದರು.",
+          "caption": "Tariffs on more than 95% of trade will be reduced or eliminated, Carney said.",
+          "visual": {
+            "scene": "stat",
+            "value": 95,
+            "from": 0,
+            "suffix": "%+",
+            "label": "Of trade: tariffs cut or removed",
+            "icon": "down",
+            "kick": "TARIFFS CUT ON 95%+ TRADE"
+          }
+        },
+        {
+          "say": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರಲ್ಲಿ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಹಾಕುವ ಗುರಿ ಇದೆ.",
+          "caption": "They aim to sign the deal in 2027.",
+          "visual": {
+            "scene": "calendar",
+            "month": "Target",
+            "day": "2027",
+            "event": "Sign the deal",
+            "kick": "DEAL TO BE SIGNED IN 2027"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBS News, 12 Dec 2026",
+          "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"
+        },
+        {
+          "name": "BNN Bloomberg (The Canadian Press), 12 Dec 2026",
+          "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/12/canada-india-conclude-trade-talks-ink-defence-deal-as-narendra-modi-visits-ottawa/"
+        },
+        {
+          "name": "Social News XYZ (IANS), 12 Dec 2026",
+          "url": "https://www.socialnews.xyz/2026/12/12/pm-modi-carney-chart-new-course-for-ties/"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "₹11,400-crore green energy project begins in Belagavi",
+      "narration": [
+        {
+          "say": "ಬೆಳಗಾವಿ ಜಿಲ್ಲೆಯ ಕರ್ಲಕಟ್ಟಿಯಲ್ಲಿ, ಗ್ರೀನ್‌ಕೋದ ಹನ್ನೊಂದು ಸಾವಿರದ ನಾನೂರು ಕೋಟಿ ರೂಪಾಯಿಯ ಹಸಿರು ಇಂಧನ ಯೋಜನೆಗೆ, ಮುಖ್ಯಮಂತ್ರಿ ಶಿವಕುಮಾರ್ ಶನಿವಾರ ಶಂಕುಸ್ಥಾಪನೆ ಮಾಡಿದರು.",
+          "caption": "At Karlakatti in Belagavi district, for Greenko's ₹11,400 crore green energy project, CM Shivakumar laid the foundation stone on Saturday.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Belagavi",
+              "sublabel": "Karlakatti · Greenko project",
+              "kick": "BIG GREEN POWER PROJECT"
+            },
+            {
+              "scene": "money",
+              "amount": 11400,
+              "suffix": " cr",
+              "label": "Renewable energy project",
+              "backdrop": "village",
+              "kick": "₹11,400 CRORE"
+            }
+          ]
+        },
+        {
+          "say": "ಒಂದು ಸಾವಿರದ ಆರು ನೂರು ಮೆಗಾವ್ಯಾಟ್ ಸಾಮರ್ಥ್ಯದ ಈ ಯೋಜನೆ, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆಂಟರಲ್ಲಿ ಕಾರ್ಯಾರಂಭ ಮಾಡುವ ಗುರಿ ಇದೆ.",
+          "caption": "The 1,600 MW project aims to start operating in 2028.",
+          "visual": {
+            "scene": "stat",
+            "value": 1600,
+            "from": 0,
+            "suffix": " MW",
+            "label": "Solar + wind + pumped storage",
+            "icon": "bolt",
+            "kick": "1,600 MW BY 2028"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today, 12 Dec 2026",
+          "url": "https://www.businesstoday.in/india/story/karnataka-cm-d-k-shivakumar-lays-foundation-stone-for-rs11400-crore-greenko-renewable-energy-project-572852-2026-12-12"
+        },
+        {
+          "name": "Udayavani (PTI), 12 Dec 2026",
+          "url": "https://udayavani.com/karnataka/karnataka-to-begin-work-on-rs-11400-crore-pumped-storage-project-in-belagavi-282478?lang=en"
+        }
+      ]
+    },
+    {
+      "category": "defence",
+      "headline": "India's first fully indigenous AK-203 rifle 'Sher'",
+      "narration": [
+        {
+          "say": "ಅಮೇಠಿಯ ಕೊರ್ವಾ ಘಟಕದಲ್ಲಿ, ಭಾರತದ ಮೊದಲ ಸಂಪೂರ್ಣ ಸ್ವದೇಶಿ ಎಕೆ ಇನ್ನೂರ ಮೂರು ರೈಫಲ್ ಶೇರ್ ಅನ್ನು, ರಕ್ಷಣಾ ಸಚಿವ ರಾಜನಾಥ್ ಸಿಂಗ್ ಶನಿವಾರ ಸ್ವೀಕರಿಸಿದರು.",
+          "caption": "At the Korwa plant in Amethi, India's first fully indigenous AK-203 rifle, 'Sher', was received by Defence Minister Rajnath Singh on Saturday.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "up",
+            "label": "Amethi",
+            "sublabel": "Korwa rifle plant",
+            "kick": "MADE-IN-INDIA AK-203"
+          }
+        },
+        {
+          "say": "ಸ್ವದೇಶಿ ಅಂಶ ಆರಂಭದ ಸುಮಾರು ಶೇಕಡಾ ಐದರಿಂದ ಈಗ ಶೇಕಡಾ ನೂರಕ್ಕೆ ಏರಿದೆ.",
+          "caption": "Indigenous content has risen from about 5% at the start to 100% now.",
+          "visual": {
+            "scene": "stat",
+            "value": 100,
+            "from": 5,
+            "suffix": "%",
+            "label": "Indian content · up from about 5%",
+            "icon": "up",
+            "kick": "5% → 100% INDIAN"
+          }
+        },
+        {
+          "say": "ಆರು ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ರೈಫಲ್‌ಗಳ ತಯಾರಿಕೆ ಯೋಜನೆಯ ಗುರಿ.",
+          "caption": "The project aims to make more than six lakh rifles.",
+          "visual": {
+            "scene": "factory",
+            "value": 600000,
+            "suffix": "+",
+            "label": "Rifles planned",
+            "kick": "6 LAKH+ RIFLES PLANNED"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Statesman, 12 Dec 2026",
+          "url": "https://www.thestatesman.com/india/ak-203-sher-india-takes-major-step-towards-defence-self-reliance-with-fully-indigenous-rifle-1503673745.html"
+        },
+        {
+          "name": "Business Today, 12 Dec 2026",
+          "url": "https://www.businesstoday.in/india/story/indias-first-fully-indigenous-ak-203-rifle-sher-unveiled-nearly-100-msmes-power-manufacturing-572786-2026-12-12"
+        },
+        {
+          "name": "The Defense Post, 12 Dec 2026",
+          "url": "https://thedefensepost.com/2026/12/12/india-builds-first-fully-indigenous-ak-203-assault-rifle/"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Mekedatu: CM says Kumaraswamy is misleading people",
+      "narration": [
+        {
+          "say": "ಮೇಕೆದಾಟು ಯೋಜನೆ ಬಗ್ಗೆ ಕೇಂದ್ರ ಸಚಿವ ಕುಮಾರಸ್ವಾಮಿ ಜನರನ್ನು ದಾರಿ ತಪ್ಪಿಸುತ್ತಿದ್ದಾರೆ ಎಂದು, ಮುಖ್ಯಮಂತ್ರಿ ಶಿವಕುಮಾರ್ ಶನಿವಾರ ಬೆಳಗಾವಿಯಲ್ಲಿ ಹೇಳಿದರು.",
+          "caption": "On the Mekedatu project, Union Minister Kumaraswamy is misleading people, CM Shivakumar said in Belagavi on Saturday.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Shivakumar",
+            "quote": "Kumaraswamy is misleading people on Mekedatu",
+            "kick": "MEKEDATU ROW"
+          }
+        },
+        {
+          "say": "ನ್ಯಾಯಾಲಯದ ಆದೇಶದಂತೆ ತಮಿಳುನಾಡಿಗೆ ನೂರ ಎಪ್ಪತ್ತೇಳು ಟಿಎಂಸಿ ನೀರು ಬಿಡಬೇಕು ಎಂದೂ ಅವರು ಹೇಳಿದರು.",
+          "caption": "As per the court order, 177 TMC of water must be released to Tamil Nadu, he also said.",
+          "visual": {
+            "scene": "stat",
+            "value": 177,
+            "from": 0,
+            "suffix": " TMC",
+            "label": "Release to Tamil Nadu",
+            "icon": "water",
+            "kick": "177 TMC FOR TAMIL NADU"
+          }
+        },
+        {
+          "say": "ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಆದೇಶವೇ ಯೋಜನೆಗೆ ರಕ್ಷಣೆ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಹೇಳಿದರೆ, ಅವರ ಮಾತು ತಮಿಳುನಾಡಿಗೆ ಮತ್ತೊಂದು ಅಸ್ತ್ರ ಎಂದು ಕುಮಾರಸ್ವಾಮಿ ಆಕ್ಷೇಪಿಸಿದ್ದಾರೆ.",
+          "caption": "The CM says the Supreme Court order itself protects the project, while Kumaraswamy objected that his remarks are another weapon for Tamil Nadu.",
+          "visual": {
+            "scene": "debate",
+            "left": "CM Shivakumar",
+            "left_quote": "SC order protects the project",
+            "right": "Kumaraswamy",
+            "right_quote": "Another weapon for Tamil Nadu",
+            "kick": "TWO VIEWS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Bengaluru Live, 12 Dec 2026",
+          "url": "https://thebengalurulive.com/mekedatu-cm-shivakumar-kumaraswamy-misleading-177-tmc-tamil-nadu-supreme-court-belagavi/"
+        },
+        {
+          "name": "Public TV English, 12 Dec 2026",
+          "url": "https://english.publictv.in/kumaraswamy-misleading-people-on-mekedatu-issue-cm-shivakumar/"
+        },
+        {
+          "name": "National Herald, 12 Dec 2026",
+          "url": "https://www.nationalheraldindia.com/national/karnataka-will-honour-tamil-nadu-water-commitment-says-shivakumar-amid-mekedatu-row"
+        },
+        {
+          "name": "Social News XYZ (IANS), 12 Dec 2026",
+          "url": "https://www.socialnews.xyz/2026/12/12/kumaraswamy-misleading-people-on-mekedatu-project-shivakumar/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Lakshya Sen loses BWF Finals semi to Antonsen",
+      "narration": [
+        {
+          "say": "ವರ್ಲ್ಡ್ ಟೂರ್ ಫೈನಲ್ಸ್ ಸೆಮಿಫೈನಲ್‌ನಲ್ಲಿ, ಲಕ್ಷ್ಯ ಸೇನ್ ಡೆನ್ಮಾರ್ಕ್‌ನ ಆಂಡರ್ಸ್ ಆಂಟನ್ಸೆನ್ ವಿರುದ್ಧ, ಹನ್ನೊಂದಕ್ಕೆ ಇಪ್ಪತ್ತೊಂದು, ಹನ್ನೆರಡಕ್ಕೆ ಇಪ್ಪತ್ತೊಂದು ಅಂತರದಲ್ಲಿ ಸೋತರು.",
+          "caption": "In the World Tour Finals semi-final, Lakshya Sen lost to Denmark's Anders Antonsen 11–21, 12–21.",
+          "visual": {
+            "scene": "sport",
+            "sport": "badminton",
+            "score": "11–21 · 12–21",
+            "kick": "LAKSHYA OUT IN SEMIS"
+          }
+        },
+        {
+          "say": "ಈ ವರ್ಷ ಬಿಡಬ್ಲ್ಯೂಎಫ್ ವರ್ಲ್ಡ್ ಟೂರ್‌ನಲ್ಲಿ ಭಾರತ ಒಂಬತ್ತು ಪ್ರಶಸ್ತಿ ಗೆದ್ದಿದೆ.",
+          "caption": "India won nine titles on the BWF World Tour this year.",
+          "visual": {
+            "scene": "trophy",
+            "big": "9",
+            "label": "Titles in 2026 · plus 6 silvers",
+            "stars": 3,
+            "kick": "INDIA'S 9 TITLES IN 2026"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "IANS Live, 12 Dec 2026",
+          "url": "https://ianslive.in/world-tour-finals-lakshya-bows-out-to-antonsen-in-semis-india-sign-off-with-nine-titles-in-2026--20261212220056"
+        },
+        {
+          "name": "The Bridge, 12 Dec 2026",
+          "url": "https://thebridge.in/badminton/bwf-world-tour-finals-semifinals-live-blog-lakshya-sen-58672"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 13 Dec 2026 | India-Canada Trade Deal, Mekedatu Row #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. India-Canada: PM Narendra Modi and Canadian PM Mark Carney held talks in Ottawa on Saturday, December 12, and the two countries concluded negotiations on a Comprehensive Economic Partnership Agreement (CEPA), which they aim to sign in 2027. Carney said tariffs on more than 95% of trade would be reduced or eliminated. The two sides also signed agreements including a defence cooperation arrangement.\n2. Karnataka: CM D K Shivakumar laid the foundation stone of Greenko's Rs 11,400 crore integrated renewable energy project at Karlakatti in Belagavi district on December 12. The 1,600 MW project combines 1,000 MW of solar and 400 MW of wind power with pumped storage, is expected to create about 3,000 jobs during construction and about 300 during operation, and is targeted to be operational in 2028.\n3. Defence: Defence Minister Rajnath Singh received 'Sher', India's first fully indigenous AK-203 rifle, at the Indo-Russian Rifles Private Limited plant at Korwa in Amethi, Uttar Pradesh, on December 12. Indigenous content has risen from about 5% at the start of production to 100%, with nearly 100 Indian MSMEs involved. Large-scale production follows successful Army trials, and the project aims to produce more than six lakh rifles.\n4. Karnataka: in Belagavi on December 12, CM D K Shivakumar said Union Minister H D Kumaraswamy was misleading people on the Mekedatu project. He said 177 TMC of water has to be released to Tamil Nadu as per the court order, that the balancing reservoir would let upstream water be used for Mandya, Mysuru, Tumakuru and Hassan, and that the Supreme Court order itself is legal protection for the project. Kumaraswamy had objected that the CM's remarks gave Tamil Nadu 'another weapon' against Karnataka.\n5. Badminton: at the BWF World Tour Finals in Hangzhou on December 12, Lakshya Sen lost his semi-final to Denmark's Anders Antonsen 11-21, 12-21, after topping Group B unbeaten. India ended the 2026 BWF World Tour season with nine titles and six silver medals.",
+    "tags": [
+      "India Canada trade deal",
+      "CEPA",
+      "Mark Carney",
+      "Greenko Belagavi",
+      "Karnataka renewable energy",
+      "AK-203 Sher",
+      "Rajnath Singh",
+      "Mekedatu",
+      "D K Shivakumar",
+      "H D Kumaraswamy",
+      "Lakshya Sen",
+      "BWF World Tour Finals"
+    ]
+  }
+}
