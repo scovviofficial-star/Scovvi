@@ -1,0 +1,316 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-13",
+  "date_label": "SUN · 13 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "world",
+      "headline": "India, Canada conclude talks on a big trade deal",
+      "narration": [
+        {
+          "say": "ప్రధాని నరేంద్ర మోదీ కెనడా పర్యటనలో, భారత్, కెనడా మధ్య సమగ్ర వాణిజ్య ఒప్పందం చర్చలు శనివారం పూర్తయ్యాయి.",
+          "caption": "During PM Narendra Modi's Canada visit, India and Canada completed talks on a comprehensive trade deal on Saturday.",
+          "visual": {
+            "scene": "handshake",
+            "kick": "INDIA–CANADA TRADE DEAL"
+          }
+        },
+        {
+          "say": "తొంభై ఐదు శాతానికి పైగా వాణిజ్యంపై సుంకాలు తగ్గుతాయి, లేదా పూర్తిగా రద్దవుతాయని కెనడా ప్రధాని మార్క్ కార్నీ చెప్పారు.",
+          "caption": "Tariffs on more than 95% of trade will be cut or removed, Canadian PM Mark Carney said.",
+          "visual": {
+            "scene": "stat",
+            "text": "95%+",
+            "label": "Of trade: tariffs cut or removed",
+            "icon": "down",
+            "kick": "TARIFFS CUT ON 95%+ OF TRADE"
+          }
+        },
+        {
+          "say": "రక్షణ, ఆవిష్కరణ రంగాల్లో సహకార ఒప్పందాలపై కూడా సంతకాలు జరిగాయి, రెండు వేల ముప్పై నాటికి వాణిజ్యాన్ని రెట్టింపు కన్నా ఎక్కువ చేయడమే లక్ష్యం.",
+          "caption": "Defence and innovation cooperation pacts were also signed, and the aim is to more than double trade by 2030.",
+          "visuals": [
+            {
+              "scene": "warship",
+              "big": "PACT",
+              "label": "Defence cooperation signed",
+              "kick": "DEFENCE PACT SIGNED"
+            },
+            {
+              "scene": "stat",
+              "value": 49,
+              "prefix": "$",
+              "suffix": " bn",
+              "label": "Trade target by 2030",
+              "icon": "up",
+              "kick": "TRADE TO MORE THAN DOUBLE"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBS News (AP), 12 Dec 2026",
+          "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"
+        },
+        {
+          "name": "BNN Bloomberg (The Canadian Press), 12 Dec 2026",
+          "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/12/canada-india-conclude-trade-talks-ink-defence-deal-as-narendra-modi-visits-ottawa/"
+        },
+        {
+          "name": "DD India, 12 Dec 2026",
+          "url": "https://ddindia.co.in/2026/12/pm-modi-arrives-in-ottawa-as-stage-is-set-for-further-strengthening-india-canada-bilateral-ties/"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Naidu: steps taken for 35 industries in Kuppam",
+      "narration": [
+        {
+          "say": "ముఖ్యమంత్రి చంద్రబాబు నాయుడు శనివారం కుప్పంలో మాట్లాడుతూ, అక్కడ పది వేల మూడు వందల కోట్ల రూపాయలతో ముప్పై ఐదు పరిశ్రమల ఏర్పాటుకు చర్యలు తీసుకున్నామని చెప్పారు.",
+          "caption": "Speaking in Kuppam on Saturday, CM Chandrababu Naidu said that, with ₹10,300 crore, steps have been taken to set up 35 industries there.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Kuppam",
+              "sublabel": "Chittoor district · 12 Dec",
+              "kick": "NAIDU IN KUPPAM"
+            },
+            {
+              "scene": "money",
+              "amount": 10300,
+              "suffix": " cr",
+              "label": "35 industries in Kuppam",
+              "backdrop": "village",
+              "kick": "₹10,300 CRORE"
+            }
+          ]
+        },
+        {
+          "say": "వీటితో నలభై వేల ఎనిమిది వందల మందికి ప్రత్యక్షంగా, మరో నలభై ఎనిమిది వేల మందికి పరోక్షంగా ఉపాధి లభిస్తుందని అంచనా.",
+          "caption": "These are expected to give direct jobs to 40,800 people and indirect jobs to 48,000 more.",
+          "visual": {
+            "scene": "factory",
+            "value": 40800,
+            "label": "Direct jobs · 48,000 more indirect",
+            "kick": "40,800 DIRECT JOBS"
+          }
+        },
+        {
+          "say": "పారదర్శకత కోసం, రెవెన్యూ, రిజిస్ట్రేషన్ శాఖల్లో త్వరలో పాస్ పోర్ట్ తరహా రిజిస్ట్రేషన్ విధానం తీసుకొస్తామని కూడా ఆయన తెలిపారు.",
+          "caption": "For transparency, he also said a passport-style registration system will soon come to the revenue and registration departments.",
+          "visual": {
+            "scene": "speaker",
+            "who": "CM Naidu",
+            "quote": "Passport-style registration system coming soon",
+            "kick": "PASSPORT-STYLE REGISTRATION"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI), 12 Dec 2026",
+          "url": "https://theprint.in/india/initiated-steps-to-establish-35-industries-with-rs-10300-cr-in-kuppam-andhra-cm/3125017/"
+        },
+        {
+          "name": "The Hans India, 13 Dec 2026",
+          "url": "https://www.thehansindia.com/andhra-pradesh/passport-style-registration-system-in-ap-soon-cm-naidu-1151065"
+        },
+        {
+          "name": "Deccan Chronicle, 12 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-passport-style-system-for-land-records-2013349"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Hosts Telangana win first Khelo India gold in the pool",
+      "narration": [
+        {
+          "say": "హైదరాబాద్ లో జరుగుతున్న ఖేలో ఇండియా యూత్ గేమ్స్ లో, ఆతిథ్య తెలంగాణ శనివారం తొలి బంగారు పతకం గెలుచుకుంది.",
+          "caption": "At the Khelo India Youth Games in Hyderabad, host Telangana won its first gold medal on Saturday.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "tg",
+            "label": "Hyderabad",
+            "sublabel": "Khelo India Youth Games · Day 2",
+            "kick": "FIRST GOLD FOR THE HOSTS"
+          }
+        },
+        {
+          "say": "స్విమ్మర్ బగ్గు గౌతమ్, పురుషుల యాభై మీటర్ల బటర్ ఫ్లై ఈతలో, ఇరవై నాలుగు పాయింట్ ఎనిమిది ఒకటి సెకన్లలో గెలిచాడు.",
+          "caption": "Swimmer Baggu Goutham won the men's 50m butterfly in 24.81 seconds.",
+          "visual": {
+            "scene": "trophy",
+            "big": "GOLD",
+            "label": "Men's 50m butterfly · 24.81 sec",
+            "stars": 3,
+            "kick": "50M BUTTERFLY GOLD"
+          }
+        },
+        {
+          "say": "తొలి ప్రయత్నంలోనే బంగారు పతకం గెలవడం గర్వంగా ఉందని గౌతమ్ అన్నాడు.",
+          "caption": "Goutham said he is proud to win gold on his very first appearance.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Goutham",
+            "quote": "Proud to win gold on my first appearance",
+            "kick": "GOLD ON DEBUT"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today, 12 Dec 2026",
+          "url": "https://telanganatoday.com/telangana-strike-first-gold-as-swimming-stars-shine-at-khelo-india-youth-games"
+        },
+        {
+          "name": "OMMCOM News (IANS), 12 Dec 2026",
+          "url": "https://ommcomnews.com/sports-news/kiyg-telangana-2026-swimmer-baggu-goutham-clinches-first-gold-for-hosts/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "India women hold on for a draw in the Gqeberha Test",
+      "narration": [
+        {
+          "say": "దక్షిణాఫ్రికాతో జరిగిన ఏకైక మహిళల టెస్టులో, చివరి రోజు భారత్ ముందు ఇరవై ఎనిమిది ఓవర్లలో నూట డెబ్బై ఎనిమిది పరుగుల లక్ష్యం నిలిచింది.",
+          "caption": "In the one-off women's Test against South Africa, India were set 178 runs in 28 overs on the final day.",
+          "visual": {
+            "scene": "sport",
+            "sport": "cricket",
+            "score": "TARGET 178",
+            "kick": "WOMEN'S TEST, GQEBERHA"
+          }
+        },
+        {
+          "say": "ఐదు వికెట్లకు ఎనభై ఐదు పరుగులతో కష్టాల్లో పడినా, హర్మన్ ప్రీత్ కౌర్, స్నేహ్ రాణా క్రీజులో నిలిచి మ్యాచ్ ను డ్రా చేశారు.",
+          "caption": "Though India slipped to 85 for 5, Harmanpreet Kaur and Sneh Rana held on to draw the match.",
+          "visual": {
+            "scene": "stat",
+            "text": "103/6",
+            "label": "India hold on · match drawn",
+            "icon": "people",
+            "kick": "A DRAMATIC DRAW"
+          }
+        },
+        {
+          "say": "మొదటి ఇన్నింగ్స్ లో హర్మన్ ప్రీత్ నూట ముప్పై ఒక్క పరుగులు చేసి, తన తొలి టెస్టు సెంచరీ సాధించింది.",
+          "caption": "In the first innings, Harmanpreet scored 131, her first Test century.",
+          "visual": {
+            "scene": "trophy",
+            "big": "131",
+            "label": "Harmanpreet's first Test century",
+            "stars": 3,
+            "kick": "MAIDEN TEST HUNDRED"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald, 12 Dec 2026",
+          "url": "https://www.deccanherald.com/sports/cricket/india-south-africa-settle-for-draw-in-one-off-womens-test-4252105"
+        },
+        {
+          "name": "Outlook India, 12 Dec 2026",
+          "url": "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-4-live-score-updates-scorecard-latest-commentary"
+        }
+      ]
+    },
+    {
+      "category": "science",
+      "headline": "Geminid meteor shower peaks tonight",
+      "narration": [
+        {
+          "say": "జెమినిడ్ ఉల్కాపాతం, ఇవాళ రాత్రి నుంచి సోమవారం తెల్లవారుజాము వరకు గరిష్ఠ స్థాయికి చేరుతుంది.",
+          "caption": "The Geminid meteor shower peaks from tonight into early Monday morning.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "13",
+            "event": "Geminids peak · Dec 13–14 night",
+            "decor": "none",
+            "kick": "METEOR SHOWER TONIGHT"
+          }
+        },
+        {
+          "say": "చీకటి ఆకాశంలో గంటకు నూట ఇరవై వరకు ఉల్కలు కనిపించవచ్చు, తెల్లవారుజామున రెండు నుంచి మూడు గంటల మధ్య మంచి సమయం.",
+          "caption": "Under dark skies, up to 120 meteors an hour may be seen; 2 to 3 AM is the best time.",
+          "visual": {
+            "scene": "stat",
+            "value": 120,
+            "label": "Meteors an hour · ideal dark skies",
+            "icon": "globe",
+            "kick": "UP TO 120 AN HOUR"
+          }
+        },
+        {
+          "say": "హైదరాబాద్ వాసులకు, వికారాబాద్ లోని అనంతగిరి హిల్స్, ఘట్కేసర్, పోచారం వంటి శివారు ప్రాంతాలు అనువైనవి.",
+          "caption": "For Hyderabad, outskirts like Ananthagiri Hills in Vikarabad, Ghatkesar and Pocharam are ideal spots.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "tg",
+            "label": "Near Hyderabad",
+            "sublabel": "Vikarabad · Ghatkesar · Pocharam",
+            "kick": "BEST SPOTS NEAR HYDERABAD"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Madhyamam, 12 Dec 2026",
+          "url": "https://madhyamamonline.com/india/geminid-meteor-shower-2026-to-peak-on-december-14-best-viewing-time-in-india-1581316"
+        },
+        {
+          "name": "The Sunday Guardian, 12 Dec 2026",
+          "url": "https://sundayguardianlive.com/trending/geminid-meteor-shower-2026-when-will-it-peak-in-india-and-can-you-watch-it-from-your-city-check-date-and-time-visibility-best-viewing-tips-and-more-335020/"
+        },
+        {
+          "name": "NewsBricks, 3 Dec 2026",
+          "url": "https://www.newsbricks.com/science/geminid-meteor-shower-2026-date-time-view-spots"
+        },
+        {
+          "name": "Telangana Today, 10 Dec 2026",
+          "url": "https://telanganatoday.com/hyderabad-gears-up-for-geminid-meteor-shower-on-december-13-and-14"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 13 Dec 2026 | India-Canada Trade Deal, Telangana Gold, Geminids #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. India and Canada concluded negotiations on a comprehensive trade agreement on Saturday, 12 December, during PM Narendra Modi's visit to Ottawa. Canadian PM Mark Carney said it will reduce or eliminate tariffs on more than 95% of trade. The two countries also signed agreements to cooperate in defence and innovation, and aim to more than double trade in goods and services to $49 billion by 2030. Modi heads next to the G20 leaders' summit in Miami.\n2. Andhra Pradesh CM N. Chandrababu Naidu said in Kuppam on Saturday that over the past two and a half years the government has taken steps to set up 35 industries in Kuppam with investments worth Rs 10,300 crore, expected to provide direct employment to 40,800 people and indirect employment to 48,000 more. He also said a passport-style registration system would soon be introduced in the revenue and registration departments to improve transparency.\n3. At the Khelo India Youth Games in Hyderabad, swimmer Baggu Goutham Shashi Vardhan Naidu won host Telangana's first gold on Saturday, taking the men's 50m butterfly in 24.81 seconds at the Gachibowli Swimming Complex on his first appearance at the Games.\n4. India women played out a dramatic draw in the one-off Test against South Africa in Gqeberha. Set 178 in 28 overs, India slipped to 85 for 5 before Harmanpreet Kaur and Sneh Rana played out the remaining overs, finishing on 103 for 6. Harmanpreet had scored 131 in the first innings, her first Test century.\n5. The Geminid meteor shower peaks overnight from 13 to 14 December. Under clear, dark skies up to 120 meteors an hour can be seen at the peak, and the best viewing window in India is between 2 am and 3 am on 14 December. Around Hyderabad, Ananthagiri Hills in Vikarabad, Ghatkesar and Pocharam are suggested skywatching spots.",
+    "tags": [
+      "India Canada trade deal",
+      "Modi Carney",
+      "Chandrababu Naidu",
+      "Kuppam",
+      "Andhra Pradesh industries",
+      "Khelo India Youth Games 2026",
+      "Telangana gold",
+      "Hyderabad",
+      "Harmanpreet Kaur",
+      "India women Test",
+      "Geminid meteor shower 2026",
+      "Geminids India"
+    ]
+  }
+}
