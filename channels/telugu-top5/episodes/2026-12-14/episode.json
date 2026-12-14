@@ -1,0 +1,340 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-14",
+  "date_label": "MON · 14 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "sports",
+      "headline": "Kohli, Rohit tons in vain as Sri Lanka win in Vizag",
+      "narration": [
+        {
+          "say": "విశాఖపట్నంలో శ్రీలంకతో మొదటి వన్డేలో, విరాట్ కోహ్లీ నూట ముప్పై ఆరు, రోహిత్ శర్మ నూట పదహారు పరుగులతో సెంచరీలు చేశారు.",
+          "caption": "In the first ODI against Sri Lanka in Visakhapatnam, Virat Kohli (136) and Rohit Sharma (116) both hit centuries.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Visakhapatnam",
+              "sublabel": "1st ODI · India vs Sri Lanka",
+              "kick": "TWIN TONS IN VIZAG"
+            },
+            {
+              "scene": "trophy",
+              "big": "2 TONS",
+              "label": "Kohli 136 · Rohit 116",
+              "stars": 3,
+              "kick": "KOHLI 136, ROHIT 116"
+            }
+          ]
+        },
+        {
+          "say": "అయినా, చివరి ఓవర్లలో వరుసగా వికెట్లు కోల్పోయిన భారత్, మూడు వందల నలభై పరుగులకు ఆలౌట్ అయింది.",
+          "caption": "But losing wickets in quick succession in the final overs, India were all out for 340.",
+          "visual": {
+            "scene": "stat",
+            "value": 340,
+            "label": "India all out in 49.5 overs",
+            "icon": "down",
+            "kick": "LATE COLLAPSE"
+          }
+        },
+        {
+          "say": "కుశాల్ మెండిస్ నూట ఇరవై మూడు, పవన్ రత్నాయకే నూట పంతొమ్మిది పరుగులు చేయడంతో, శ్రీలంక ఆరు వికెట్ల తేడాతో గెలిచింది.",
+          "caption": "With Kusal Mendis making 123 and Pavan Rathnayake 119, Sri Lanka won by six wickets.",
+          "visual": {
+            "scene": "sport",
+            "sport": "cricket",
+            "score": "SL 345/4",
+            "kick": "SRI LANKA WIN BY 6 WICKETS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald (PTI), 13 Dec 2026",
+          "url": "https://www.deccanherald.com/sports/cricket/virat-kohli-rohit-sharma-tons-go-in-vain-as-sri-lanka-thrash-india-by-six-wickets-4252939"
+        },
+        {
+          "name": "The Tribune (PTI), 13 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/cricket/kohli-rohit-tons-go-in-vain-as-sri-lanka-thrash-india-by-six-wickets-in-first-odi"
+        },
+        {
+          "name": "VAVEL, 13 Dec 2026",
+          "url": "https://www.vavel.com/en/cricket/2026/12/13/1283508-india-vs-sri-lanka-1st-odi-cricket-live-latest-score-wickets-and-updates.html"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "30,129 local leaders invited to Amaravati meet today",
+      "narration": [
+        {
+          "say": "అమరావతిలో ఇవాళ, స్థానిక నాయకత్వం, స్వర్ణాంధ్ర రెండు వేల నలభై ఏడు పేరుతో, స్థానిక సంస్థల ప్రజాప్రతినిధుల సదస్సు జరగనుంది.",
+          "caption": "In Amaravati today, a conference of local body representatives, titled Local Leadership – Swarnandhra 2047, is scheduled.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ap",
+            "label": "Amaravati",
+            "sublabel": "Capital Parade Grounds · 14 Dec",
+            "kick": "LOCAL LEADERS MEET TODAY"
+          }
+        },
+        {
+          "say": "రాష్ట్రం నలుమూలల నుంచి ముప్పై వేల నూట ఇరవై తొమ్మిది మంది ప్రజాప్రతినిధులను ఆహ్వానించారు.",
+          "caption": "From across the state, 30,129 elected representatives have been invited.",
+          "visual": {
+            "scene": "stat",
+            "value": 30129,
+            "label": "Local body representatives invited",
+            "icon": "people",
+            "kick": "30,129 INVITED"
+          }
+        },
+        {
+          "say": "ముఖ్యమంత్రి చంద్రబాబు నాయుడు, కేంద్ర మంత్రి జేపీ నడ్డా, ఉప ముఖ్యమంత్రి పవన్ కళ్యాణ్ ప్రసంగించనున్నారు.",
+          "caption": "CM Chandrababu Naidu, Union Minister J.P. Nadda and Deputy CM Pawan Kalyan are scheduled to speak.",
+          "visual": {
+            "scene": "speaker",
+            "who": "CM Naidu",
+            "quote": "Agenda: stronger local bodies for Swarnandhra 2047",
+            "kick": "TOP LEADERS TO SPEAK"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle, 13 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-to-spell-out-roadmap-for-stronger-local-governance-at-amaravati-conclave-2013622"
+        },
+        {
+          "name": "AP7AM (IANS), 13 Dec 2026",
+          "url": "https://www.ap7am.com/en/141312/local-body-representatives-from-across-andhra-to-attend-amaravati-conference-on-monday"
+        },
+        {
+          "name": "UNI, 13 Dec 2026",
+          "url": "https://www.uniindia.com/south-india/event-ap-conference/276251"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Telangana: 18 lakh families yet to join ₹5 lakh cover",
+      "narration": [
+        {
+          "say": "తెలంగాణలో ఇందిరమ్మ కుటుంబ జీవిత బీమా పథకం కింద, అర్హులైన కుటుంబాలకు ఐదు లక్షల రూపాయల జీవిత బీమా లభిస్తుంది.",
+          "caption": "In Telangana, under the Indiramma family life insurance scheme, eligible families get ₹5 lakh life cover.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "tg",
+              "label": "Telangana",
+              "sublabel": "Indiramma life insurance",
+              "kick": "₹5 LAKH LIFE COVER"
+            },
+            {
+              "scene": "money",
+              "amount": 5,
+              "suffix": " lakh",
+              "label": "Life cover per eligible family",
+              "backdrop": "village",
+              "kick": "LIFE COVER PER FAMILY"
+            }
+          ]
+        },
+        {
+          "say": "అయితే, ఇంకా పద్దెనిమిది లక్షల కుటుంబాలు నమోదు చేసుకోవాల్సి ఉందని, అధికారులు ఆదివారం ముఖ్యమంత్రి రేవంత్ రెడ్డికి తెలిపారు.",
+          "caption": "But 18 lakh families are yet to enrol, officials told CM Revanth Reddy on Sunday.",
+          "visual": {
+            "scene": "stat",
+            "value": 18,
+            "suffix": " lakh",
+            "label": "Families yet to enrol",
+            "icon": "people",
+            "kick": "18 LAKH YET TO ENROL"
+          }
+        },
+        {
+          "say": "డిసెంబర్ పద్దెనిమిది లోగా అర్హులైన అందరినీ నమోదు చేయాలని ఆయన ఆదేశించారు.",
+          "caption": "By December 18, every eligible family must be enrolled, he ordered.",
+          "visuals": [
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "18",
+              "event": "Enrolment deadline",
+              "decor": "none",
+              "kick": "DEADLINE: DEC 18"
+            },
+            {
+              "scene": "speaker",
+              "who": "CM Revanth",
+              "quote": "No eligible family should be left out",
+              "kick": "NO FAMILY LEFT OUT"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle, 14 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/cm-revanth-sets-dec-18-deadline-for-ikjb-insurance-enrolment-2013649"
+        },
+        {
+          "name": "The Hans India, 14 Dec 2026",
+          "url": "https://www.thehansindia.com/news/cities/hyderabad/no-eligible-family-should-be-left-out-of-indiramma-bima-scheme-cm-revanth-1151298"
+        },
+        {
+          "name": "RTV English, 13 Dec 2026",
+          "url": "https://english.rtvlive.com/enrol-all-eligible-families-under-indiramma-life-insurance-by-december-18-cm-revanth/"
+        }
+      ]
+    },
+    {
+      "category": "defence",
+      "headline": "₹500 crore military drone hub launched at IIT Kanpur",
+      "narration": [
+        {
+          "say": "రక్షణ మంత్రి రాజ్ నాథ్ సింగ్ ఆదివారం ఐఐటీ కాన్పూర్ లో, జాతీయ సైనిక డ్రోన్ టెక్నాలజీ హబ్ ను ప్రారంభించారు.",
+          "caption": "Defence Minister Rajnath Singh on Sunday, at IIT Kanpur, launched a National Military Drone Technology Hub.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "up",
+              "label": "IIT Kanpur",
+              "sublabel": "Uttar Pradesh · 13 Dec",
+              "kick": "MILITARY DRONE HUB"
+            },
+            {
+              "scene": "tech",
+              "kick": "NATIONAL DRONE TECH HUB"
+            }
+          ]
+        },
+        {
+          "say": "దీని కోసం రక్షణ మంత్రిత్వ శాఖ, ప్రారంభ నిధిగా ఐదు వందల కోట్ల రూపాయలు మంజూరు చేసింది.",
+          "caption": "For this, the Defence Ministry has sanctioned ₹500 crore as initial funding.",
+          "visual": {
+            "scene": "money",
+            "amount": 500,
+            "suffix": " cr",
+            "label": "Initial funding · Defence Ministry",
+            "backdrop": "city",
+            "kick": "₹500 CRORE"
+          }
+        },
+        {
+          "say": "సైనిక దళాలు, డీఆర్డీవో, పరిశ్రమలు, స్టార్టప్ లు కలిసి, దేశీయ డ్రోన్ టెక్నాలజీలను అభివృద్ధి చేయడమే దీని లక్ష్యం.",
+          "caption": "The armed forces, DRDO, industry and startups working together to develop indigenous drone technology is its aim.",
+          "visual": {
+            "scene": "handshake",
+            "kick": "MADE-IN-INDIA DRONES"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard, 13 Dec 2026",
+          "url": "https://www.business-standard.com/external-affairs-defence-security/news/rajnath-singh-up-cm-launch-military-drone-technology-hub-at-iit-kanpur-126121300568_1.html"
+        },
+        {
+          "name": "India Blooms, 13 Dec 2026",
+          "url": "https://www.indiablooms.com/news/rs-500-crore-for-indias-drone-warfare-push-defence-minister-rajnath-singh-launches-defence-hub-at-iit-kanpur/details"
+        },
+        {
+          "name": "Bharat Shakti, 13 Dec 2026",
+          "url": "https://bharatshakti.in/rajnath-singh-launches-rs-500-crore-military-drone-technology-hub-at-iit-kanpur/"
+        }
+      ]
+    },
+    {
+      "category": "weather",
+      "headline": "Colder nights and dense fog ahead for north India",
+      "narration": [
+        {
+          "say": "ఐఎండీ ప్రకారం, వాయువ్య భారతంలో డిసెంబర్ పదిహేను వరకు కనిష్ఠ ఉష్ణోగ్రతలు మూడు నుంచి నాలుగు డిగ్రీలు తగ్గే అవకాశం ఉంది.",
+          "caption": "According to IMD, minimum temperatures in northwest India are likely to fall by 3 to 4 degrees until December 15.",
+          "visuals": [
+            {
+              "scene": "weather",
+              "kind": "cold",
+              "kick": "COLDER NIGHTS AHEAD"
+            },
+            {
+              "scene": "stat",
+              "text": "3–4°C",
+              "label": "Likely fall in night temperatures",
+              "icon": "down",
+              "kick": "DOWN BY 3–4°C"
+            }
+          ]
+        },
+        {
+          "say": "హిమాచల్ ప్రదేశ్, ఉత్తరాఖండ్, రాజస్థాన్ లలో కొన్ని చోట్ల చలిగాలులు వీచే అవకాశం ఉంది.",
+          "caption": "Cold wave conditions are likely in some parts of Himachal Pradesh, Uttarakhand and Rajasthan.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "hp",
+            "label": "Himachal Pradesh",
+            "sublabel": "Also Uttarakhand · Rajasthan",
+            "kick": "COLD WAVE ALERT"
+          }
+        },
+        {
+          "say": "పంజాబ్, హర్యానా, చండీగఢ్, ఢిల్లీలోని కొన్ని ప్రాంతాల్లో, ఇవాళ చాలా దట్టమైన పొగమంచు కమ్ముకునే అవకాశం ఉంది.",
+          "caption": "In parts of Punjab, Haryana, Chandigarh and Delhi, very dense fog is likely today.",
+          "visual": {
+            "scene": "stat",
+            "text": "DENSE FOG",
+            "label": "Punjab · Haryana · Chandigarh · Delhi",
+            "icon": "car",
+            "kick": "VERY DENSE FOG TODAY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Week, 13 Dec 2026",
+          "url": "https://www.theweek.in/news/india/2026/12/13/cold-wave-awaits-northwest-india-dense-fog-in-northeast-what-imd-weather-bulletin.html"
+        },
+        {
+          "name": "India.com, 13 Dec 2026",
+          "url": "https://www.india.com/news/india/weather-tomorrow-december-14-imd-forecasts-dense-fog-cold-wave-in-jharkhand-odisha-west-bengal-punjab-haryana-chandigarh-8552833/"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 14 Dec 2026 | Kohli-Rohit Tons in Vain, Amaravati Meet, Drone Hub #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. Sri Lanka beat India by six wickets in the first ODI in Visakhapatnam on Sunday, 13 December. Virat Kohli (136 off 96 balls) and Rohit Sharma (116 off 108) added 230 for the second wicket, but India lost their last seven wickets late and were bowled out for 340 in 49.5 overs. Kusal Mendis (123) and Pavan Rathnayake (119) led Sri Lanka to 345 for 4 in 42.1 overs. Sri Lanka lead the three-match series 1-0; the second ODI is in Bengaluru on Wednesday.\n2. Andhra Pradesh holds a 'Local Leadership - Swarnandhra 2047' conference at the Capital Parade Grounds in Amaravati today, Monday 14 December. 30,129 newly elected local body representatives have been invited, with special buses arranged from across the state. CM N. Chandrababu Naidu, Union Minister J.P. Nadda, Deputy CM Pawan Kalyan and Minister Nara Lokesh are scheduled to address the gathering, followed by an orientation and training programme.\n3. Telangana CM Revanth Reddy ordered officials to enrol every eligible family in the Indiramma Kutumba Jeevitha Bima scheme before registration closes on 18 December. The scheme gives Rs 5 lakh life cover, with the state paying the premium. Officials told the CM at a review on Sunday that about 18 lakh families are yet to register; he asked for a focus on urban areas and areas with low enrolment.\n4. Defence Minister Rajnath Singh and UP CM Yogi Adityanath launched the National Military Drone Technology Hub at IIT Kanpur on Sunday, with initial funding of Rs 500 crore from the Ministry of Defence. The hub brings together the armed forces, DRDO, defence agencies, industry, startups and academia to develop indigenous military drone and counter-drone technologies.\n5. IMD says minimum temperatures in northwest India are likely to fall gradually by 3-4 degrees Celsius until 15 December. Cold wave conditions are likely in isolated pockets of Himachal Pradesh (13-14 December), Uttarakhand (14-15 December) and Rajasthan (15-16 December), and dense to very dense fog is likely in isolated pockets of Punjab, Haryana, Chandigarh and Delhi on 14 December.",
+    "tags": [
+      "India vs Sri Lanka",
+      "Virat Kohli",
+      "Rohit Sharma",
+      "Visakhapatnam ODI",
+      "Amaravati",
+      "Swarnandhra 2047",
+      "Indiramma insurance",
+      "Revanth Reddy",
+      "Rajnath Singh",
+      "Military drone hub",
+      "IIT Kanpur",
+      "Cold wave India"
+    ]
+  }
+}
