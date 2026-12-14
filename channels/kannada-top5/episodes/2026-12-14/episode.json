@@ -1,0 +1,305 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-14",
+  "date_label": "MON · 14 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "world",
+      "headline": "PM Modi arrives in Miami for the 21st G20 Summit",
+      "narration": [
+        {
+          "say": "ಜಿ ಇಪ್ಪತ್ತು ಶೃಂಗಸಭೆಗಾಗಿ, ಪ್ರಧಾನಿ ಮೋದಿ ಕೆನಡಾದಿಂದ ಅಮೆರಿಕದ ಮಯಾಮಿಗೆ ಆಗಮಿಸಿದ್ದಾರೆ.",
+          "caption": "For the G20 Summit, PM Modi has arrived in Miami, USA, from Canada.",
+          "visual": {
+            "scene": "transport",
+            "mode": "plane",
+            "kick": "PM MODI LANDS IN MIAMI"
+          }
+        },
+        {
+          "say": "ಇಂದು ಮತ್ತು ನಾಳೆ ನಡೆಯುವ ಇಪ್ಪತ್ತೊಂದನೇ ಶೃಂಗಸಭೆಯ ಮೂರೂ ಅಧಿವೇಶನಗಳಲ್ಲಿ ಅವರು ಮಾತನಾಡಲಿದ್ದಾರೆ.",
+          "caption": "Today and tomorrow, at all three sessions of the 21st summit, he will speak.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "14–15",
+            "event": "21st G20 Summit · Miami",
+            "kick": "21ST G20 SUMMIT"
+          }
+        },
+        {
+          "say": "ಅಮೆರಿಕದ ಜೊತೆಗಿನ ವ್ಯಾಪಾರ ಮಾತುಕತೆಯಲ್ಲಿ ಪ್ರಗತಿಯ ನಿರೀಕ್ಷೆ ಇದೆ.",
+          "caption": "Progress is expected in trade talks with the US.",
+          "visual": {
+            "scene": "handshake",
+            "left": "",
+            "right": "",
+            "kick": "INDIA–US TRADE TALKS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "IANS Live, 14 Dec 2026",
+          "url": "https://ianslive.in/pm-modi-arrives-in-miami-for-g20-summit--20261214003902"
+        },
+        {
+          "name": "News Today, 14 Dec 2026",
+          "url": "https://newstodaynet.com/2026/12/14/pm-modi-arrives-in-miami-for-21st-g20-leaders-summit-holds-bilateral-talks/"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Committee to study jobs quota for Kannadigas: CM",
+      "narration": [
+        {
+          "say": "ಖಾಸಗಿ ಕಂಪನಿಗಳಲ್ಲಿ ಕನ್ನಡಿಗರಿಗೆ ಉದ್ಯೋಗ ಮೀಸಲಾತಿ ಬೇಡಿಕೆಯ ಅಧ್ಯಯನಕ್ಕೆ ಸಮಿತಿ ರಚಿಸಲಾಗುವುದು ಎಂದು, ಮುಖ್ಯಮಂತ್ರಿ ಶಿವಕುಮಾರ್ ಭಾನುವಾರ ಬೆಂಗಳೂರಿನಲ್ಲಿ ಹೇಳಿದರು.",
+          "caption": "To study the demand for job reservation for Kannadigas in private companies, a committee will be formed, CM Shivakumar said in Bengaluru on Sunday.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Bengaluru",
+            "sublabel": "Jobs for Kannadigas",
+            "kick": "JOBS FOR KANNADIGAS"
+          }
+        },
+        {
+          "say": "ಕರ್ನಾಟಕ ರಕ್ಷಣಾ ವೇದಿಕೆಯ ಈ ಬೇಡಿಕೆಯಲ್ಲಿ ಐಟಿ, ಬಿಟಿ ಕಂಪನಿಗಳೂ ಸೇರಿವೆ.",
+          "caption": "This demand by Karnataka Rakshana Vedike covers IT and BT companies too.",
+          "visual": {
+            "scene": "tech",
+            "kick": "IT-BT FIRMS INCLUDED"
+          }
+        },
+        {
+          "say": "ಅಧ್ಯಯನದ ನಂತರ ಕನ್ನಡಿಗರಿಗೆ ಯಾವ ರೀತಿಯ ರಕ್ಷಣೆ ನೀಡಬಹುದು ಎಂದು ನಿರ್ಧರಿಸುತ್ತೇವೆ ಎಂದು ಅವರು ಹೇಳಿದರು.",
+          "caption": "After the study, we will decide what kind of protection can be given to Kannadigas, he said.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Shivakumar",
+            "quote": "After the study, we will decide on protection for Kannadigas"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI), 13 Dec 2026",
+          "url": "https://theprint.in/india/ktaka-to-form-committee-to-study-job-reservation-for-kannadigas-in-pvt-sector-cm-shivakumar/3125611/"
+        },
+        {
+          "name": "The Bengaluru Live, 13 Dec 2026",
+          "url": "https://thebengalurulive.com/cm-shivakumar-committee-study-job-reservation-kannadigas-private-firms/"
+        },
+        {
+          "name": "WebIndia123 (ANI), 14 Dec 2026",
+          "url": "https://news.webindia123.com/news/Articles/India/20261214/4532272.html"
+        }
+      ]
+    },
+    {
+      "category": "defence",
+      "headline": "Rajnath Singh opens military drone hub at IIT Kanpur",
+      "narration": [
+        {
+          "say": "ಕಾನ್ಪುರ ಐಐಟಿಯಲ್ಲಿ ರಾಷ್ಟ್ರೀಯ ಸೇನಾ ಡ್ರೋನ್ ತಂತ್ರಜ್ಞಾನ ಕೇಂದ್ರವನ್ನು, ರಕ್ಷಣಾ ಸಚಿವ ರಾಜನಾಥ್ ಸಿಂಗ್ ಭಾನುವಾರ ಉದ್ಘಾಟಿಸಿದರು.",
+          "caption": "At IIT Kanpur, the National Military Drone Technology Hub was inaugurated by Defence Minister Rajnath Singh on Sunday.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "up",
+            "label": "Kanpur",
+            "sublabel": "IIT Kanpur · drone hub",
+            "kick": "MILITARY DRONE HUB"
+          }
+        },
+        {
+          "say": "ಈ ಕೇಂದ್ರಕ್ಕೆ ರಕ್ಷಣಾ ಸಚಿವಾಲಯ ಆರಂಭದಲ್ಲಿ ಐದು ನೂರು ಕೋಟಿ ರೂಪಾಯಿ ಮಂಜೂರು ಮಾಡಿದೆ.",
+          "caption": "For this hub, the Defence Ministry has sanctioned an initial ₹500 crore.",
+          "visual": {
+            "scene": "money",
+            "amount": 500,
+            "suffix": " cr",
+            "label": "Initial funding · Defence Ministry",
+            "backdrop": "city",
+            "kick": "₹500 CRORE TO START"
+          }
+        },
+        {
+          "say": "ಭಾರತದ ಯುದ್ಧ ಸಿದ್ಧಾಂತಕ್ಕೆ ತಕ್ಕಂತೆ ಡ್ರೋನ್ ತಂತ್ರಜ್ಞಾನ ಬೆಳೆಯಬೇಕು ಎಂದು ಸಚಿವರು ಹೇಳಿದರು.",
+          "caption": "In line with India's warfare doctrine, drone technology must be developed, the minister said.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Rajnath",
+            "quote": "Drones must match India's warfare doctrine"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Indian Masterminds, 13 Dec 2026",
+          "url": "https://indianmasterminds.com/news/rajnath-singh-yogi-adityanath-launch-military-drone-technology-hub-iit-kanpur-258010/"
+        },
+        {
+          "name": "Social News XYZ (IANS), 13 Dec 2026",
+          "url": "https://www.socialnews.xyz/2026/12/13/rajnath-singh-inaugurates-indias-first-military-drone-technology-hub-at-iit-kanpur/"
+        },
+        {
+          "name": "Asianet Newsable (ANI), 13 Dec 2026",
+          "url": "https://newsable.asianetnews.com/india/rajnath-singh-inaugurates-national-military-drone-hub-at-iit-kanpur-articleshow-ghzoiy2"
+        },
+        {
+          "name": "Nation Press, 13 Dec 2026",
+          "url": "https://www.nationpress.com/national/rajnath-opens-military-drone-hub-at-iit-kanpur"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Karnataka drought: 226 of 240 taluks hit",
+      "narration": [
+        {
+          "say": "ಬರ ನಿರ್ವಹಣೆ ಮತ್ತು ರೈತ ಕುಟುಂಬಗಳಿಗೆ ನೆರವು ಸರ್ಕಾರದ ಆದ್ಯತೆ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಹೇಳಿದರು.",
+          "caption": "Managing the drought and supporting farm families are the government's priority, the CM said.",
+          "visual": {
+            "scene": "drought",
+            "kick": "KARNATAKA DROUGHT"
+          }
+        },
+        {
+          "say": "ಸರ್ಕಾರದ ಪ್ರಕಾರ, ಇನ್ನೂರ ನಲವತ್ತು ತಾಲೂಕುಗಳ ಪೈಕಿ ಇನ್ನೂರ ಇಪ್ಪತ್ತಾರು ಬರಪೀಡಿತವಾಗಿವೆ.",
+          "caption": "According to the government, of 240 taluks, 226 are drought-hit.",
+          "visual": {
+            "scene": "stat",
+            "value": 226,
+            "from": 0,
+            "label": "of 240 taluks declared drought-hit",
+            "icon": "water",
+            "kick": "226 OF 240 TALUKS"
+          }
+        },
+        {
+          "say": "ಮಳೆ ಶೇಕಡಾ ಮೂವತ್ತೈದು ಕೊರತೆಯಾಗಿದ್ದು, ಬೆಳೆ ನಷ್ಟ ಅರವತ್ತೆರಡು ಸಾವಿರದ ನಾನೂರ ಎಂಬತ್ತೊಂದು ಕೋಟಿ ರೂಪಾಯಿ ಎಂದು ಅಂದಾಜಿಸಲಾಗಿದೆ.",
+          "caption": "Rainfall is 35% short, and crop losses are estimated at ₹62,481 crore.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 35,
+              "from": 0,
+              "suffix": "%",
+              "label": "Rainfall deficit",
+              "icon": "down",
+              "kick": "35% LESS RAIN"
+            },
+            {
+              "scene": "money",
+              "amount": 62481,
+              "suffix": " cr",
+              "label": "Estimated crop losses",
+              "backdrop": "dry",
+              "kick": "₹62,481 CRORE LOSS"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The News Mill (ANI), 13 Dec 2026",
+          "url": "https://thenewsmill.com/2026/12/karnataka-cm-outlines-drought-relief-and-farmer-support-measures/"
+        },
+        {
+          "name": "Asianet Newsable (ANI), 13 Dec 2026",
+          "url": "https://newsable.asianetnews.com/india/dk-shivakumar-outlines-measures-to-tackle-karnataka-drought-crisis-articleshow-w2docif"
+        },
+        {
+          "name": "News Dive, 10 Dec 2026",
+          "url": "https://newsdive.net/2026/12/10/karnataka-s-crop-losses-reach-rs-62-000-crore-but-centre-offers-no-aid-deputy-cm-says/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Sri Lanka beat India by 6 wickets in 1st ODI",
+      "narration": [
+        {
+          "say": "ವಿಶಾಖಪಟ್ಟಣದಲ್ಲಿ ನಡೆದ ಮೊದಲ ಏಕದಿನ ಪಂದ್ಯದಲ್ಲಿ, ಶ್ರೀಲಂಕಾ ಭಾರತವನ್ನು ಆರು ವಿಕೆಟ್‌ಗಳಿಂದ ಸೋಲಿಸಿತು.",
+          "caption": "In the first ODI in Visakhapatnam, Sri Lanka beat India by six wickets.",
+          "visual": {
+            "scene": "sport",
+            "sport": "cricket",
+            "score": "SL 345/4",
+            "kick": "SRI LANKA WIN 1ST ODI"
+          }
+        },
+        {
+          "say": "ಕೊಹ್ಲಿ ನೂರ ಮೂವತ್ತಾರು, ರೋಹಿತ್ ನೂರ ಹದಿನಾರು ರನ್ ಗಳಿಸಿದರೂ, ಭಾರತ ಮುನ್ನೂರ ನಲವತ್ತು ರನ್‌ಗೆ ಆಲೌಟ್ ಆಯಿತು.",
+          "caption": "Though Kohli scored 136 and Rohit 116, India were all out for 340.",
+          "visual": {
+            "scene": "stat",
+            "value": 340,
+            "from": 0,
+            "label": "India all out · Kohli 136 · Rohit 116",
+            "icon": "people"
+          }
+        },
+        {
+          "say": "ಕುಸಾಲ್ ಮೆಂಡಿಸ್ ಮತ್ತು ಪವನ್ ರತ್ನಾಯಕೆ ಶತಕಗಳಿಂದ, ಶ್ರೀಲಂಕಾ ಸರಣಿಯಲ್ಲಿ ಒಂದು ಸೊನ್ನೆ ಮುನ್ನಡೆ ಪಡೆಯಿತು.",
+          "caption": "With centuries from Kusal Mendis and Pavan Rathnayake, Sri Lanka took a 1–0 series lead.",
+          "visual": {
+            "scene": "trophy",
+            "big": "1–0",
+            "label": "Mendis 123 · Rathnayake 119",
+            "stars": 2
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune (PTI), 13 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/cricket/kohli-rohit-tons-go-in-vain-as-sri-lanka-thrash-india-by-six-wickets-in-first-odi"
+        },
+        {
+          "name": "The Daily Star (AFP), 13 Dec 2026",
+          "url": "https://www.thedailystar.net/sports/cricket/news/mendis-rathnayake-tons-power-sri-lanka-impressive-win-over-india-odi-opener-4360086"
+        },
+        {
+          "name": "Asianet Newsable (ANI), 13 Dec 2026",
+          "url": "https://newsable.asianetnews.com/sports/sri-lanka-chase-down-massive-341-target-to-beat-india-in-vizag-odi-articleshow-6n8gimo"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 14 Dec 2026 | Modi at G20, Kannadiga Jobs Panel #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. G20: PM Narendra Modi arrived in Miami from Canada for the 21st G20 Leaders' Summit, held on December 14 and 15 at Trump National Doral Miami. He will address all three sessions of the summit and hold bilateral meetings on the sidelines, amid expectations of progress in India-US trade negotiations.\n2. Karnataka: CM D K Shivakumar said in Bengaluru on Sunday, December 13, that a committee will be formed to study the Karnataka Rakshana Vedike's demand for job reservation for Kannadigas in private establishments, including IT-BT companies. He said a decision cannot be taken immediately and that the government will decide what protection can be given to Kannadigas after the study.\n3. Defence: Defence Minister Rajnath Singh and UP CM Yogi Adityanath launched the National Military Drone Technology Hub at IIT Kanpur on December 13. The Ministry of Defence has sanctioned initial funding of Rs 500 crore for the hub, which will work on military drone and counter-drone technologies. Singh said drone technologies must be developed in line with India's warfare doctrine.\n4. Karnataka drought: CM D K Shivakumar said on December 13 that drought management and support for farm families are the government's priority. According to figures given by Deputy CM G Parameshwara in the Assembly, the state received 551 mm of rain against a normal 852 mm (a 35% deficit), 226 of 240 taluks are drought-affected, and crop losses across about 57.93 lakh hectares are estimated at Rs 62,481 crore.\n5. Cricket: Sri Lanka beat India by six wickets in the first ODI in Visakhapatnam on December 13. India made 340 all out in 49.5 overs, with Virat Kohli scoring 136 and Rohit Sharma 116. Sri Lanka reached 345 for 4 in 42.1 overs, with centuries from captain Kusal Mendis (123) and Pavan Rathnayake (119), to lead the three-match series 1-0.",
+    "tags": [
+      "G20 Summit Miami",
+      "PM Modi G20",
+      "India US trade talks",
+      "Kannadiga job reservation",
+      "D K Shivakumar",
+      "Karnataka drought",
+      "IIT Kanpur drone hub",
+      "Rajnath Singh",
+      "India vs Sri Lanka ODI",
+      "Virat Kohli",
+      "Rohit Sharma",
+      "Kusal Mendis"
+    ]
+  }
+}
