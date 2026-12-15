@@ -1,0 +1,338 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-15",
+  "date_label": "TUE · 15 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "telangana",
+      "headline": "Telangana backs Godavari–Cauvery link, seeks 50% share",
+      "narration": [
+        {
+          "say": "తెలంగాణ ప్రభుత్వం, ఇచ్చంపల్లి నుంచి గోదావరి, కావేరి నదుల అనుసంధాన ప్రాజెక్టుకు, సూత్రప్రాయంగా ఆమోదం తెలిపింది.",
+          "caption": "The Telangana government, for the Godavari–Cauvery river link from Ichampally, has given in-principle approval.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "tg",
+              "label": "Ichampally",
+              "sublabel": "Godavari–Cauvery river link",
+              "kick": "TELANGANA BACKS RIVER LINK"
+            },
+            {
+              "scene": "handshake",
+              "kick": "IN-PRINCIPLE NOD"
+            }
+          ]
+        },
+        {
+          "say": "మొదటి దశలో, నూట నలభై ఎనిమిది టీఎంసీల నీటిని మళ్లించాలని, కేంద్ర జల అభివృద్ధి సంస్థ ప్రతిపాదించింది.",
+          "caption": "In the first phase, diverting 148 TMC of water has been proposed by the National Water Development Agency.",
+          "visual": {
+            "scene": "water_works",
+            "amount": 148,
+            "prefix": "",
+            "suffix": " TMC",
+            "label": "Proposed diversion · first phase",
+            "place": "Ichampally",
+            "kick": "148 TMC PROPOSED"
+          }
+        },
+        {
+          "say": "ఇందులో సగం, అంటే డెబ్బై నాలుగు టీఎంసీలు కావాలని, సోమవారం సీఎం రేవంత్ రెడ్డి సమీక్షలో తెలంగాణ కోరింది.",
+          "caption": "Half of it, that is 74 TMC, is what Telangana sought at CM Revanth Reddy's review on Monday.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 74,
+              "suffix": " TMC",
+              "label": "Telangana's demand · proposed 43.64",
+              "icon": "water",
+              "kick": "WANTS HALF: 74 TMC"
+            },
+            {
+              "scene": "speaker",
+              "who": "CM Revanth",
+              "quote": "Telangana seeks a 50% share of the water",
+              "kick": "REVIEW ON MONDAY"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "IANS, 14 Dec 2026",
+          "url": "https://ianslive.in/telangana-agrees-to-godavari-cauvery-interlinking-with-link-from-ichampally--20261214215511"
+        },
+        {
+          "name": "Deccan Herald, 14 Dec 2026",
+          "url": "https://www.deccanherald.com/india/telangana-backs-godavaricauvery-link-to-write-to-cwc-objecting-karnatakas-plan-to-increase-almatti-height-4254145"
+        },
+        {
+          "name": "The Hans India, 15 Dec 2026",
+          "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-government-endorses-ichampally-cauvery-link-1151605"
+        },
+        {
+          "name": "Siasat (IANS), 14 Dec 2026",
+          "url": "https://www.siasat.com/telangana-backs-godavari-cauvery-link-via-ichampally-3601331/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "India sweep Kuwait, China 3–0 at World Squash Teams",
+      "narration": [
+        {
+          "say": "దక్షిణ కొరియాలో జరుగుతున్న ప్రపంచ స్క్వాష్ టీమ్ ఛాంపియన్ షిప్ లో, భారత జట్లు రెండు విజయాలతో శుభారంభం చేశాయి.",
+          "caption": "At the World Squash Team Championships in South Korea, India's teams made a winning start with two victories.",
+          "visual": {
+            "scene": "trophy",
+            "big": "2 WINS",
+            "label": "World Squash Teams · Day 1",
+            "stars": 2,
+            "kick": "SQUASH: PERFECT START"
+          }
+        },
+        {
+          "say": "పురుషుల జట్టు కువైట్ ను మూడు సున్నా తేడాతో ఓడించగా, మహిళల జట్టు చైనాను కూడా మూడు సున్నా తేడాతో ఓడించింది.",
+          "caption": "The men's team beat Kuwait 3–0, and the women's team also beat China 3–0.",
+          "visual": {
+            "scene": "stat",
+            "text": "3–0 · 3–0",
+            "label": "Men beat Kuwait · Women beat China",
+            "icon": "people",
+            "kick": "TWO 3–0 SWEEPS"
+          }
+        },
+        {
+          "say": "అనాహత్ సింగ్ సహా భారత ఆటగాళ్లు ఒక్క గేమ్ కూడా కోల్పోలేదు. తర్వాత పురుషులు స్పెయిన్ తో, మహిళలు బెల్జియంతో ఆడతారు.",
+          "caption": "Including Anahat Singh, India's players did not drop a single game. Next, the men face Spain and the women face Belgium.",
+          "visuals": [
+            {
+              "scene": "trophy",
+              "big": "0",
+              "label": "Games dropped on Day 1",
+              "stars": 3,
+              "kick": "NOT A GAME DROPPED"
+            },
+            {
+              "scene": "stat",
+              "text": "NEXT",
+              "label": "Men vs Spain · Women vs Belgium",
+              "icon": "globe",
+              "kick": "NEXT: SPAIN, BELGIUM"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "NationPress, 14 Dec 2026",
+          "url": "https://www.nationpress.com/sports/india-sweep-kuwait-china-in-squash-opener"
+        },
+        {
+          "name": "RevSportz, 14 Dec 2026",
+          "url": "https://revsportz.in/world-squash-team-championships-india-dominate-day-1-with-wins-over-kuwait-and-china/"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Naidu urges 100-day plans at Amaravati local leaders meet",
+      "narration": [
+        {
+          "say": "అమరావతిలో స్థానిక ప్రజాప్రతినిధుల సదస్సులో, వంద రోజుల ప్రణాళిక, ఐదేళ్ల విజన్ తో పనిచేయాలని, సీఎం చంద్రబాబు నాయుడు పిలుపునిచ్చారు.",
+          "caption": "At the local representatives' conference in Amaravati, work with a 100-day plan and a five-year vision, CM Chandrababu Naidu urged.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Amaravati",
+              "sublabel": "Swarna Andhra 2047 conference",
+              "kick": "NAIDU'S 100-DAY CALL"
+            },
+            {
+              "scene": "speaker",
+              "who": "CM Naidu",
+              "quote": "Make a 100-day plan and a five-year vision",
+              "kick": "100-DAY PLAN"
+            }
+          ]
+        },
+        {
+          "say": "మూడు వందల యాభై తొమ్మిది ప్రాంతాలను, గ్రోత్ సెంటర్లుగా అభివృద్ధి చేస్తామని ఆయన చెప్పారు.",
+          "caption": "359 places will be developed as growth centres, he said.",
+          "visual": {
+            "scene": "stat",
+            "value": 359,
+            "label": "Growth centres planned",
+            "icon": "home",
+            "kick": "359 GROWTH CENTRES"
+          }
+        },
+        {
+          "say": "అవకాశాల్లో యాభై ఆరు శాతం మహిళలకే దక్కాయని, మహిళా ప్రతినిధుల పదవుల్లో ఎవరూ జోక్యం చేసుకోకూడదని ఆయన అన్నారు.",
+          "caption": "Women got 56% of the opportunities, and nobody should interfere with women representatives, he said.",
+          "visual": {
+            "scene": "election",
+            "value": 56,
+            "suffix": "%",
+            "label": "Share for women",
+            "kick": "56% FOR WOMEN"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI), 14 Dec 2026",
+          "url": "https://theprint.in/india/loca-body-representatives-must-work-towards-swarnaandhra-target-andhra-cm/3126485/"
+        },
+        {
+          "name": "Social News XYZ (IANS), 14 Dec 2026",
+          "url": "https://www.socialnews.xyz/2026/12/14/local-public-representatives-have-key-role-in-achieving-swarna-andhra-cm-naidu/"
+        },
+        {
+          "name": "NationPress, 14 Dec 2026",
+          "url": "https://www.nationpress.com/all/naidu-ropes-in-local-leaders-for-swarna-andhra"
+        }
+      ]
+    },
+    {
+      "category": "national",
+      "headline": "Guru Tegh Bahadur 350th martyrdom year concludes in Delhi",
+      "narration": [
+        {
+          "say": "తొమ్మిదో సిక్కు గురువు, గురు తేగ్ బహదూర్ మూడు వందల యాభైవ బలిదాన వార్షికోత్సవ వేడుకలు, సోమవారం ఢిల్లీ ఎర్రకోట ప్రాంగణంలో ముగిశాయి.",
+          "caption": "The 350th martyrdom anniversary commemoration of Guru Tegh Bahadur, the ninth Sikh Guru, concluded on Monday at Delhi's Red Fort complex.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "dl",
+            "label": "Red Fort, Delhi",
+            "sublabel": "Gurmat Samagam · 12–14 Dec",
+            "kick": "350TH SHAHEEDI DIWAS"
+          }
+        },
+        {
+          "say": "ఈ సందర్భంగా ఢిల్లీ ప్రభుత్వం సెలవు ప్రకటించగా, ఉపరాష్ట్రపతి సీపీ రాధాకృష్ణన్ ముగింపు వేడుకలో పాల్గొన్నారు.",
+          "caption": "Delhi declared a public holiday for the day, and Vice-President C.P. Radhakrishnan attended the concluding ceremony.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "14",
+            "event": "Delhi holiday",
+            "decor": "none",
+            "kick": "CONCLUDING CEREMONY"
+          }
+        },
+        {
+          "say": "ఆయన త్యాగాన్ని స్మరిస్తూ, శిరస్సు వంచి నమస్కరిస్తున్నానని ప్రధాని మోదీ అన్నారు. రాష్ట్రపతి ముర్ము కూడా నివాళులు అర్పించారు.",
+          "caption": "Recalling his sacrifice, PM Modi said he bows in reverence. President Murmu also paid tribute.",
+          "visual": {
+            "scene": "speaker",
+            "who": "PM Modi",
+            "quote": "I bow in reverence and recall his sacrifice",
+            "kick": "LEADERS PAY TRIBUTE"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The News Mill (ANI), 14 Dec 2026",
+          "url": "https://thenewsmill.com/2026/12/leaders-honour-guru-tegh-bahadurs-sacrifice-on-350th-martyrdom-day/"
+        },
+        {
+          "name": "Free Press Journal, 14 Dec 2026",
+          "url": "https://www.freepressjournal.in/lifestyle/guru-tegh-bahadur-shaheedi-diwas-2026-pm-modi-remembers-ninth-sikh-gurus-supreme-sacrifice-know-significance"
+        },
+        {
+          "name": "The Hawk (IANS), 14 Dec 2026",
+          "url": "https://www.thehawk.in/news/india/his-unparalleled-courage-in-defending-justice-will-forever-inspire-humanity-pm-modi-pays-tribute-to-guru-tegh-bahadur"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex, Nifty end flat; pharma up, FMCG drags",
+      "narration": [
+        {
+          "say": "స్టాక్ మార్కెట్ సోమవారం దాదాపు ఫ్లాట్ గా ముగిసింది. సెన్సెక్స్ మూడు పాయింట్లు తగ్గింది.",
+          "caption": "The stock market ended almost flat on Monday. The Sensex slipped 3 points.",
+          "visual": {
+            "scene": "market",
+            "direction": "down",
+            "index": "SENSEX",
+            "value": "84,602.55",
+            "change": "2.64 pts",
+            "kick": "MARKETS END FLAT"
+          }
+        },
+        {
+          "say": "నిఫ్టీ పది పాయింట్లు పెరిగి, ఇరవై ఐదు వేల తొమ్మిది వందల ముప్పై ఒకటి వద్ద స్థిరపడింది.",
+          "caption": "The Nifty gained 10 points to settle at 25,931.",
+          "visual": {
+            "scene": "stat",
+            "value": 25931,
+            "label": "Nifty 50 close · up 9.70 points",
+            "icon": "up",
+            "kick": "NIFTY UP 10 POINTS"
+          }
+        },
+        {
+          "say": "ఫార్మా షేర్లు లాభపడగా, ఎఫ్ఎంసీజీ, ప్రభుత్వ రంగ బ్యాంకుల షేర్లు నష్టపోయాయి.",
+          "caption": "Pharma stocks gained, while FMCG and public sector bank stocks fell.",
+          "visual": {
+            "scene": "debate",
+            "left": "Pharma",
+            "left_quote": "Top sector of the day",
+            "right": "FMCG · PSU banks",
+            "right_quote": "Biggest laggards",
+            "kick": "PHARMA UP, FMCG DOWN"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today, 14 Dec 2026",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14"
+        },
+        {
+          "name": "NationPress (IANS), 14 Dec 2026",
+          "url": "https://www.nationpress.com/business/sensex-nifty-end-flat-as-pharma-offsets-fmcg"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 15 Dec 2026 | River Link Nod, Squash Sweep, Naidu's 100-Day Call #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. Telangana has given in-principle approval to the Centre's Detailed Project Report for the Godavari-Cauvery river link, with Ichampally as the source. At a review chaired by CM A. Revanth Reddy on Monday, 14 December, the state sought a 50 per cent share of the water: the first phase proposes diverting 148 TMC, and against a proposed allocation of 43.64 TMC, Telangana is demanding 74 TMC. The state will also complain to the Centre and the Central Water Commission against Karnataka's plan to raise the Almatti dam.\n2. India's men and women made a perfect start at the World Squash Team Championships in Cheongju, South Korea, on Monday. The men beat Kuwait 3-0 (Veer Chotrani, Ramit Tandon, Velavan Senthilkumar) and the women beat China 3-0 (Anahat Singh, Rathika Seelan, Joshna Chinappa), without dropping a game. Next, the men face Spain and the women face Belgium.\n3. At the 'Local Leadership - Swarna Andhra 2047' conference in Amaravati on Monday, CM N. Chandrababu Naidu asked local body representatives to take a 100-day resolve and a five-year vision for their areas. He said 359 local bodies, along with other urban areas, will be developed as growth centres, and that women got 56 per cent of the opportunities. Union Minister J.P. Nadda and Deputy CM Pawan Kalyan also addressed the conference.\n4. The commemoration of the 350th martyrdom anniversary of Guru Tegh Bahadur, the ninth Sikh Guru, concluded on Monday with a ceremony at the Red Fort complex in Delhi, attended by Vice-President C.P. Radhakrishnan. Delhi declared a public holiday for the day. PM Narendra Modi said he bows in reverence and recalls the Guru's sacrifice; President Droupadi Murmu also paid tribute.\n5. Indian markets ended flat on Monday: the Sensex closed 2.64 points lower at 84,602.55 and the Nifty 50 rose 9.70 points to 25,931.50. Pharma and healthcare stocks gained, while FMCG and PSU bank stocks were the main laggards.",
+    "tags": [
+      "Godavari Cauvery link",
+      "Ichampally",
+      "Revanth Reddy",
+      "World Squash Team Championships",
+      "Anahat Singh",
+      "Joshna Chinappa",
+      "Chandrababu Naidu",
+      "Amaravati",
+      "Swarna Andhra 2047",
+      "Guru Tegh Bahadur",
+      "Sensex",
+      "Nifty"
+    ]
+  }
+}
