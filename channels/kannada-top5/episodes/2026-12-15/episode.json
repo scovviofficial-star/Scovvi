@@ -1,0 +1,314 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-15",
+  "date_label": "TUE · 15 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "world",
+      "headline": "India and US sign trade deal at G20 in Miami",
+      "narration": [
+        {
+          "say": "ಮಯಾಮಿಯ ಜಿ ಇಪ್ಪತ್ತು ಶೃಂಗಸಭೆಯಲ್ಲಿ, ಭಾರತ ಮತ್ತು ಅಮೆರಿಕ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಹಾಕಿವೆ.",
+          "caption": "At the Miami G20 summit, India and the US have signed a trade deal.",
+          "visual": {
+            "scene": "handshake",
+            "left": "",
+            "right": "",
+            "kick": "INDIA–US TRADE DEAL SIGNED"
+          }
+        },
+        {
+          "say": "ವರದಿಗಳ ಪ್ರಕಾರ, ಐದು ವರ್ಷಗಳಲ್ಲಿ ಭಾರತ ಐದು ನೂರು ಶತಕೋಟಿ ಡಾಲರ್ ಮೌಲ್ಯದ ಇಂಧನ, ವಿಮಾನ ಮುಂತಾದ ಸರಕು ಖರೀದಿಸಲಿದೆ.",
+          "caption": "According to reports, in five years India will buy $500 billion worth of energy, aircraft and other goods.",
+          "visual": {
+            "scene": "money",
+            "amount": 500,
+            "prefix": "$",
+            "suffix": " bn",
+            "label": "India's purchases · next 5 years",
+            "backdrop": "city",
+            "kick": "$500 BN OVER 5 YEARS"
+          }
+        },
+        {
+          "say": "ಭಾರತದ ಆಟಿಕೆ, ಚರ್ಮ ಮತ್ತು ವಜ್ರಾಭರಣಗಳಿಗೆ ಅಮೆರಿಕ ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ರಿಯಾಯಿತಿ ಸಿಗಲಿದೆ.",
+          "caption": "Indian toys, leather, diamonds and jewellery will get easier access to the US market.",
+          "visual": {
+            "scene": "factory",
+            "kick": "TOYS · LEATHER · JEWELLERY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera (Reuters), 14 Dec 2026",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+        },
+        {
+          "name": "The Tribune (ANI), 15 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/bilateral-trade-negotiations/trump-confirms-signing-of-india-us-trade-deal-at-g20-leaders-summit-in-miami"
+        },
+        {
+          "name": "Outlook India, 14 Dec 2026",
+          "url": "https://www.outlookindia.com/international/india-us-trade-deal-signing-330-pm-miami-narendra-modi-donald-trump-g20-summit"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "CM Shivakumar seeks 8 TMC water from Maharashtra",
+      "narration": [
+        {
+          "say": "ಉತ್ತರ ಕರ್ನಾಟಕದ ಕುಡಿಯುವ ನೀರಿಗಾಗಿ, ಎಂಟು ಟಿಎಂಸಿ ನೀರು ಬಿಡುವಂತೆ ಮುಖ್ಯಮಂತ್ರಿ ಶಿವಕುಮಾರ್ ಮಹಾರಾಷ್ಟ್ರವನ್ನು ಕೋರಿದ್ದಾರೆ.",
+          "caption": "For North Karnataka's drinking water, CM Shivakumar has asked Maharashtra to release 8 TMC of water.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "North Karnataka",
+            "sublabel": "Belagavi · Vijayapura · Kalaburagi",
+            "kick": "8 TMC WATER SOUGHT"
+          }
+        },
+        {
+          "say": "ಕೊಯ್ನಾ ಜಲಾಶಯದಿಂದ ಕೃಷ್ಣಾ ನದಿಗೆ ಐದು ಟಿಎಂಸಿ, ಉಜನಿ ಅಣೆಕಟ್ಟಿನಿಂದ ಭೀಮಾ ನದಿಗೆ ಮೂರು ಟಿಎಂಸಿ ನೀರು ಕೇಳಲಾಗಿದೆ.",
+          "caption": "From Koyna into the Krishna, 5 TMC, and from Ujani into the Bhima, 3 TMC, has been sought.",
+          "visual": {
+            "scene": "stat",
+            "value": 8,
+            "from": 0,
+            "suffix": " TMC",
+            "label": "Koyna 5 TMC · Ujani 3 TMC",
+            "icon": "water",
+            "bars": [
+              5,
+              3
+            ]
+          }
+        },
+        {
+          "say": "ಮಹಾರಾಷ್ಟ್ರದಲ್ಲೂ ತೀವ್ರ ಬರ ಇರುವುದರಿಂದ, ತಕ್ಷಣ ಒಪ್ಪಿಗೆ ನೀಡಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಫಡ್ನವೀಸ್ ಹೇಳಿದ್ದಾರೆ.",
+          "caption": "With severe drought in Maharashtra too, it is not possible to agree immediately, CM Fadnavis said.",
+          "visual": {
+            "scene": "debate",
+            "left": "Karnataka",
+            "left_quote": "Release 8 TMC for drinking water",
+            "right": "Maharashtra",
+            "right_quote": "Not possible to agree immediately"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald, 14 Dec 2026",
+          "url": "https://www.deccanherald.com/india/karnataka/cm-shivakumar-seeks-8-tmc-ft-water-from-maharashtra-to-ease-drought-crisis-in-northern-karnataka-districts-4253417"
+        },
+        {
+          "name": "The South First, 14 Dec 2026",
+          "url": "https://thesouthfirst.com/karnataka/as-drought-grips-north-karnataka-cm-shivakumar-urges-maharashtra-to-release-8-tmc-of-water-into-krishna-and-bhima/"
+        },
+        {
+          "name": "The News Mill (ANI), 14 Dec 2026",
+          "url": "https://thenewsmill.com/2026/12/fadnavis-says-no-quick-water-release-from-koyna-ujani-dams/"
+        },
+        {
+          "name": "WebIndia123 (ANI), 14 Dec 2026",
+          "url": "https://news.webindia123.com/news/Articles/India/20261214/4532690.html"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Retail inflation rises to 6.17% in November",
+      "narration": [
+        {
+          "say": "ನವೆಂಬರ್ ತಿಂಗಳಲ್ಲಿ ದೇಶದ ಚಿಲ್ಲರೆ ಹಣದುಬ್ಬರ ಶೇಕಡಾ ಆರು ದಶಮಾಂಶ ಒಂದು ಏಳಕ್ಕೆ ಏರಿದೆ.",
+          "caption": "In November, India's retail inflation rose to 6.17%.",
+          "visual": {
+            "scene": "market",
+            "direction": "up",
+            "index": "Retail inflation",
+            "value": "6.17%",
+            "change": "from 6.09% in October",
+            "kick": "INFLATION RISES TO 6.17%"
+          }
+        },
+        {
+          "say": "ಆಹಾರ ಹಣದುಬ್ಬರ ಶೇಕಡಾ ಒಂಬತ್ತು ದಶಮಾಂಶ ಸೊನ್ನೆ ನಾಲ್ಕಕ್ಕೆ ಏರಿದೆ.",
+          "caption": "Food inflation rose to 9.04%.",
+          "visual": {
+            "scene": "stat",
+            "value": 9.04,
+            "from": 0,
+            "suffix": "%",
+            "label": "Food inflation · November",
+            "icon": "up"
+          }
+        },
+        {
+          "say": "ದೊಡ್ಡ ರಾಜ್ಯಗಳ ಪೈಕಿ ಅತಿ ಹೆಚ್ಚು, ಶೇಕಡಾ ಏಳು ದಶಮಾಂಶ ಎಂಟು ನಾಲ್ಕು ಹಣದುಬ್ಬರ ಕರ್ನಾಟಕದಲ್ಲಿ ದಾಖಲಾಗಿದೆ.",
+          "caption": "Among big states, the highest inflation, 7.84%, was recorded in Karnataka.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Karnataka",
+            "sublabel": "7.84% · highest among big states"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "DD News, 14 Dec 2026",
+          "url": "https://ddnews.gov.in/en/indias-retail-inflation-rises-to-6-17-in-november-food-inflation-at-9-04/"
+        },
+        {
+          "name": "Business Standard, 14 Dec 2026",
+          "url": "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html"
+        },
+        {
+          "name": "Oneindia, 14 Dec 2026",
+          "url": "https://www.oneindia.com/business/cpi-inflation-hits-6-17-in-november-marks-13th-straight-monthly-rise-in-india-highest-since-octob-8288869.html"
+        }
+      ]
+    },
+    {
+      "category": "bengaluru",
+      "headline": "Azure outage hits IndiGo; 27 Bengaluru departures cancelled",
+      "narration": [
+        {
+          "say": "ಮೈಕ್ರೋಸಾಫ್ಟ್ ಅಜೂರ್ ಅಡಚಣೆಯಿಂದ, ಸೋಮವಾರ ಇಂಡಿಗೋ ವ್ಯವಸ್ಥೆ ಅಸ್ತವ್ಯಸ್ತಗೊಂಡಿತು.",
+          "caption": "A Microsoft Azure outage disrupted IndiGo's systems on Monday.",
+          "visual": {
+            "scene": "tech",
+            "kick": "AZURE OUTAGE HITS INDIGO"
+          }
+        },
+        {
+          "say": "ನಾಗರಿಕ ವಿಮಾನಯಾನ ಸಚಿವಾಲಯದ ಪ್ರಕಾರ, ಇಂಡಿಗೋದ ಸುಮಾರು ಶೇಕಡಾ ಹನ್ನೆರಡು ವಿಮಾನಗಳು ರದ್ದಾದವು.",
+          "caption": "According to the Civil Aviation Ministry, about 12% of IndiGo flights were cancelled.",
+          "visual": {
+            "scene": "transport",
+            "mode": "plane",
+            "kick": "12% INDIGO FLIGHTS CANCELLED"
+          }
+        },
+        {
+          "say": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ಇಪ್ಪತ್ತೇಳು ನಿರ್ಗಮನಗಳು ರದ್ದಾಗಿ, ಮೂವತ್ತೆಂಟು ವಿಮಾನಗಳು ವಿಳಂಬವಾದವು.",
+          "caption": "In Bengaluru, 27 departures were cancelled and 38 flights delayed.",
+          "visual": {
+            "scene": "stat",
+            "value": 27,
+            "from": 0,
+            "label": "Bengaluru departures cancelled",
+            "icon": "plane",
+            "kick": "38 MORE FLIGHTS DELAYED"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "News Karnataka, 14 Dec 2026",
+          "url": "https://newskarnataka.com/bengaluru/azure-outage-hits-indigo-operations-27-flights-cancelled-in-bengaluru/14122026/"
+        },
+        {
+          "name": "The Quint, 14 Dec 2026",
+          "url": "https://www.thequint.com/news/breaking-news/indigo-flights-cancelled-microsoft-azure-outage-impact"
+        },
+        {
+          "name": "The Federal (PTI), 14 Dec 2026",
+          "url": "https://thefederal.com/category/business/indigo-hit-by-microsoft-azure-glitch-flights-delayed-cancelled-266088"
+        },
+        {
+          "name": "KhanList (The Hindu Karnataka Today), 14 Dec 2026",
+          "url": "https://khanlist.com/story/here-are-the-big-stories-from-karnataka-today-403b1ff4"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "KL Rahul named Delhi Capitals captain for IPL 2027",
+      "narration": [
+        {
+          "say": "ಐಪಿಎಲ್ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರ ಋತುವಿಗೆ, ಕೆ ಎಲ್ ರಾಹುಲ್ ಡೆಲ್ಲಿ ಕ್ಯಾಪಿಟಲ್ಸ್ ತಂಡದ ನಾಯಕರಾಗಿ ನೇಮಕಗೊಂಡಿದ್ದಾರೆ.",
+          "caption": "For IPL 2027, KL Rahul has been named captain of Delhi Capitals.",
+          "visual": {
+            "scene": "sport",
+            "sport": "cricket",
+            "score": "IPL 2027",
+            "kick": "KL RAHUL: DC CAPTAIN"
+          }
+        },
+        {
+          "say": "ನಾಯಕತ್ವದಿಂದ ಬಿಡುಗಡೆ ಬಯಸಿದ್ದ ಅಕ್ಷರ್ ಪಟೇಲ್ ಅವರ ಸ್ಥಾನವನ್ನು ರಾಹುಲ್ ತುಂಬಲಿದ್ದಾರೆ.",
+          "caption": "Rahul replaces Axar Patel, who had asked to be relieved of the captaincy.",
+          "visual": {
+            "scene": "stat",
+            "text": "KL RAHUL",
+            "label": "Replaces Axar Patel as captain",
+            "icon": "people"
+          }
+        },
+        {
+          "say": "ತಂಡವನ್ನು ಮುನ್ನಡೆಸುವುದು ದೊಡ್ಡ ಗೌರವ ಎಂದು ರಾಹುಲ್ ಹೇಳಿದ್ದು, ಬುಧವಾರ ಗೋವಾದಲ್ಲಿ ಆಟಗಾರರ ಹರಾಜು ನಡೆಯಲಿದೆ.",
+          "caption": "Leading the team is a huge honour, Rahul said; the player auction is in Goa on Wednesday.",
+          "visuals": [
+            {
+              "scene": "speaker",
+              "who": "KL Rahul",
+              "quote": "A huge honour to lead Delhi Capitals"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "16",
+              "event": "IPL auction · Goa"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ESPN India (ESPNcricinfo), 14 Dec 2026",
+          "url": "https://www.espn.in/cricket/story/_/id/50778501/ipl-2027-delhi-capitals-name-kl-rahul-new-captain"
+        },
+        {
+          "name": "The Statesman, 14 Dec 2026",
+          "url": "https://www.thestatesman.com/sports/kl-rahul-appointed-delhi-capitals-captain-for-ipl-2027-replaces-axar-patel-1503674492.html"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 15 Dec 2026 | India-US Trade Deal, 8 TMC Water Plea #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. India-US trade deal: The United States and India signed a trade deal on the sidelines of the G20 summit in Doral, Miami, on Monday, December 14 (US time), described as the first tranche of the India-US Bilateral Trade Agreement. According to Reuters, India will purchase goods worth $500 billion over the next five years, including energy, aircraft, aircraft engines and data centre goods, while Indian toys and leather get a concessional tariff pathway and diamonds and jewellery preferential access to the US market. The deal comes into force after the final text is signed and India's domestic legal procedures are completed.\n2. Karnataka: CM D K Shivakumar met Maharashtra CM Devendra Fadnavis in New Delhi on December 14 and asked Maharashtra to release 8 TMC of water for drinking needs in drought-hit North Karnataka: 5 TMC from Koyna reservoir into the Krishna (Belagavi, Vijayapura) and 3 TMC from Ujani dam into the Bhima (Vijayapura, Kalaburagi). Fadnavis said it is not possible to agree immediately because of severe drought in Maharashtra, that he has given no assurance, and that an appropriate decision will be taken.\n3. Inflation: India's retail (CPI) inflation rose to 6.17% in November from 6.09% in October, according to provisional MoSPI data released on December 14. Food inflation rose to 9.04%. It is the second straight month above the RBI's upper tolerance limit of 6%. Among large states, Karnataka recorded the highest inflation, at 7.84%.\n4. Azure outage: A Microsoft Azure service disruption hit IndiGo's systems on Monday, December 14. The Civil Aviation Ministry said about 12% of IndiGo's scheduled flights were cancelled, that systems were back online by 9.30 am, and that it will ensure full refunds. At Bengaluru's Kempegowda International Airport, 27 IndiGo departures were cancelled and 38 flights delayed; officials said operations were back to normal.\n5. Cricket: Delhi Capitals named KL Rahul as captain for IPL 2027 on December 14, replacing Axar Patel, who had asked to be relieved of the captaincy to focus on his game. Rahul called it \"a huge honour\". The IPL 2027 player auction will be held in Goa on December 16.",
+    "tags": [
+      "India US trade deal",
+      "G20 Miami",
+      "Koyna Ujani water",
+      "D K Shivakumar",
+      "Devendra Fadnavis",
+      "Retail inflation November",
+      "CPI inflation India",
+      "Microsoft Azure outage",
+      "IndiGo flights cancelled",
+      "Bengaluru airport",
+      "KL Rahul",
+      "Delhi Capitals captain"
+    ]
+  }
+}
