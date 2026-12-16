@@ -1,0 +1,328 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-16",
+  "date_label": "WED · 16 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "world",
+      "headline": "India-EU trade deal set to be signed in Brussels today",
+      "narration": [
+        {
+          "say": "ಭಾರತ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟದ ಮುಕ್ತ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಕ್ಕೆ, ಇಂದು ರಾತ್ರಿ ಬ್ರಸೆಲ್ಸ್ ನಗರದಲ್ಲಿ ಸಹಿ ನಿಗದಿಯಾಗಿದೆ.",
+          "caption": "The India–European Union free trade agreement is scheduled to be signed tonight in Brussels.",
+          "visual": {
+            "scene": "handshake",
+            "left": "",
+            "right": "",
+            "kick": "INDIA–EU DEAL SIGNING TODAY"
+          }
+        },
+        {
+          "say": "ಯುರೋಪ್ ಒಕ್ಕೂಟಕ್ಕೆ ಭಾರತದ ಶೇಕಡಾ ತೊಂಬತ್ತೊಂಬತ್ತು ರಫ್ತಿನ ಮೇಲೆ ಸುಂಕ ಕಡಿತವಾಗಲಿದೆ ಎಂದು ಅಧಿಕಾರಿಗಳು ಹೇಳಿದ್ದಾರೆ.",
+          "caption": "On 99% of India's exports to the EU, tariffs will be cut, officials say.",
+          "visual": {
+            "scene": "factory",
+            "value": 99,
+            "suffix": "%",
+            "label": "Indian exports · tariff cuts",
+            "kick": "TARIFF CUTS ON 99% OF EXPORTS"
+          }
+        },
+        {
+          "say": "ಆದರೆ ಜಾರಿಗೆ ಬರಲು ಕನಿಷ್ಠ ಒಂದು ವರ್ಷ ಬೇಕಾಗಬಹುದು, ಯುರೋಪ್ ಸಂಸತ್ತಿನ ಒಪ್ಪಿಗೆಯೂ ಅಗತ್ಯ.",
+          "caption": "But it could take at least a year to come into force, and the European Parliament's consent is also needed.",
+          "visual": {
+            "scene": "stat",
+            "text": "1 YEAR +",
+            "label": "Could take to come into force",
+            "icon": "globe",
+            "kick": "EU PARLIAMENT MUST CONSENT"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI), 15 Dec 2026",
+          "url": "https://theprint.in/world/india-eu-to-sign-landmark-trade-deal-wednesday-26-eu-leaders-expected-at-dinner-for-pm-modi/3127695/"
+        },
+        {
+          "name": "The Tribune (ANI), 16 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/usa-news/pm-modi-heads-to-brussels-for-final-leg-of-four-nation-visit-india-eu-fta-on-agenda"
+        },
+        {
+          "name": "All India Radio, 15 Dec 2026",
+          "url": "https://newsonair.gov.in/pm-modi-to-visit-brussels-india-eu-trade-agreement-to-be-signed-during-visit/"
+        }
+      ]
+    },
+    {
+      "category": "bengaluru",
+      "headline": "Bengaluru airport begins ₹6,030 crore Terminal 2 expansion",
+      "narration": [
+        {
+          "say": "ಬೆಂಗಳೂರಿನ ಕೆಂಪೇಗೌಡ ವಿಮಾನ ನಿಲ್ದಾಣದಲ್ಲಿ, ಟರ್ಮಿನಲ್ ಎರಡರ ವಿಸ್ತರಣೆ ಕಾಮಗಾರಿಗೆ ಮಂಗಳವಾರ ಚಾಲನೆ ಸಿಕ್ಕಿದೆ.",
+          "caption": "At Bengaluru's Kempegowda airport, work to expand Terminal 2 was launched on Tuesday.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Bengaluru",
+            "sublabel": "Kempegowda Airport · Terminal 2",
+            "kick": "BENGALURU AIRPORT EXPANDS"
+          }
+        },
+        {
+          "say": "ಆರು ಸಾವಿರದ ಮೂವತ್ತು ಕೋಟಿ ರೂಪಾಯಿಯ ಈ ಯೋಜನೆಯಿಂದ, ಟರ್ಮಿನಲ್ ಸಾಮರ್ಥ್ಯ ವರ್ಷಕ್ಕೆ ಎರಡೂವರೆ ಕೋಟಿಯಿಂದ ನಾಲ್ಕೂವರೆ ಕೋಟಿ ಪ್ರಯಾಣಿಕರಿಗೆ ಏರಲಿದೆ.",
+          "caption": "With this ₹6,030 crore project, the terminal's capacity will rise from 2.5 crore to 4.5 crore passengers a year.",
+          "visuals": [
+            {
+              "scene": "money",
+              "amount": 6030,
+              "suffix": " cr",
+              "label": "Terminal 2 expansion cost",
+              "backdrop": "city"
+            },
+            {
+              "scene": "stat",
+              "value": 4.5,
+              "from": 2.5,
+              "suffix": " crore",
+              "label": "T2 passengers a year",
+              "icon": "people",
+              "kick": "UP FROM 2.5 CRORE"
+            }
+          ]
+        },
+        {
+          "say": "ಎರಡು ರನ್ವೇಗಳಲ್ಲಿ ಏಕಕಾಲದ ಹಾರಾಟವೂ ಶುರುವಾಗಿದ್ದು, ಗಂಟೆಗೆ ಎಂಬತ್ತೈದು ವಿಮಾನಗಳ ಗುರಿಯಿದೆ.",
+          "caption": "Simultaneous flights on two runways have also begun, with a target of 85 flights an hour at peak.",
+          "visual": {
+            "scene": "transport",
+            "mode": "plane",
+            "kick": "TARGET: 85 FLIGHTS AN HOUR"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald, 15 Dec 2026",
+          "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengalurus-kempegowda-international-airport-begins-t2-expansion-launches-simultaneous-runway-operations-4255071"
+        },
+        {
+          "name": "The News Mill (ANI), 15 Dec 2026",
+          "url": "https://thenewsmill.com/2026/12/bengaluru-airport-t2-expansion-to-handle-4-5-crore-passengers/"
+        },
+        {
+          "name": "Udayavani (PTI), 15 Dec 2026",
+          "url": "https://udayavani.com/karnataka/kempegowda-international-airport-terminal-2-expansion-to-boost-capacity-to-4-5-crore-second-bengaluru-airport-proposal-soon-214845?lang=en"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Karnataka drought review today; ₹22,400 crore sought",
+      "narration": [
+        {
+          "say": "ರಾಜ್ಯದ ಬರ ಕುರಿತು, ಇಂದು ಎಲ್ಲ ಜಿಲ್ಲಾಧಿಕಾರಿಗಳ ಜೊತೆ ಮುಖ್ಯಮಂತ್ರಿ ಶಿವಕುಮಾರ್ ಪರಿಶೀಲನಾ ಸಭೆ ನಡೆಸಲಿದ್ದಾರೆ.",
+          "caption": "On the state's drought, CM Shivakumar is to hold a review meeting with all district heads today.",
+          "visual": {
+            "scene": "drought",
+            "kick": "DROUGHT REVIEW TODAY · 11 AM"
+          }
+        },
+        {
+          "say": "ರಾಷ್ಟ್ರೀಯ ವಿಪತ್ತು ಪರಿಹಾರ ನಿಧಿಯಿಂದ, ಇಪ್ಪತ್ತೆರಡು ಸಾವಿರದ ನಾಲ್ಕು ನೂರು ಕೋಟಿ ರೂಪಾಯಿ ನೀಡುವಂತೆ ರಾಜ್ಯ ಕೇಂದ್ರವನ್ನು ಕೋರಿದೆ.",
+          "caption": "From the National Disaster Response Fund, the state has asked the Centre to release ₹22,400 crore.",
+          "visual": {
+            "scene": "money",
+            "amount": 22400,
+            "suffix": " cr",
+            "label": "Drought relief sought",
+            "backdrop": "dry",
+            "kick": "₹22,400 CRORE SOUGHT"
+          }
+        },
+        {
+          "say": "ಸರ್ವಪಕ್ಷ ನಿಯೋಗದೊಂದಿಗೆ ಪ್ರಧಾನಿ ಭೇಟಿಗೆ ಸಮಯ ಕೇಳುವುದಾಗಿ ಮುಖ್ಯಮಂತ್ರಿ ಹೇಳಿದ್ದಾರೆ.",
+          "caption": "With an all-party delegation, he will seek time to meet the Prime Minister, the CM has said.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Shivakumar",
+            "quote": "I will seek the PM's time for an all-party delegation"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Inshorts (ANI), 15 Dec 2026",
+          "url": "https://inshorts.com/en/news/karnataka-cm-to-hold-drought-review-meet-on-dec-16-1797304151418"
+        },
+        {
+          "name": "Public TV English (ANI), 15 Dec 2026",
+          "url": "https://english.publictv.in/hopeful-that-justice-will-be-done-to-karnataka-in-upcoming-budget-cm-dk-shivakumar/"
+        },
+        {
+          "name": "Deccan Herald, 14 Dec 2026",
+          "url": "https://www.deccanherald.com/india/karnataka/dk-shivakumar-seeks-rs-25000-crore-drought-package-flags-pending-centre-dues-4253406"
+        },
+        {
+          "name": "The Hawk (IANS), 14 Dec 2026",
+          "url": "https://www.thehawk.in/news/economy-and-business/pre-budget-meeting-karnataka-cm-seeks-rs-22400-cr-drought-relief-rs-26000-cr-package-for-bengaluru-from-centre"
+        }
+      ]
+    },
+    {
+      "category": "defence",
+      "headline": "Vijay Diwas today: 55 years since the 1971 victory",
+      "narration": [
+        {
+          "say": "ಇಂದು ವಿಜಯ ದಿವಸ. ಸಾವಿರದ ಒಂಬೈನೂರ ಎಪ್ಪತ್ತೊಂದರ ಯುದ್ಧದಲ್ಲಿ ಭಾರತ ಗೆದ್ದು ಇಂದಿಗೆ ಐವತ್ತೈದು ವರ್ಷ.",
+          "caption": "Today is Vijay Diwas. It is 55 years since India won the 1971 war.",
+          "visual": {
+            "scene": "trophy",
+            "big": "1971",
+            "label": "Vijay Diwas · 55 years",
+            "stars": 3,
+            "kick": "VIJAY DIWAS TODAY"
+          }
+        },
+        {
+          "say": "ಅಂದು ಢಾಕಾದಲ್ಲಿ ಸುಮಾರು ತೊಂಬತ್ತಮೂರು ಸಾವಿರ ಪಾಕಿಸ್ತಾನಿ ಸಿಬ್ಬಂದಿ ಶರಣಾಗಿ, ಬಾಂಗ್ಲಾದೇಶದ ಉದಯಕ್ಕೆ ದಾರಿಯಾಯಿತು.",
+          "caption": "That day in Dhaka, about 93,000 Pakistani personnel surrendered, paving the way for the birth of Bangladesh.",
+          "visual": {
+            "scene": "stat",
+            "value": 93000,
+            "from": 0,
+            "label": "Personnel surrendered",
+            "icon": "people",
+            "kick": "DHAKA · 16 DECEMBER 1971"
+          }
+        },
+        {
+          "say": "ಯುದ್ಧ ಸ್ಮಾರಕಗಳಲ್ಲಿ ಇಂದು ಹುತಾತ್ಮ ಯೋಧರಿಗೆ ಗೌರವ ಸಲ್ಲಿಸಲಾಗುತ್ತದೆ.",
+          "caption": "At war memorials today, tributes will be paid to the fallen soldiers.",
+          "visual": {
+            "scene": "calendar",
+            "month": "December",
+            "day": "16",
+            "event": "Vijay Diwas",
+            "decor": "lamps",
+            "kick": "TRIBUTES AT WAR MEMORIALS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Goodreturns, 15 Dec 2026",
+          "url": "https://www.goodreturns.in/news/vijay-diwas-2026-date-history-and-significance-of-indias-historic-victory-in-1971-war-against-pak-1554151.html"
+        },
+        {
+          "name": "The Tribune, 16 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/himachal/vijay-diwas-programme-at-dharamsala-war-memorial-today"
+        },
+        {
+          "name": "Vajiram & Ravi, 11 Dec 2026",
+          "url": "https://vajiramandravi.com/current-affairs/vijay-diwas-2026/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "India face Sri Lanka in Bengaluru; IPL auction in Goa",
+      "narration": [
+        {
+          "say": "ಇಂದು ಮಧ್ಯಾಹ್ನ ಎರಡಕ್ಕೆ ಬೆಂಗಳೂರಿನ ಚಿನ್ನಸ್ವಾಮಿ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ, ಭಾರತ ಮತ್ತು ಶ್ರೀಲಂಕಾ ಎರಡನೇ ಏಕದಿನ ಪಂದ್ಯ ಆಡಲಿವೆ.",
+          "caption": "Today at 2 pm at Bengaluru's Chinnaswamy Stadium, India and Sri Lanka play the second ODI.",
+          "visual": {
+            "scene": "sport",
+            "sport": "cricket",
+            "score": "IND vs SL · 2 PM",
+            "kick": "2ND ODI IN BENGALURU TODAY"
+          }
+        },
+        {
+          "say": "ಮೊದಲ ಪಂದ್ಯ ಶ್ರೀಲಂಕಾ ಗೆದ್ದಿದ್ದು, ಸರಣಿ ಉಳಿಸಿಕೊಳ್ಳಲು ಭಾರತ ಗೆಲ್ಲಲೇಬೇಕು.",
+          "caption": "Sri Lanka won the first match; to stay in the series, India must win.",
+          "visual": {
+            "scene": "stat",
+            "text": "SL 1–0",
+            "label": "Three-match ODI series",
+            "icon": "up",
+            "kick": "MUST-WIN FOR INDIA"
+          }
+        },
+        {
+          "say": "ಇತ್ತ ಗೋವಾದಲ್ಲಿ ಇಂದು ಐಪಿಎಲ್ ಹರಾಜು, ಅರವತ್ತಾರು ಸ್ಥಾನಗಳಿಗೆ ಎರಡು ನೂರ ಎಂಬತ್ತೆರಡು ಆಟಗಾರರು ಕಣದಲ್ಲಿದ್ದಾರೆ.",
+          "caption": "Meanwhile in Goa, today is the IPL auction: for 66 slots, 282 players are in the fray.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ga",
+              "label": "Goa",
+              "sublabel": "IPL 2027 auction · 11 am",
+              "kick": "IPL AUCTION TODAY"
+            },
+            {
+              "scene": "stat",
+              "value": 282,
+              "from": 0,
+              "label": "Players for 66 slots",
+              "icon": "people"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald, 15 Dec 2026",
+          "url": "https://www.deccanherald.com/sports/cricket/india-vs-sri-lanka-bengaluru-odi-preview-kohli-returns-to-happy-hunting-ground-in-hosts-must-win-match-4254715"
+        },
+        {
+          "name": "CricTracker, 15 Dec 2026",
+          "url": "https://www.crictracker.com/cricket-previews/india-vs-sri-lanka-2026-2nd-odi-preview/"
+        },
+        {
+          "name": "NationPress, 15 Dec 2026",
+          "url": "https://www.nationpress.com/sports/ipl-2027-auction-282-players-66-slots"
+        },
+        {
+          "name": "Business Standard, 15 Dec 2026",
+          "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-mini-auction-preview-goa-purses-ben-stokes-deepak-chahar-uncapped-players-126121501046_1.html"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | Top 5 Today · 16 Dec 2026 | India-EU Deal Today, Bengaluru T2 #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. India-EU trade deal: The India-European Union Free Trade Agreement is scheduled to be signed in Brussels today, December 16 (8:30 pm IST, according to ANI), during PM Narendra Modi's two-day visit to Belgium. According to officials quoted by PTI, the pact will cut tariffs on 99% of Indian exports to the EU and over 97% of EU shipments to India. It could take at least a year to enter into force and needs the consent of the European Parliament.\n2. Bengaluru airport: Work on Phase 2 of Terminal 2 at Kempegowda International Airport was launched on Tuesday, December 15, with Union Civil Aviation Minister Ram Mohan Naidu and CM D K Shivakumar present. The ₹6,030 crore expansion will raise T2's yearly capacity from 2.5 crore to 4.5 crore passengers. Simultaneous operations on the two parallel runways and a Point Merge System were also launched, with the airport aiming to handle 85 aircraft movements an hour at peak times.\n3. Karnataka drought: CM D K Shivakumar is scheduled to review the drought situation with all Deputy Commissioners and Zilla Panchayat CEOs by video conference at 11 am today. 226 of the state's 240 taluks have been declared drought-affected. In its pre-budget proposals submitted on December 14, Karnataka asked the Centre to release ₹22,400 crore from the National Disaster Response Fund. The CM said he will seek an appointment with the Prime Minister for an all-party delegation.\n4. Vijay Diwas: India marks the 55th anniversary of its victory in the 1971 war today. On December 16, 1971, about 93,000 Pakistani personnel surrendered in Dhaka, paving the way for the emergence of Bangladesh. Wreath-laying ceremonies and tributes are held at war memorials.\n5. Cricket: India play Sri Lanka in the second ODI at the M. Chinnaswamy Stadium, Bengaluru, at 2 pm today. Sri Lanka won the first match of the three-match series by six wickets, so India must win to stay in the series. Also today, the IPL 2027 player auction is in Goa from 11 am, with 282 players on the list for 66 slots.",
+    "tags": [
+      "India EU trade deal",
+      "India EU FTA",
+      "PM Modi Brussels",
+      "Bengaluru airport Terminal 2",
+      "Kempegowda International Airport",
+      "Karnataka drought",
+      "D K Shivakumar",
+      "Vijay Diwas 2026",
+      "1971 war",
+      "India vs Sri Lanka",
+      "Chinnaswamy Stadium",
+      "IPL 2027 auction"
+    ]
+  }
+}
