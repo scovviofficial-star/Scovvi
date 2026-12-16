@@ -1,0 +1,380 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-16",
+  "date_label": "WED · 16 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "world",
+      "headline": "India, US seal interim trade deal at G20 in Miami",
+      "narration": [
+        {
+          "say": "అమెరికాలోని మయామీలో, జీ ట్వంటీ సదస్సు సందర్భంగా, మధ్యంతర వాణిజ్య ఒప్పందం సంయుక్త ప్రకటనపై, భారత్, అమెరికా సంతకం చేశాయి.",
+          "caption": "In Miami, at the G20 summit, the joint statement on an interim trade deal was signed by India and the US.",
+          "visual": {
+            "scene": "handshake",
+            "kick": "INDIA–US TRADE DEAL"
+          }
+        },
+        {
+          "say": "భారత ఎగుమతులపై అమెరికా సుంకం, పదిహేడు శాతంగా ఉంటుందని నివేదికలు చెబుతున్నాయి. అమలుకు మూడు, నాలుగు నెలలు పట్టవచ్చు.",
+          "caption": "On Indian exports, the US tariff will be 17%, reports say. Coming into force could take three to four months.",
+          "visuals": [
+            {
+              "scene": "factory",
+              "value": 17,
+              "prefix": "",
+              "suffix": "%",
+              "label": "US tariff on Indian goods",
+              "kick": "17% TARIFF, SAY REPORTS"
+            },
+            {
+              "scene": "stat",
+              "text": "3–4 MONTHS",
+              "label": "Could take to come into force",
+              "icon": "globe",
+              "kick": "NOT YET IN FORCE"
+            }
+          ]
+        },
+        {
+          "say": "ఏ అమెరికా వ్యవసాయ ఉత్పత్తులను అనుమతిస్తున్నారని రాహుల్ గాంధీ ప్రశ్నించగా, రైతుల ప్రయోజనాలకు రక్షణ ఉందని మంత్రి పీయూష్ గోయల్ బదులిచ్చారు.",
+          "caption": "Which US farm products are being allowed in, asked Rahul Gandhi; farmers' interests are protected, replied minister Piyush Goyal.",
+          "visual": {
+            "scene": "debate",
+            "left": "Rahul Gandhi",
+            "left_quote": "Which US farm products are allowed in?",
+            "right": "Piyush Goyal",
+            "right_quote": "Farmers' interests are protected",
+            "kick": "QUESTION AND ANSWER"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Gulf News, 15 Dec 2026",
+          "url": "https://gulfnews.com/business/india-and-us-lock-in-500b-trade-deal-at-g20-in-miami-1.500784122"
+        },
+        {
+          "name": "Business Standard, 15 Dec 2026",
+          "url": "https://www.business-standard.com/economy/news/trade-deal-india-trades-greater-market-access-for-export-edge-in-us-126121501509_1.html"
+        },
+        {
+          "name": "The Boston Globe (AP), 15 Dec 2026",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/india-us-trade-deal/"
+        },
+        {
+          "name": "ThePrint, 15 Dec 2026",
+          "url": "https://theprint.in/politics/boeing-data-oil-how-piyush-goyal-countered-rahul-gandhis-5-questions-on-india-us-trade-deal/3127183/"
+        },
+        {
+          "name": "The Tribune, 15 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/india/completely-off-track-piyush-goyal-rebuts-rahul-gandhis-5-questions-on-india-us-trade-deal"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Naidu to collectors: make every district a growth engine",
+      "narration": [
+        {
+          "say": "మంగళవారం అమరావతిలో జరిగిన కలెక్టర్ల సదస్సులో, జిల్లాలను గ్రోత్ ఇంజిన్లుగా మార్చాలని, సీఎం చంద్రబాబు నాయుడు పిలుపునిచ్చారు.",
+          "caption": "On Tuesday, at the collectors' conference in Amaravati, turn districts into growth engines, CM Chandrababu Naidu urged.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Amaravati",
+              "sublabel": "9th Collectors' Conference",
+              "kick": "NAIDU MEETS COLLECTORS"
+            },
+            {
+              "scene": "speaker",
+              "who": "CM Naidu",
+              "quote": "Turn districts into growth engines",
+              "kick": "CALL TO COLLECTORS"
+            }
+          ]
+        },
+        {
+          "say": "రాష్ట్ర స్థూల ఉత్పత్తి పదహారు లక్షల ఇరవై నాలుగు వేల కోట్ల రూపాయలకు చేరింది. ఈ ఏడాది లక్ష్యం, పద్దెనిమిది లక్షల డెబ్బై ఏడు వేల కోట్లు.",
+          "caption": "The state's gross output reached ₹16.24 lakh crore. This year's target is ₹18.77 lakh crore.",
+          "visuals": [
+            {
+              "scene": "money",
+              "amount": 16.24,
+              "suffix": " lakh cr",
+              "label": "AP gross output · 2025-26",
+              "backdrop": "city",
+              "kick": "AP ECONOMY"
+            },
+            {
+              "scene": "factory",
+              "value": 18.77,
+              "prefix": "₹",
+              "suffix": " lakh cr",
+              "label": "Target for 2026-27",
+              "kick": "THIS YEAR'S TARGET"
+            }
+          ]
+        },
+        {
+          "say": "ప్రభుత్వ శాఖల కోర్టు కేసుల విశ్లేషణకు, లీగల్ ఏఐ యాప్ ను కూడా ప్రారంభించారు.",
+          "caption": "To analyse government departments' court cases, a Legal AI app was also launched.",
+          "visual": {
+            "scene": "tech",
+            "kick": "LEGAL AI APP LAUNCHED"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The South First, 15 Dec 2026",
+          "url": "https://thesouthfirst.com/andhrapradesh/andhra-cm-unveils-shigra-system-legal-ai-app-urges-collectors-to-turn-districts-into-growth-engines/"
+        },
+        {
+          "name": "NationPress, 15 Dec 2026",
+          "url": "https://www.nationpress.com/all/naidu-tells-collectors-make-every-district-grow"
+        },
+        {
+          "name": "Social News XYZ (IANS), 15 Dec 2026",
+          "url": "https://www.socialnews.xyz/2026/12/15/andhra-cm-naidu-calls-for-stepping-up-economic-activity/"
+        },
+        {
+          "name": "Deccan Chronicle, 15 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-naidu-launches-shigra-legal-ai-stack-to-speed-up-governance-2014252"
+        },
+        {
+          "name": "Matrix News, 15 Dec 2026",
+          "url": "https://web.matrixnews.in/news/zy7jium4q7ucg/naidu-sets-80-percent-citizen-satisfaction-target-for-andhra-pradesh-services"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "IPL 2027 auction today in Goa: 282 players, 66 slots",
+      "narration": [
+        {
+          "say": "ఐపీఎల్ రెండు వేల ఇరవై ఏడు వేలం, ఇవాళ ఉదయం పదకొండు గంటలకు, గోవాలో జరగనుంది.",
+          "caption": "The IPL 2027 auction is scheduled for 11 am today in Goa.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ga",
+            "label": "Goa",
+            "sublabel": "Today · 11 am IST",
+            "kick": "IPL AUCTION TODAY"
+          }
+        },
+        {
+          "say": "అరవై ఆరు స్థానాల కోసం, రెండు వందల ఎనభై రెండు మంది ఆటగాళ్లు పోటీలో ఉన్నారు.",
+          "caption": "For 66 slots, 282 players are in the running.",
+          "visual": {
+            "scene": "stat",
+            "value": 282,
+            "label": "Players for 66 slots",
+            "icon": "people",
+            "kick": "282 PLAYERS, 66 SLOTS"
+          }
+        },
+        {
+          "say": "లక్నో జట్టు దగ్గర అత్యధికంగా, యాభై కోట్ల ఎనభై ఐదు లక్షల రూపాయలు ఉన్నాయి.",
+          "caption": "Lucknow have the biggest purse, ₹50.85 crore.",
+          "visual": {
+            "scene": "money",
+            "amount": 50.85,
+            "suffix": " cr",
+            "label": "Lucknow · biggest purse",
+            "backdrop": "city",
+            "kick": "BIGGEST PURSE"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard, 15 Dec 2026",
+          "url": "https://www.business-standard.com/amp/cricket/ipl/ipl-2027-mini-auction-preview-goa-purses-ben-stokes-deepak-chahar-uncapped-players-126121501046_1.html"
+        },
+        {
+          "name": "NationPress, 15 Dec 2026",
+          "url": "https://www.nationpress.com/sports/ipl-2027-auction-282-players-66-slots"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Telangana seeks ₹30,000 crore drought aid from the Centre",
+      "narration": [
+        {
+          "say": "సోమవారం ప్రీ బడ్జెట్ సమావేశంలో, ముప్పై వేల కోట్ల రూపాయల కరువు సాయం ఇవ్వాలని, తెలంగాణ డిప్యూటీ సీఎం భట్టి విక్రమార్క కోరారు.",
+          "caption": "At Monday's pre-budget meeting, ₹30,000 crore in drought aid was sought by Telangana Deputy CM Bhatti Vikramarka.",
+          "visuals": [
+            {
+              "scene": "money",
+              "amount": 30000,
+              "suffix": " cr",
+              "label": "Drought aid sought",
+              "backdrop": "dry",
+              "kick": "TELANGANA SEEKS DROUGHT AID"
+            },
+            {
+              "scene": "speaker",
+              "who": "Bhatti",
+              "quote": "Telangana needs special drought assistance",
+              "kick": "PRE-BUDGET MEETING"
+            }
+          ]
+        },
+        {
+          "say": "ఈ ఖరీఫ్ లో, ముప్పై ఒక్క జిల్లాల్లోని, మూడు వందల అరవై ఐదు మండలాలు కరువు బారిన పడ్డాయని ఆయన చెప్పారు.",
+          "caption": "This Kharif season, across 31 districts, 365 mandals were hit by drought, he said.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "tg",
+            "label": "365 mandals",
+            "sublabel": "31 districts · Kharif 2026",
+            "kick": "DROUGHT-HIT AREAS"
+          }
+        },
+        {
+          "say": "ముప్పై ఎనిమిది వేల ఐదు వందల తొంభై ఐదు కోట్ల, హైదరాబాద్ మెట్రో రెండో దశకు కూడా, ఆమోదం కోరారు.",
+          "caption": "For the ₹38,595 crore Hyderabad Metro Phase II too, he sought approval.",
+          "visual": {
+            "scene": "transport",
+            "mode": "metro",
+            "kick": "METRO PHASE II: ₹38,595 CR"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Hans India, 15 Dec 2026",
+          "url": "https://www.thehansindia.com/news/cities/hyderabad/bhatti-seeks-rs-30k-cr-spl-drought-aid-from-centre-1151601"
+        },
+        {
+          "name": "NewsMeter, 14 Dec 2026",
+          "url": "https://newsmeter.in/regional/telangana/telanganas-wish-list-for-budget-hyderabad-metro-phase-ii-rrr-iim-and-rs-30000-crore-drought-relief-781290"
+        },
+        {
+          "name": "UNI, 14 Dec 2026",
+          "url": "https://www.uniindia.com/national/drought-relief-telangana-metro/276985"
+        },
+        {
+          "name": "National Herald (PTI), 14 Dec 2026",
+          "url": "https://www.nationalheraldindia.com/national/states-seek-gst-compensation-drought-aid-budget-2027"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Inflation at 6.17%, onions up 118%; Sensex slips 143 points",
+      "narration": [
+        {
+          "say": "నవంబర్ లో రిటైల్ ద్రవ్యోల్బణం, ఆరు పాయింట్ ఒకటి ఏడు శాతానికి పెరిగింది. ఉల్లి ధరలు ఏడాదిలో, దాదాపు నూట పద్దెనిమిది శాతం పెరిగాయి.",
+          "caption": "In November, retail inflation rose to 6.17%. Onion prices, in one year, rose by about 118%.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 6.17,
+              "suffix": "%",
+              "label": "Retail inflation · November",
+              "icon": "up",
+              "kick": "PRICES KEEP RISING"
+            },
+            {
+              "scene": "market",
+              "direction": "up",
+              "index": "ONION PRICES",
+              "value": "+117.87%",
+              "change": "vs November 2025",
+              "kick": "ONIONS UP 118%"
+            }
+          ]
+        },
+        {
+          "say": "ఆంధ్రప్రదేశ్ లో ద్రవ్యోల్బణం ఏడు పాయింట్ సున్నా రెండు శాతం, తెలంగాణలో ఆరు పాయింట్ ఆరు ఎనిమిది శాతంగా ఉంది.",
+          "caption": "In Andhra Pradesh inflation is 7.02%, and in Telangana 6.68%.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "AP 7.02%",
+              "sublabel": "Inflation · November",
+              "kick": "ABOVE INDIA'S 6.17%"
+            },
+            {
+              "scene": "stat",
+              "value": 6.68,
+              "suffix": "%",
+              "label": "Telangana inflation · November",
+              "icon": "up",
+              "kick": "ALSO ABOVE INDIA'S 6.17%"
+            }
+          ]
+        },
+        {
+          "say": "మంగళవారం, సెన్సెక్స్ నూట నలభై మూడు పాయింట్లు తగ్గి ముగిసింది.",
+          "caption": "On Tuesday, the Sensex ended 143 points lower.",
+          "visual": {
+            "scene": "market",
+            "direction": "down",
+            "index": "SENSEX",
+            "value": "84,459.91",
+            "change": "142.64 pts",
+            "kick": "SENSEX SLIPS"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "MoSPI press release, 14 Dec 2026",
+          "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
+        },
+        {
+          "name": "Outlook India, 14 Dec 2026",
+          "url": "https://www.outlookindia.com/national/india-retail-inflation-november-2026-cpi-food-prices"
+        },
+        {
+          "name": "India TV, 15 Dec 2026",
+          "url": "https://www.indiatvnews.com/business/news/sensex-drops-142-points-nifty-fails-to-hold-26-000-as-traders-book-profit-2026-12-15-1061933"
+        },
+        {
+          "name": "Dainik Jagran English, 15 Dec 2026",
+          "url": "https://english.dainikjagranmpcg.com/business/sensex-falls-143-points-nifty-closes-below-25901/article-51571"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 16 Dec 2026 | India-US Trade Deal, IPL Auction Day, Onions Up 118% #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. India and the US signed a joint statement on an interim trade deal on the sidelines of the G20 summit in Miami on Monday, 14 December (US time). Reports put the US tariff on eligible Indian goods at 17 per cent. The agreement still needs legal review and Union Cabinet approval, and officials say it could take three to four months to come into force. Congress leader Rahul Gandhi put five questions to the government, including which US farm products are being allowed in; Commerce Minister Piyush Goyal replied that farm items in which India is self-sufficient have been kept out, and that the $500 billion figure for purchases from the US is an intention, not a commitment.\n2. At the 9th District Collectors' Conference in Amaravati on Tuesday, 15 December, Andhra Pradesh CM N. Chandrababu Naidu asked collectors to turn their districts into growth engines. The state's gross output (GSDP) was put at Rs 16.24 lakh crore for 2025-26, with a target of Rs 18.77 lakh crore for 2026-27. He set a target of 80 per cent public satisfaction with government services, and a Legal AI app to help officials analyse court cases was launched.\n3. The IPL 2027 player auction is scheduled for 11 am IST today, 16 December, in Goa. 282 players are shortlisted for 66 slots. Lucknow Super Giants have the biggest purse, Rs 50.85 crore, and Gujarat Titans the smallest, Rs 8.75 crore.\n4. At a pre-budget meeting chaired by Union Finance Minister Nirmala Sitharaman in New Delhi on Monday, 14 December, Telangana Deputy CM Bhatti Vikramarka sought Rs 30,000 crore in drought assistance. He said 365 mandals across 31 districts were affected by drought in the 2026 Kharif season. He also sought approval for Hyderabad Metro Phase II: 122.9 km, Rs 38,595 crore.\n5. Retail inflation rose to 6.17 per cent in November from 6.09 per cent in October (provisional official data). Onion prices were 117.87 per cent higher than a year earlier. Inflation was 7.02 per cent in Andhra Pradesh and 6.68 per cent in Telangana. On Tuesday, the Sensex closed 142.64 points lower at 84,459.91 and the Nifty 50 fell 30.90 points to 25,900.60.",
+    "tags": [
+      "India US trade deal",
+      "G20 Miami",
+      "Piyush Goyal",
+      "Rahul Gandhi",
+      "Chandrababu Naidu",
+      "Amaravati",
+      "IPL 2027 auction",
+      "IPL auction Goa",
+      "Bhatti Vikramarka",
+      "Hyderabad Metro",
+      "Inflation India",
+      "Onion price"
+    ]
+  }
+}
