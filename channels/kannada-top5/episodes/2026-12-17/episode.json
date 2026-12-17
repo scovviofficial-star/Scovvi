@@ -1,0 +1,299 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-17",
+  "date_label": "THU · 17 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "sports",
+      "headline": "Rohit's 179 in Bengaluru helps India level the series",
+      "narration": [
+        {
+          "say": "ಬೆಂಗಳೂರಿನ ಚಿನ್ನಸ್ವಾಮಿ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ರೋಹಿತ್ ಶರ್ಮಾ, ನೂರ ಇಪ್ಪತ್ತೆರಡು ಎಸೆತಗಳಲ್ಲಿ ನೂರ ಎಪ್ಪತ್ತೊಂಬತ್ತು ರನ್ ಸಿಡಿಸಿದರು.",
+          "caption": "At Bengaluru's Chinnaswamy Stadium, Rohit Sharma smashed 179 runs off 122 balls.",
+          "visual": {
+            "scene": "sport",
+            "sport": "cricket",
+            "score": "ROHIT 179 (122)",
+            "kick": "ROHIT'S 179 IN BENGALURU"
+          }
+        },
+        {
+          "say": "ಶ್ರೀಲಂಕಾವನ್ನು ತೊಂಬತ್ತಾರು ರನ್ ಅಂತರದಿಂದ ಸೋಲಿಸಿದ ಭಾರತ, ಸರಣಿಯನ್ನು ಸಮ ಮಾಡಿದೆ. ನಿರ್ಣಾಯಕ ಪಂದ್ಯ ಶನಿವಾರ ಅಹಮದಾಬಾದ್ ನಗರದಲ್ಲಿ.",
+          "caption": "Beating Sri Lanka by 96 runs, India have levelled the series. The decider is on Saturday in Ahmedabad.",
+          "visuals": [
+            {
+              "scene": "trophy",
+              "big": "96",
+              "label": "Run win · Series 1–1",
+              "stars": 3,
+              "kick": "INDIA WIN BY 96 RUNS"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "19",
+              "event": "Decider",
+              "decor": "none",
+              "kick": "3RD ODI · AHMEDABAD"
+            }
+          ]
+        },
+        {
+          "say": "ಇತ್ತ ಐಪಿಎಲ್ ಹರಾಜಿನಲ್ಲಿ, ಮಥೀಶ ಪತಿರಾನ ಇಪ್ಪತ್ತೆಂಟು ಕೋಟಿ ರೂಪಾಯಿಗೆ ಮುಂಬೈ ಇಂಡಿಯನ್ಸ್ ಸೇರಿ, ಅತ್ಯಂತ ದುಬಾರಿ ಆಟಗಾರರಾದರು.",
+          "caption": "Meanwhile at the IPL auction, Matheesha Pathirana joined Mumbai Indians for ₹28 crore, becoming the costliest player ever.",
+          "visual": {
+            "scene": "money",
+            "amount": 28,
+            "suffix": " cr",
+            "label": "Pathirana · IPL record price",
+            "backdrop": "city",
+            "kick": "IPL AUCTION RECORD"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Asianet Newsable (ANI), 16 Dec 2026",
+          "url": "https://newsable.asianetnews.com/sports/rohit-sharma-hits-179-as-india-defeats-sri-lanka-by-96-runs-today-articleshow-pdmss6y"
+        },
+        {
+          "name": "NewsX, 17 Dec 2026",
+          "url": "https://www.newsx.com/sports/ind-vs-sl-2nd-odi-rohit-sharmas-explosive-179-bowlers-shine-as-india-hammer-sl-by-96-runs-to-level-series-1-1-299571/"
+        },
+        {
+          "name": "Khel Now, 16 Dec 2026",
+          "url": "https://khelnow.com/cricket/ipl-2027-auction-all-sold-unsold-player-202612"
+        },
+        {
+          "name": "CricketAddictor, 16 Dec 2026",
+          "url": "https://cricketaddictor.com/cricket-news/ipl-2027-auction-full-list-of-players-sold-unsold-most-expensive-players-and-all-10-teams-complete-squads-467200/"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Shakti cards only for women voters of Karnataka, says CM",
+      "narration": [
+        {
+          "say": "ಉಚಿತ ಬಸ್ ಪ್ರಯಾಣದ ಶಕ್ತಿ ಕಾರ್ಡ್, ಕರ್ನಾಟಕದ ಮತದಾರ ಮಹಿಳೆಯರಿಗೆ ಮಾತ್ರ ಸಿಗಲಿದೆ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಶಿವಕುಮಾರ್ ಹೇಳಿದ್ದಾರೆ.",
+          "caption": "Shakti cards for free bus travel will go only to women voters of Karnataka, CM Shivakumar has said.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Shivakumar",
+            "quote": "We will give cards to our voters",
+            "kick": "SHAKTI CARDS: VOTERS ONLY"
+          }
+        },
+        {
+          "say": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಮೂರರಿಂದ ಮಹಿಳೆಯರು ಎಂಟು ನೂರ ಅರವತ್ತೆಂಟು ಕೋಟಿ ಉಚಿತ ಪ್ರಯಾಣ ಮಾಡಿದ್ದು, ಸರ್ಕಾರಕ್ಕೆ ಇಪ್ಪತ್ತೆರಡು ಸಾವಿರದ ಒಂಬೈನೂರ ಅರವತ್ತು ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚವಾಗಿದೆ.",
+          "caption": "Since 2023, women have taken 868 crore free rides, costing the government ₹22,960 crore.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 868,
+              "from": 0,
+              "suffix": " crore",
+              "label": "Free rides since 2023",
+              "icon": "people"
+            },
+            {
+              "scene": "money",
+              "amount": 22960,
+              "suffix": " cr",
+              "label": "Cost of free rides",
+              "backdrop": "city"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald, 16 Dec 2026",
+          "url": "https://www.deccanherald.com/india/karnataka/shakti-cards-only-for-women-voters-in-karnataka-d-k-shivakumar-4256931"
+        },
+        {
+          "name": "Business Upturn, 16 Dec 2026",
+          "url": "https://businessupturn.com/nation/only-women-voters-in-karnataka-will-get-shakti-cards-says-cm-d-k-shivakumar/"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "headline": "India and the EU sign their free trade agreement",
+      "narration": [
+        {
+          "say": "ಭಾರತ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟ, ಬ್ರಸೆಲ್ಸ್ ನಗರದಲ್ಲಿ ಮುಕ್ತ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಹಾಕಿವೆ.",
+          "caption": "India and the European Union, in Brussels, have signed their free trade agreement.",
+          "visual": {
+            "scene": "handshake",
+            "left": "",
+            "right": "",
+            "kick": "INDIA–EU DEAL SIGNED"
+          }
+        },
+        {
+          "say": "ಭಾರತದ ಬಟ್ಟೆ, ಚರ್ಮ ಮತ್ತು ಪಾದರಕ್ಷೆಗಳ ಮೇಲಿನ ಸುಂಕ ರದ್ದಾಗಲಿದೆ. ನಿಗದಿತ ಕೋಟಾದಲ್ಲಿ ಯುರೋಪ್ ಕಾರುಗಳ ಸುಂಕ, ಶೇಕಡಾ ನೂರ ಹತ್ತರಿಂದ ಹತ್ತಕ್ಕೆ ಇಳಿಯಲಿದೆ.",
+          "caption": "On Indian textiles, leather and footwear, tariffs will go. Within a set quota, duty on European cars will fall from 110% to 10%.",
+          "visuals": [
+            {
+              "scene": "factory",
+              "kick": "ZERO DUTY: TEXTILES, LEATHER"
+            },
+            {
+              "scene": "stat",
+              "text": "110% → 10%",
+              "label": "Duty on EU cars, within a quota",
+              "icon": "car"
+            }
+          ]
+        },
+        {
+          "say": "ಯುರೋಪ್ ಸಂಸತ್ತಿನ ಒಪ್ಪಿಗೆ ಇನ್ನೂ ಬೇಕಿದ್ದು, ಮುಂದಿನ ವರ್ಷದ ಮೊದಲಾರ್ಧದಲ್ಲಿ ಅದು ಸಿಗುವ ನಿರೀಕ್ಷೆಯಿದೆ.",
+          "caption": "The European Parliament's approval is still needed; in the first half of next year, it is expected.",
+          "visual": {
+            "scene": "calendar",
+            "month": "Jan–Jun",
+            "day": "2027",
+            "event": "EU vote expected",
+            "decor": "none",
+            "kick": "EU PARLIAMENT NOD PENDING"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Wire, 17 Dec 2026",
+          "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+        },
+        {
+          "name": "News4JAX (AP), 16 Dec 2026",
+          "url": "https://www.news4jax.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/"
+        },
+        {
+          "name": "Ada Derana, 17 Dec 2026",
+          "url": "https://adaderana.lk/news/253462"
+        }
+      ]
+    },
+    {
+      "category": "bengaluru",
+      "headline": "Whitefield, Hoodi water supply hit tonight, 6 pm to 6 am",
+      "narration": [
+        {
+          "say": "ಬೆಂಗಳೂರಿನ ವೈಟ್ಫೀಲ್ಡ್, ಹೂಡಿ ಮತ್ತು ಸುತ್ತಮುತ್ತ, ಇಂದು ಸಂಜೆ ಆರರಿಂದ ನಾಳೆ ಬೆಳಗ್ಗೆ ಆರರವರೆಗೆ, ಕಾವೇರಿ ನೀರು ಪೂರೈಕೆಯಲ್ಲಿ ವ್ಯತ್ಯಯವಾಗಲಿದೆ.",
+          "caption": "In Bengaluru's Whitefield, Hoodi and nearby areas, from 6 pm today to 6 am tomorrow, Cauvery water supply will be disrupted.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Bengaluru",
+            "sublabel": "Whitefield · Hoodi",
+            "kick": "WATER CUT: 6 PM TO 6 AM"
+          }
+        },
+        {
+          "say": "ಕಾವೇರಿ ಐದನೇ ಹಂತದ ಕೊಳವೆಯ ಸೋರಿಕೆ ದುರಸ್ತಿ ಇದಕ್ಕೆ ಕಾರಣ. ಅಗತ್ಯ ನೀರನ್ನು ಮೊದಲೇ ಸಂಗ್ರಹಿಸಿಡಿ ಎಂದು ಜಲಮಂಡಳಿ ಕೋರಿದೆ.",
+          "caption": "Repair of a leak on the Cauvery Stage 5 pipeline is the reason. Store the water you need in advance, the water board asks.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "text": "12 HOURS",
+              "label": "Cauvery Stage 5 leak repair",
+              "icon": "water"
+            },
+            {
+              "scene": "speaker",
+              "who": "Water Board",
+              "quote": "Please store the water you need in advance"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Bengaluru Live, 16 Dec 2026",
+          "url": "https://thebengalurulive.com/bwssb-cauvery-5th-stage-air-valve-replacement-whitefield-hoodi-water-supply-hit-dec-17-6pm-dec-18-6am/"
+        },
+        {
+          "name": "Asianet Newsable, 17 Dec 2026",
+          "url": "https://newsable.asianetnews.com/karnataka-news/bengaluru-water-cut-bwssb-12-hour-supply-disruption-december-17-18-check-affected-areas-articleshow-f39wofe"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex falls 923 points; PSU banks and IT hit hardest",
+      "narration": [
+        {
+          "say": "ಷೇರುಪೇಟೆಯಲ್ಲಿ ಬುಧವಾರ ಸೆನ್ಸೆಕ್ಸ್ ಒಂಬೈನೂರ ಇಪ್ಪತ್ತಮೂರು ಅಂಶ ಕುಸಿದು, ಎಂಬತ್ತಮೂರು ಸಾವಿರದ ಐದು ನೂರ ಮೂವತ್ತೇಳಕ್ಕೆ ಮುಕ್ತಾಯವಾಯಿತು.",
+          "caption": "In the stock market on Wednesday, the Sensex fell 923 points to close at 83,537.",
+          "visual": {
+            "scene": "market",
+            "direction": "down",
+            "index": "SENSEX",
+            "value": "83,537",
+            "change": "−923 pts (−1.09%)",
+            "kick": "SENSEX FALLS 923 POINTS"
+          }
+        },
+        {
+          "say": "ಸರ್ಕಾರಿ ಬ್ಯಾಂಕ್ ಮತ್ತು ಐಟಿ ಷೇರುಗಳು ಹೆಚ್ಚು ನಷ್ಟ ಕಂಡವು.",
+          "caption": "State-run bank and IT shares lost the most.",
+          "visual": {
+            "scene": "stat",
+            "value": 3.75,
+            "from": 0,
+            "prefix": "−",
+            "suffix": "%",
+            "label": "Nifty PSU Bank index",
+            "icon": "down",
+            "kick": "BANKS AND IT HIT HARDEST"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard, 16 Dec 2026",
+          "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+        },
+        {
+          "name": "Marketcalls, 16 Dec 2026",
+          "url": "https://www.marketcalls.in/futures-and-options/post-market-report-16-december-2026.html"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | 17 Dec 2026 | Rohit's 179 in Bengaluru, Shakti Cards, EU Deal #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. Cricket: India beat Sri Lanka by 96 runs in the second ODI at the M. Chinnaswamy Stadium, Bengaluru, on Wednesday, December 16, to level the three-match series 1-1. Rohit Sharma made 179 off 122 balls with 16 fours and 11 sixes as India scored 397 for 8; Sri Lanka were all out for 301. The decider is scheduled for Saturday, December 19, in Ahmedabad. At the IPL 2027 auction in Goa, Matheesha Pathirana went to Mumbai Indians for ₹28 crore, the highest price in IPL history. In all, 68 players were sold.\n2. Shakti cards: CM D K Shivakumar said on Wednesday that only women registered as voters in Karnataka will be issued identity cards for free travel on state-run buses under the Shakti scheme. He said women from other states were also using the scheme. The card will carry a photograph and can be swiped; it can also be used on the metro, but metro rides remain paid. Since 2023, women have taken 868.54 crore free rides at a cost of ₹22,960.20 crore to the government. No rollout date was reported.\n3. India-EU trade deal: India and the European Union signed their free trade agreement in Brussels on Wednesday, during PM Narendra Modi's visit. Tariffs of up to 12% on Indian textiles and apparel and up to 17% on leather and footwear are to be removed. India's duty on European cars is to fall from 110% to 10% within a quota of 2.5 lakh vehicles a year. The European Parliament must still approve the deal; lawmakers expect that in the first half of 2027.\n4. Bengaluru water supply: Cauvery water supply to Whitefield, Hoodi and nearby areas will be disrupted from 6 pm today, December 17, to 6 am on December 18, while BWSSB replaces a leaking air valve on the Cauvery 5th Stage pipeline along Doddamara Road. Residents are asked to store the water they need in advance.\n5. Markets: The Sensex closed 922.59 points (1.09%) lower at 83,537.32 on Wednesday, and the Nifty 50 fell 233.90 points to 25,666.70. The Nifty PSU Bank index fell 3.75% and Nifty IT 2.71%. Market reports cited weak global cues and fears of a US rate hike.",
+    "tags": [
+      "Rohit Sharma 179",
+      "India vs Sri Lanka",
+      "Chinnaswamy Stadium",
+      "IPL 2027 auction",
+      "Matheesha Pathirana",
+      "Shakti scheme",
+      "D K Shivakumar",
+      "India EU trade deal",
+      "Whitefield water cut",
+      "BWSSB",
+      "Sensex today",
+      "Kannada stories"
+    ]
+  }
+}
