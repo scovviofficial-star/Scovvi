@@ -1,0 +1,353 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-17",
+  "date_label": "THU · 17 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "sports",
+      "headline": "Rohit's 179 powers India to a 96-run win in Bengaluru",
+      "narration": [
+        {
+          "say": "బుధవారం బెంగళూరులో, రోహిత్ శర్మ నూట ఇరవై రెండు బంతుల్లో, నూట డెబ్బై తొమ్మిది పరుగులు చేశాడు.",
+          "caption": "On Wednesday in Bengaluru, Rohit Sharma, off 122 balls, hit 179 runs.",
+          "visual": {
+            "scene": "sport",
+            "sport": "cricket",
+            "score": "ROHIT 179 (122)",
+            "kick": "ROHIT'S 179 OFF 122 BALLS"
+          }
+        },
+        {
+          "say": "భారత్ మూడు వందల తొంభై ఏడు పరుగులు చేసి, శ్రీలంకను మూడు వందల ఒకటికి ఆలౌట్ చేసింది. తొంభై ఆరు పరుగుల తేడాతో గెలిచింది.",
+          "caption": "India made 397 and bowled Sri Lanka out for 301. They won by 96 runs.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 397,
+              "label": "India's total · Sri Lanka 301",
+              "icon": "up",
+              "kick": "INDIA 397, SRI LANKA 301"
+            },
+            {
+              "scene": "trophy",
+              "big": "96 RUNS",
+              "label": "India's winning margin",
+              "kick": "INDIA WIN 2ND ODI"
+            }
+          ]
+        },
+        {
+          "say": "సిరీస్ ఒకటి ఒకటితో సమం అయింది. నిర్ణయాత్మక మ్యాచ్, శనివారం అహ్మదాబాద్ లో జరగనుంది.",
+          "caption": "The series is level at 1–1. The decider is scheduled for Saturday in Ahmedabad.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "gj",
+            "label": "Ahmedabad",
+            "sublabel": "3rd ODI · Sat 19 Dec",
+            "kick": "SERIES LEVEL AT 1–1"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Times Argus (AP), 16 Dec 2026",
+          "url": "https://www.timesargus.com/sports/pro_national_sports/rohit-sharma-s-179-helps-india-beat-sri-lanka-by-96-runs-to-level-odi/article_94aa5072-c635-58f2-9af8-17916ddde1b6.html"
+        },
+        {
+          "name": "Sunday Guardian, 16 Dec 2026",
+          "url": "https://sundayguardianlive.com/sports/cricket-ind-vs-sl-2nd-odi-rohit-sharma-179-mohammed-siraj-three-for-power-india-national-cricket-team-96-run-win-sri-lanka-national-cricket-team-bengaluru-levels-series-1-1-full-scorecard-337067/"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "headline": "India and the EU sign their free trade agreement",
+      "narration": [
+        {
+          "say": "బ్రస్సెల్స్ లో, ప్రధాని మోదీ సమక్షంలో, భారత్, యూరోపియన్ యూనియన్, స్వేచ్ఛా వాణిజ్య ఒప్పందంపై సంతకం చేశాయి.",
+          "caption": "In Brussels, in PM Modi's presence, India and the European Union signed a free trade agreement.",
+          "visual": {
+            "scene": "handshake",
+            "kick": "INDIA–EU TRADE DEAL SIGNED"
+          }
+        },
+        {
+          "say": "ఒప్పందం అమల్లోకి వస్తే, వస్త్రాలు, తోలు, సముద్ర ఉత్పత్తులు, ఆభరణాలు వంటి, దాదాపు ముప్పై మూడు బిలియన్ డాలర్ల ఎగుమతులపై సుంకం సున్నా అవుతుంది.",
+          "caption": "Once it takes effect, for textiles, leather, marine products, jewellery and more, about $33 billion of exports, the tariff becomes zero.",
+          "visuals": [
+            {
+              "scene": "factory",
+              "value": 0,
+              "prefix": "",
+              "suffix": "%",
+              "label": "EU duty, once in force",
+              "kick": "TEXTILES, LEATHER, SEAFOOD"
+            },
+            {
+              "scene": "money",
+              "amount": 33,
+              "prefix": "$",
+              "suffix": " billion",
+              "label": "Indian exports set for zero duty",
+              "backdrop": "city",
+              "kick": "ZERO DUTY ONCE IN FORCE"
+            }
+          ]
+        },
+        {
+          "say": "ఇంకా యూరోపియన్ పార్లమెంట్ ఆమోదం కావాలి. రెండు వేల ఇరవై ఏడు మధ్య నాటికి, అమలు చేయాలన్నది లక్ష్యం.",
+          "caption": "The European Parliament's approval is still needed. By mid-2027, the aim is to have it in force.",
+          "visual": {
+            "scene": "stat",
+            "text": "MID-2027",
+            "label": "Aim for the deal to take effect",
+            "icon": "globe",
+            "kick": "EU PARLIAMENT VOTE PENDING"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daily Pioneer (PTI), 16 Dec 2026",
+          "url": "https://dailypioneer.com/world/india-european-union-ink-mother-of-all-trade-deals-in-brussels"
+        },
+        {
+          "name": "News4Jax (AP), 16 Dec 2026",
+          "url": "https://www.news4jax.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/"
+        },
+        {
+          "name": "The Wire, 17 Dec 2026",
+          "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+        },
+        {
+          "name": "Public TV English, 16 Dec 2026",
+          "url": "https://english.publictv.in/india-eu-sign-landmark-fta-in-presence-of-pm-modi-eu-leaders-costa-von-der-leyen/"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Andhra spinner Yeswanth goes to SRH for ₹15.25 crore",
+      "narration": [
+        {
+          "say": "ఆంధ్రప్రదేశ్ లోని గరివిడిలో పుట్టిన లెగ్ స్పిన్నర్ బైలపూడి యశ్వంత్ ను, ఐపీఎల్ వేలంలో, సన్ రైజర్స్ హైదరాబాద్ పదిహేను కోట్ల ఇరవై ఐదు లక్షలకు కొనుగోలు చేసింది.",
+          "caption": "Born in Garividi, Andhra Pradesh, leg-spinner Bailapudi Yeswanth was bought at the IPL auction by Sunrisers Hyderabad for ₹15.25 crore.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Garividi",
+              "sublabel": "Birthplace of B. Yeswanth",
+              "kick": "ANDHRA SPINNER'S BIG DAY"
+            },
+            {
+              "scene": "money",
+              "amount": 15.25,
+              "suffix": " cr",
+              "label": "Winning bid by Sunrisers",
+              "backdrop": "city",
+              "kick": "SOLD TO SUNRISERS"
+            }
+          ]
+        },
+        {
+          "say": "అతని కనీస ధర ముప్పై లక్షలు మాత్రమే. ఆంధ్రా ప్రీమియర్ లీగ్ లో రెండు సార్లు అమ్ముడుపోని యశ్వంత్, ఓ కోళ్ల రైతు కుమారుడు.",
+          "caption": "His base price was only ₹30 lakh. Unsold twice in the Andhra Premier League, Yeswanth is a poultry farmer's son.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 30,
+              "prefix": "₹",
+              "suffix": " lakh",
+              "label": "Yeswanth's base price",
+              "icon": "rupee",
+              "kick": "FROM ₹30 LAKH TO ₹15.25 CR"
+            },
+            {
+              "scene": "farm",
+              "mood": "green",
+              "kick": "A POULTRY FARMER'S SON"
+            }
+          ]
+        },
+        {
+          "say": "శ్రీలంక పేసర్ పతిరానను, ముంబై ఇండియన్స్ ఇరవై ఎనిమిది కోట్లకు కొనుగోలు చేసింది. ఇది ఐపీఎల్ వేలంలో రికార్డు ధర.",
+          "caption": "Sri Lankan pacer Pathirana was bought by Mumbai Indians for ₹28 crore. It is a record IPL auction price.",
+          "visual": {
+            "scene": "trophy",
+            "big": "₹28 CR",
+            "label": "Pathirana to Mumbai Indians",
+            "kick": "RECORD IPL AUCTION PRICE"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Sports (Willow), 16 Dec 2026",
+          "url": "https://sports.yahoo.com/general/articles/bailapudi-yeswanth-unsold-twice-andhra-155500148.html"
+        },
+        {
+          "name": "Outlook India, 16 Dec 2026",
+          "url": "https://www.outlookindia.com/sports/cricket/ipl-2027-auction-who-is-bailapudi-yeswanth-profile"
+        },
+        {
+          "name": "NationPress, 16 Dec 2026",
+          "url": "https://www.nationpress.com/sports/yeswanth-lands-indian-rupee1525-crore-srh-deal"
+        },
+        {
+          "name": "CricketTimes, 16 Dec 2026",
+          "url": "https://crickettimes.com/2026/12/ipl-2027-auction-complete-list-of-sold-players-teams-and-prices/"
+        },
+        {
+          "name": "The Open Press, 16 Dec 2026",
+          "url": "https://theopenpress.in/article/ipl-2027-auction-results-full-sold-players-list-teams-prices"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Telangana plans ₹4,150 crore healthcare upgrade",
+      "narration": [
+        {
+          "say": "తెలంగాణలో, ప్రపంచ బ్యాంకు నిధులతో, నాలుగు వేల నూట యాభై కోట్ల రూపాయల ఆరోగ్య ప్రణాళికను, మంత్రి దామోదర రాజనర్సింహ సమీక్షించారు.",
+          "caption": "In Telangana, with World Bank funds, a ₹4,150 crore health plan was reviewed by minister Damodar Rajanarsimha.",
+          "visuals": [
+            {
+              "scene": "money",
+              "amount": 4150,
+              "suffix": " cr",
+              "label": "World Bank-funded health plan",
+              "backdrop": "city",
+              "kick": "TELANGANA HEALTH PLAN"
+            },
+            {
+              "scene": "speaker",
+              "who": "Health Minister",
+              "quote": "Prepare an action plan with clear targets and timelines",
+              "kick": "PLAN REVIEWED"
+            }
+          ]
+        },
+        {
+          "say": "ప్రాంతీయ క్యాన్సర్ కేంద్రాలు, ట్రామా కేర్ కేంద్రాలు, మహిళలకు, వృద్ధులకు ప్రత్యేక కేంద్రాలు, డిజిటల్ హెల్త్ కార్డులు, ఇందులో ప్రతిపాదించారు.",
+          "caption": "Regional cancer centres, trauma care centres, special centres for women and the elderly, and digital health cards are proposed in it.",
+          "visuals": [
+            {
+              "scene": "health",
+              "kick": "CANCER, TRAUMA CENTRES"
+            },
+            {
+              "scene": "tech",
+              "kick": "DIGITAL HEALTH CARDS"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle, 16 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-health-dept-plans-4150-crore-healthcare-overhaul-with-world-bank-funding-2014638"
+        },
+        {
+          "name": "Andhra Jyothy, 16 Dec 2026",
+          "url": "https://www.andhrajyothy.com/2026/telangana/telangana-health-sector-4150-crore-plan-erk-1586226.html"
+        },
+        {
+          "name": "Andhra Prabha, 16 Dec 2026",
+          "url": "https://prabhanews.com/damodar-raja-narasimha-telangana-health-sector-world-bank-4150-crore/"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Sensex falls 923 points; PSU banks and IT hit hard",
+      "narration": [
+        {
+          "say": "బుధవారం సెన్సెక్స్, తొమ్మిది వందల ఇరవై మూడు పాయింట్లు పడిపోయి, ఎనభై మూడు వేల ఐదు వందల ముప్పై ఏడు వద్ద ముగిసింది.",
+          "caption": "On Wednesday the Sensex fell 923 points and closed at 83,537.",
+          "visual": {
+            "scene": "market",
+            "direction": "down",
+            "index": "SENSEX",
+            "value": "83,537.32",
+            "change": "922.59 pts",
+            "kick": "SENSEX DOWN 923 POINTS"
+          }
+        },
+        {
+          "say": "ప్రభుత్వ రంగ బ్యాంకుల సూచీ మూడు పాయింట్ ఎనిమిది శాతం, ఐటీ సూచీ రెండు పాయింట్ ఏడు శాతం తగ్గాయి.",
+          "caption": "The public sector bank index fell 3.8%, and the IT index 2.7%.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "value": 3.8,
+              "prefix": "−",
+              "suffix": "%",
+              "label": "Nifty PSU Bank index",
+              "icon": "down",
+              "kick": "PSU BANKS FALL MOST"
+            },
+            {
+              "scene": "tech",
+              "kick": "IT INDEX DOWN 2.7%"
+            }
+          ]
+        },
+        {
+          "say": "అమెరికా వడ్డీ రేట్లపై ఆందోళన, ప్రపంచ మార్కెట్ల బలహీన సంకేతాలు, ఇందుకు కారణాలని నివేదికలు చెబుతున్నాయి.",
+          "caption": "Worries over US interest rates and weak global market cues are the reasons, reports say.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Analysts",
+            "quote": "US rate worries and weak global cues",
+            "kick": "WHY IT FELL"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard, 16 Dec 2026",
+          "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+        },
+        {
+          "name": "HDFC Sky, 16 Dec 2026",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-16-2026-nifty-sensex-crash-as-it-psu-banks-drag"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 17 Dec 2026 | Rohit 179, Andhra's ₹15.25 Cr Spinner, India-EU Deal #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. India beat Sri Lanka by 96 runs in the second ODI in Bengaluru on Wednesday, 16 December, to level the three-match series 1-1. Rohit Sharma made 179 off 122 balls with 16 fours and 11 sixes, his 37th ODI century, as India posted 397 for 8. Sri Lanka were bowled out for 301 in 39.4 overs. The decider is scheduled for Saturday, 19 December, in Ahmedabad.\n2. India and the European Union signed their free trade agreement in Brussels on Wednesday, in the presence of PM Narendra Modi, European Council President Antonio Costa and European Commission President Ursula von der Leyen. Once it takes effect, tariffs on almost $33 billion of exports from labour-intensive sectors such as textiles, leather, footwear, marine products and jewellery are to fall to zero. The European Parliament still has to approve it, and both sides are aiming for it to take effect by mid-2027.\n3. Leg-spinner Bailapudi Yeswanth, 21, born in Garividi, Andhra Pradesh, was bought by Sunrisers Hyderabad for Rs 15.25 crore at the IPL 2027 auction in Goa on Wednesday, from a base price of Rs 30 lakh. The poultry farmer's son had gone unsold twice in the Andhra Premier League. Sri Lankan fast bowler Matheesha Pathirana went to Mumbai Indians for Rs 28 crore, the highest price in IPL auction history. In all, 68 players were sold for Rs 223.25 crore.\n4. Telangana Health Minister C. Damodar Rajanarsimha reviewed a Rs 4,150 crore healthcare plan to be taken up with World Bank funds. Proposals include regional cancer care centres, trauma care centres, special care centres for women, adolescent girls and the elderly, digital health cards and equipment for the new Osmania General Hospital building and TIMS hospitals. He asked officials to prepare an action plan with clear targets and timelines.\n5. The Sensex closed 922.59 points (1.09 per cent) lower at 83,537.32 on Wednesday, and the Nifty 50 fell 233.90 points to 25,666.70. The Nifty PSU Bank index fell 3.8 per cent and Nifty IT 2.7 per cent. Reports pointed to worries over US interest rates and weak global cues.",
+    "tags": [
+      "Rohit Sharma 179",
+      "India vs Sri Lanka",
+      "Bailapudi Yeswanth",
+      "Sunrisers Hyderabad",
+      "IPL 2027 auction",
+      "Pathirana",
+      "India EU trade deal",
+      "Free trade agreement",
+      "Telangana health",
+      "World Bank",
+      "Sensex",
+      "Nifty"
+    ]
+  }
+}
