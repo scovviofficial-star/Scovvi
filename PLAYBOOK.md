@@ -77,6 +77,9 @@ say so in the report.) Then post with the **Buffer** connector tools (load them 
    privacy: "public", madeForKids: false, isAiGenerated: true, notifySubscribers: true}`.
 3. Wait about 2 minutes, then `get_post` and confirm `status` is `sent` with no `error`; the YouTube link is `externalLink`.
    If Buffer rejects the video URL, wait 2 minutes and retry once.
+   If the post errors with "The daily posting limit for this channel has been reached", Buffer allows one post per
+   rolling 24 h: wait until 24 h + 2 min after the channel's previous post `sentAt`, then `edit_post` that same post with
+   `mode: "shareNow"` (don't create a second post). (`upload_asset` is not permitted on this connection; the URL asset works.)
 Never commit mp4/wav files (they are git-ignored). Never post anything except the episode you just made and checked.
 
 ## 6. Report
