@@ -1,0 +1,285 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-18",
+  "date_label": "FRI · 18 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "bengaluru",
+      "headline": "RCB's new owners complete ₹16,660 crore takeover",
+      "narration": [
+        {
+          "say": "ಬೆಂಗಳೂರಿನ ಆರ್ಸಿಬಿ ತಂಡಕ್ಕೆ ಈಗ ಹೊಸ ಮಾಲೀಕರು. ಆದಿತ್ಯ ಬಿರ್ಲಾ ಸಮೂಹದ ನೇತೃತ್ವದ ಒಕ್ಕೂಟ, ಹದಿನಾರು ಸಾವಿರದ ಆರು ನೂರ ಅರವತ್ತು ಕೋಟಿ ರೂಪಾಯಿಯ ಖರೀದಿಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದೆ.",
+          "caption": "Bengaluru's RCB now has new owners. A consortium led by the Aditya Birla Group has completed the ₹16,660 crore purchase.",
+          "visuals": [
+            {
+              "scene": "sport",
+              "sport": "cricket",
+              "score": "RCB",
+              "kick": "RCB HAS NEW OWNERS"
+            },
+            {
+              "scene": "money",
+              "amount": 16660,
+              "suffix": " cr",
+              "label": "Aditya Birla-led consortium",
+              "backdrop": "city"
+            }
+          ]
+        },
+        {
+          "say": "ಐಪಿಎಲ್ ಮತ್ತು ಡಬ್ಲ್ಯೂಪಿಎಲ್, ಎರಡೂ ತಂಡಗಳು ಈ ಒಪ್ಪಂದದಲ್ಲಿವೆ. ಆರ್ಯಮನ್ ಬಿರ್ಲಾ ತಂಡದ ಅಧ್ಯಕ್ಷರಾಗಲಿದ್ದಾರೆ.",
+          "caption": "The IPL and WPL teams are both part of the deal. Aryaman Birla will be the team's chairman.",
+          "visual": {
+            "scene": "stat",
+            "text": "IPL + WPL",
+            "label": "Chairman: Aryaman Birla",
+            "icon": "people"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI), 17 Dec 2026",
+          "url": "https://theprint.in/sport/aditya-birla-group-led-consortium-completes-acquisition-of-rcb-aryaman-birla-named-chairman/3129862/"
+        },
+        {
+          "name": "Yahoo Sports (Times of India), 17 Dec 2026",
+          "url": "https://sports.yahoo.com/general/articles/rcb-enters-era-owners-complete-230700939.html"
+        }
+      ]
+    },
+    {
+      "category": "national",
+      "headline": "Supreme Court bans construction on Ganga floodplains",
+      "narration": [
+        {
+          "say": "ಗಂಗಾ ನದಿಯ ನೂರು ವರ್ಷಗಳ ಪ್ರವಾಹ ಬಯಲು ವಲಯದಲ್ಲಿ, ಯಾವುದೇ ನಿರ್ಮಾಣಕ್ಕೆ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ನಿಷೇಧ ಹೇರಿದೆ.",
+          "caption": "In the Ganga's 100-year floodplain zone, the Supreme Court has banned all construction.",
+          "visual": {
+            "scene": "court",
+            "verdict": "No construction on Ganga floodplains",
+            "kick": "GANGA FLOODPLAIN BUILDING BAN"
+          }
+        },
+        {
+          "say": "ಹನ್ನೊಂದು ರಾಜ್ಯಗಳು ಈ ವಲಯಗಳನ್ನು ಗುರುತಿಸಬೇಕು. ಉಪಗ್ರಹದ ಮೂಲಕ ನಿರಂತರ ನಿಗಾ ಇಡಬೇಕು ಎಂದೂ ಕೋರ್ಟ್ ಸೂಚಿಸಿದೆ.",
+          "caption": "11 states must mark out these zones. Keep a constant watch by satellite, the court has also directed.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "up",
+              "label": "Ganga basin",
+              "sublabel": "11 states to mark zones"
+            },
+            {
+              "scene": "stat",
+              "text": "REAL-TIME",
+              "label": "Satellite watch",
+              "icon": "globe"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI), 17 Dec 2026",
+          "url": "https://theprint.in/india/sc-bans-construction-in-entire-100-year-floodplain-zone-of-ganga-directs-satellite-surveillance/3129395"
+        },
+        {
+          "name": "ETV Bharat, 17 Dec 2026",
+          "url": "https://www.etvbharat.com/en/bharat/sc-draws-red-line-on-ganga-floodplains-bans-construction-orders-satellite-watch-enn26121705954"
+        }
+      ]
+    },
+    {
+      "category": "defence",
+      "headline": "Navy to commission anti-submarine craft Amini today",
+      "narration": [
+        {
+          "say": "ಭಾರತೀಯ ನೌಕಾಪಡೆ ಇಂದು ವಿಶಾಖಪಟ್ಟಣದಲ್ಲಿ, ಜಲಾಂತರ್ಗಾಮಿ ನಿಗ್ರಹ ನೌಕೆ ಅಮಿನಿಯನ್ನು ಸೇವೆಗೆ ಸೇರಿಸಲಿದೆ.",
+          "caption": "The Indian Navy today, in Visakhapatnam, is set to commission the anti-submarine craft Amini.",
+          "visual": {
+            "scene": "warship",
+            "big": "AMINI",
+            "pennant": "P75",
+            "label": "Anti-submarine craft",
+            "kick": "NAVY TO COMMISSION AMINI"
+          }
+        },
+        {
+          "say": "ಕೋಲ್ಕತ್ತಾದ ಜಿಆರ್ಎಸ್ಇ ನಿರ್ಮಿಸಿದ ಈ ನೌಕೆಗೆ, ಲಕ್ಷದ್ವೀಪದ ಅಮಿನಿ ದ್ವೀಪದ ಹೆಸರಿಡಲಾಗಿದೆ. ಕರಾವಳಿಯ ಆಳವಿಲ್ಲದ ನೀರಿನಲ್ಲಿ, ನೀರಿನಾಳದ ಅಪಾಯಗಳನ್ನು ಪತ್ತೆಹಚ್ಚಿ ಎದುರಿಸುವುದು ಇದರ ಕೆಲಸ.",
+          "caption": "Built by Kolkata's GRSE, the ship is named after Amini Island in Lakshadweep. In shallow coastal waters, detecting and countering underwater threats is its job.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ld",
+              "label": "Amini Island",
+              "sublabel": "Lakshadweep"
+            },
+            {
+              "scene": "warship",
+              "big": "",
+              "label": "Detects underwater threats"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "PIB, Ministry of Defence, 17 Dec 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351051&reg=48&lang=2"
+        },
+        {
+          "name": "Indian Masterminds, 16 Dec 2026",
+          "url": "https://indianmasterminds.com/news/defence/indian-navy-ins-amini-conch-inspired-crest-258802/"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Bengaluru civic polls can finish only by March 16: SEC",
+      "narration": [
+        {
+          "say": "ಬೆಂಗಳೂರಿನ ಐದು ನಗರ ಪಾಲಿಕೆಗಳ ಚುನಾವಣೆಯನ್ನು, ಮಾರ್ಚ್ ಹದಿನಾರರೊಳಗೆ ಮಾತ್ರ ಮುಗಿಸಲು ಸಾಧ್ಯ ಎಂದು, ರಾಜ್ಯ ಚುನಾವಣಾ ಆಯೋಗ ಸುಪ್ರೀಂ ಕೋರ್ಟಿಗೆ ತಿಳಿಸಿದೆ.",
+          "caption": "Elections to Bengaluru's five city corporations can be completed only by March 16, the State Election Commission has told the Supreme Court.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Bengaluru",
+            "sublabel": "5 city corporations",
+            "kick": "BENGALURU POLLS BY MARCH 16"
+          }
+        },
+        {
+          "say": "ಮತದಾನಕ್ಕೆ ಆಯೋಗ ಎರಡು ದಿನಾಂಕ ಸೂಚಿಸಿದೆ: ಫೆಬ್ರವರಿ ಇಪ್ಪತ್ತೆರಡು ಅಥವಾ ಮಾರ್ಚ್ ಹನ್ನೆರಡು. ಕನಿಷ್ಠ ಅರವತ್ತೆಂಟು ದಿನ ಬೇಕು ಎಂದು ಅದು ಹೇಳಿದೆ.",
+          "caption": "For polling, the commission has proposed two dates: February 22 or March 12. It says it needs at least 68 days.",
+          "visuals": [
+            {
+              "scene": "calendar",
+              "month": "February",
+              "day": "22",
+              "event": "or March 12",
+              "decor": "none"
+            },
+            {
+              "scene": "election",
+              "value": 68,
+              "suffix": " days",
+              "label": "Needed at minimum"
+            }
+          ]
+        },
+        {
+          "say": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತರಿಂದ ಬೆಂಗಳೂರಿನಲ್ಲಿ ಚುನಾಯಿತ ಪಾಲಿಕೆ ಇಲ್ಲ. ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಇಂದು ಈ ಪ್ರಕರಣದ ವಿಚಾರಣೆ ನಡೆಸಲಿದೆ.",
+          "caption": "Since 2020, Bengaluru has had no elected civic body. The Supreme Court is scheduled to hear the case today.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "text": "SINCE 2020",
+              "label": "No elected civic body",
+              "icon": "home"
+            },
+            {
+              "scene": "court",
+              "verdict": "Hearing scheduled today"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald, 17 Dec 2026",
+          "url": "https://www.deccanherald.com/india/bengaluru-civic-polls-sec-tells-sc-elections-to-five-corporations-can-be-completed-only-by-march-16-4258059"
+        },
+        {
+          "name": "Deccan Herald, 17 Dec 2026",
+          "url": "https://www.deccanherald.com/india/karnataka/bengaluru/in-an-affidavit-to-supreme-court-sec-proposes-two-schedules-for-gba-polls-says-68-days-needed-4257943"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "India's men reach first World Team Squash semifinal",
+      "narration": [
+        {
+          "say": "ವಿಶ್ವ ಸ್ಕ್ವಾಷ್ ತಂಡ ಚಾಂಪಿಯನ್ಶಿಪ್ನಲ್ಲಿ, ಭಾರತದ ಪುರುಷರ ತಂಡ ಮೊದಲ ಬಾರಿಗೆ ಸೆಮಿಫೈನಲ್ ತಲುಪಿದೆ.",
+          "caption": "At the World Squash Team Championships, India's men's team has reached the semifinals for the first time.",
+          "visual": {
+            "scene": "trophy",
+            "big": "SEMIS",
+            "label": "First time ever",
+            "stars": 3,
+            "kick": "SQUASH: HISTORIC SEMIS"
+          }
+        },
+        {
+          "say": "ಸ್ವಿಟ್ಜರ್ಲೆಂಡ್ ತಂಡವನ್ನು ಎರಡಕ್ಕೆ ಸೊನ್ನೆ ಅಂತರದಿಂದ ಸೋಲಿಸಿ, ಕನಿಷ್ಠ ಕಂಚಿನ ಪದಕ ಖಚಿತಪಡಿಸಿಕೊಂಡಿದೆ. ಇಂದು ಸೆಮಿಫೈನಲ್ನಲ್ಲಿ ಫ್ರಾನ್ಸ್ ಎದುರು ಆಡಲಿದೆ.",
+          "caption": "Beating Switzerland 2–0, India have made sure of at least a bronze medal. Today, in the semifinal, they play France.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "text": "2–0",
+              "label": "Win over Switzerland",
+              "icon": "up"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "18",
+              "event": "Semi vs France",
+              "decor": "none"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle (PTI), 17 Dec 2026",
+          "url": "https://www.deccanchronicle.com/sports/india-men-storm-into-world-squash-team-championship-semifinals-2014882"
+        },
+        {
+          "name": "The Hawk (IANS), 17 Dec 2026",
+          "url": "https://www.thehawk.in/news/sports/badminton/indian-men-make-history-beat-swiss-to-reach-maiden-semis-in-world-squash-team-cships-2026"
+        },
+        {
+          "name": "IndiaSportsHub, 17 Dec 2026",
+          "url": "https://www.indiasportshub.com/articles/india-make-history-at-world-squash-team-championships-secure-first-ever-semi-final-and-assured-medal"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | 18 Dec 2026 | RCB's New Owners, Ganga Floodplain Ban, INS Amini #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. RCB's new owners: A consortium of the Aditya Birla Group, the Times of India Group, Bolt Ventures and Blackstone announced on Thursday, December 17, that it has completed its ₹16,660 crore acquisition of Royal Challengers Bengaluru after securing all requisite approvals, including from the BCCI. It bought 100% of Royal Challengers Sports Private Limited from United Spirits Limited, a Diageo subsidiary. The deal covers both the men's IPL team and the women's WPL team. Aryaman Vikram Birla will be chairman and Satyan Gajwani vice-chairman.\n2. Ganga floodplains: The Supreme Court has barred construction of any kind across the Ganga's floodplain zones, up to the one-in-100-year flood zone. A bench of Justices J B Pardiwala and K V Viswanathan directed 11 Ganga basin states to demarcate these zones on priority, under Central Water Commission guidelines, and ordered continuous real-time satellite surveillance with the help of ISRO's Space Applications Centre and the National Remote Sensing Centre. States must file compliance reports by the next hearing, fixed for February 24.\n3. Navy: The Indian Navy is scheduled to commission the anti-submarine warfare shallow water craft Amini and the diving support craft DSC A22 at Visakhapatnam today, December 18, with Vice Admiral Sanjay Bhalla, Flag Officer Commanding-in-Chief, Eastern Naval Command, presiding. Amini was built by GRSE, Kolkata, at L&T Shipbuilding, Kattupalli, and is named after Amini Island in Lakshadweep. It is designed to detect, track and counter underwater threats in coastal and shallow waters. DSC A22 was built by Titagarh Rail Systems Limited, Kolkata.\n4. Bengaluru civic polls: In an affidavit to the Supreme Court, Karnataka's State Election Commission said elections to the five city corporations under the Greater Bengaluru Authority cannot be completed by February 15. It proposed two schedules, with polling on February 22 or on March 12 (process complete by March 16), and sought permission to follow the second. It said it needs at least 68 days from the start of electoral-roll preparation and received the final roll data from the Election Commission of India only on December 16. Bengaluru has had no elected civic body since September 2020. The Supreme Court is scheduled to take up the matter today, December 18.\n5. Squash: India's men beat Switzerland 2-0 in the quarterfinals of the World Squash Team Championships in Cheongju, South Korea, on Thursday, reaching the semifinals for the first time and assuring at least a bronze medal. Ramit Tandon beat Nicolas Mueller 11-7, 11-5, 11-8 and Abhay Singh beat Dimitri Steinmann 12-10, 12-10, 11-4. India play France in the semifinal today, Friday, December 18.",
+    "tags": [
+      "RCB new owners",
+      "Royal Challengers Bengaluru",
+      "Aditya Birla",
+      "Ganga floodplain",
+      "Supreme Court",
+      "INS Amini",
+      "Indian Navy",
+      "Bengaluru civic polls",
+      "Greater Bengaluru Authority",
+      "World Squash Team Championships",
+      "India squash",
+      "Kannada stories"
+    ]
+  }
+}
