@@ -1,0 +1,353 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-18",
+  "date_label": "FRI · 18 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "defence",
+      "headline": "IAF flies the 25-tonne Zorawar light tank to Leh",
+      "narration": [
+        {
+          "say": "బుధవారం, వైమానిక దళానికి చెందిన సి పదిహేడు విమానం, ఇరవై ఐదు టన్నుల జొరావర్ తేలికపాటి ట్యాంకును, చండీగఢ్ నుంచి లేహ్ కు తీసుకెళ్లింది.",
+          "caption": "On Wednesday, an IAF C-17 aircraft flew the 25-tonne Zorawar light tank from Chandigarh to Leh.",
+          "visuals": [
+            {
+              "scene": "transport",
+              "mode": "plane",
+              "kick": "ZORAWAR TANK FLIES TO LEH"
+            },
+            {
+              "scene": "stat",
+              "value": 25,
+              "suffix": " tonnes",
+              "label": "Zorawar light tank, airlifted by a C-17",
+              "icon": "plane",
+              "kick": "25-TONNE TANK"
+            }
+          ]
+        },
+        {
+          "say": "లేహ్, పది వేల ఆరు వందల ఇరవై ఎనిమిది అడుగుల ఎత్తులో ఉంది. లద్దాఖ్ అవసరాల కోసమే, ఈ ట్యాంకును రూపొందించారు.",
+          "caption": "Leh is at a height of 10,628 feet. The tank was designed with Ladakh's needs in mind.",
+          "visual": {
+            "scene": "stat",
+            "value": 10628,
+            "suffix": " ft",
+            "label": "Altitude of Leh",
+            "icon": "up",
+            "kick": "BUILT FOR LADAKH"
+          }
+        },
+        {
+          "say": "డీఆర్డీవో పూర్తిగా స్వదేశీగా దీన్ని రూపొందించింది. ఇందులో నూట ఐదు మిల్లీమీటర్ల ప్రధాన తుపాకీ ఉంది.",
+          "caption": "DRDO designed it, fully indigenous. It has a 105 mm main gun.",
+          "visual": {
+            "scene": "factory",
+            "value": 105,
+            "suffix": " mm",
+            "label": "Main gun · DRDO design",
+            "kick": "MADE IN INDIA"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune, 16 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/defence/indian-air-force-airlifts-indigenous-25-tonne-zorawar-light-tank-from-chandigarh-to-leh/"
+        },
+        {
+          "name": "The Week, 16 Dec 2026",
+          "url": "https://www.theweek.in/news/defence/2026/12/16/a-25-tonne-tank-at-10628-feet-why-the-iafs-airlift-of-zorawar-to-leh-is-significant.html"
+        },
+        {
+          "name": "Deccan Chronicle, 16 Dec 2026",
+          "url": "https://www.deccanchronicle.com/nation/iaf-airlifts-25-tonne-zorawar-tank-to-leh-2014588"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Naidu seeks an Indian School of Energy in Amaravati",
+      "narration": [
+        {
+          "say": "గురువారం అమరావతిలో జరిగిన గ్రీన్ హైడ్రోజన్ సదస్సులో, ఐఎస్బీ తరహాలో ఇండియన్ స్కూల్ ఆఫ్ ఎనర్జీ ఏర్పాటు చేయాలని, ముఖ్యమంత్రి చంద్రబాబు కేంద్రాన్ని కోరారు.",
+          "caption": "At Thursday's Green Hydrogen Summit in Amaravati, an ISB-style Indian School of Energy is what CM Naidu asked the Centre for.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Amaravati",
+              "sublabel": "Green Hydrogen Summit",
+              "kick": "AP'S GREEN HYDROGEN PUSH"
+            },
+            {
+              "scene": "speaker",
+              "who": "CM Naidu",
+              "quote": "Set up an Indian School of Energy in Amaravati",
+              "kick": "ENERGY SCHOOL SOUGHT"
+            }
+          ]
+        },
+        {
+          "say": "అనకాపల్లి జిల్లా బయ్యవరం దగ్గర, దేశంలోనే మొదటి గ్రీన్ హైడ్రోజన్ ఇంధన కేంద్రం ఏర్పాటు చేస్తామని, కేంద్ర మంత్రి జోషి ప్రకటించారు.",
+          "caption": "Near Bayyavaram in Anakapalli district, the country's first green hydrogen refuelling station will be set up, Union minister Joshi announced.",
+          "visual": {
+            "scene": "stat",
+            "text": "1ST",
+            "label": "Green hydrogen refuelling station",
+            "icon": "bolt",
+            "kick": "INDIA'S FIRST, IN ANAKAPALLI"
+          }
+        },
+        {
+          "say": "ఆరు గ్రీన్ హైడ్రోజన్ ప్రాజెక్టుల్లో, సుమారు ఒక లక్షా ఇరవై మూడు వేల కోట్ల రూపాయల పెట్టుబడులు ఉన్నాయని, చంద్రబాబు చెప్పారు.",
+          "caption": "Six green hydrogen projects involve about ₹1.23 lakh crore of investment, Naidu said.",
+          "visual": {
+            "scene": "money",
+            "amount": 1.23,
+            "suffix": " lakh cr",
+            "label": "6 green hydrogen projects",
+            "backdrop": "city",
+            "kick": "₹1.23 LAKH CRORE"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle, 17 Dec 2026",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-seeks-indian-school-of-energy-in-amaravati-countrys-first-green-hydrogen-refuelling-station-in-anakapalli-2014940"
+        },
+        {
+          "name": "NewsMeter, 17 Dec 2026",
+          "url": "https://newsmeter.in/education/andhra-seeks-indian-school-of-energy-in-amaravati-on-the-lines-of-isb-781493"
+        },
+        {
+          "name": "The Hans India, 18 Dec 2026",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/ap-to-become-indias-leading-green-hydrogen-partner-cm-naidu-1152752"
+        },
+        {
+          "name": "NationPress, 17 Dec 2026",
+          "url": "https://www.nationpress.com/national/naidu-proposes-energy-school-in-amaravati"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Telangana takes full ownership of Hyderabad Metro",
+      "narration": [
+        {
+          "say": "హైదరాబాద్ మెట్రో రైలు, ఎల్ అండ్ టీ నుంచి, పూర్తిగా తెలంగాణ ప్రభుత్వం చేతికి వచ్చింది.",
+          "caption": "Hyderabad Metro Rail, from L&T, has fully passed to the Telangana government.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "tg",
+            "label": "Hyderabad",
+            "sublabel": "Metro Phase I",
+            "kick": "METRO NOW STATE-OWNED"
+          }
+        },
+        {
+          "say": "ఎల్ అండ్ టీ వాటా కోసం, వెయ్యి నాలుగు వందల అరవై ఒక్క కోట్ల రూపాయలు చెల్లించారు. సుమారు పదమూడు వేల ఐదు వందల కోట్ల రుణాన్ని కూడా ప్రభుత్వం తీసుకుంది.",
+          "caption": "For L&T's stake, ₹1,461 crore was paid. About ₹13,500 crore of debt was also taken on by the government.",
+          "visuals": [
+            {
+              "scene": "money",
+              "amount": 1461,
+              "suffix": " cr",
+              "label": "Price for L&T's entire stake",
+              "backdrop": "city",
+              "kick": "₹1,461 CR FOR L&T STAKE"
+            },
+            {
+              "scene": "stat",
+              "value": 13538,
+              "prefix": "₹",
+              "suffix": " cr",
+              "label": "Metro project debt taken on",
+              "icon": "rupee",
+              "kick": "DEBT TAKEN ON"
+            }
+          ]
+        },
+        {
+          "say": "అరవై తొమ్మిది పాయింట్ రెండు కిలోమీటర్ల, మూడు కారిడార్ల మొదటి దశ ఇది. రెండో దశను కేంద్రంతో కలిసి చేపట్టాలని రాష్ట్రం భావిస్తోంది.",
+          "caption": "This is the 69.2 km, three-corridor Phase I. Phase II, together with the Centre, is what the state plans.",
+          "visuals": [
+            {
+              "scene": "transport",
+              "mode": "metro",
+              "kick": "69.2 KM, 3 CORRIDORS"
+            },
+            {
+              "scene": "handshake",
+              "kick": "PHASE II: JOINT PLAN"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The News Minute, 17 Dec 2026",
+          "url": "https://www.thenewsminute.com/telangana/telangana-takes-over-hyderabad-metro-assumes-rs-13538-crore-project-debt"
+        },
+        {
+          "name": "IND Today, 17 Dec 2026",
+          "url": "https://indtoday.com/hyderabad-metro-takeover-rs-13500-crore-loan-pays-lt/"
+        },
+        {
+          "name": "Telangana Today, 29 Apr 2026",
+          "url": "https://telanganatoday.com/telangana-govt-takes-over-hyderabad-metro-operations"
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "headline": "Modi meets Belgium's King; ties become a strategic partnership",
+      "narration": [
+        {
+          "say": "గురువారం, ప్రధాని మోదీ బ్రస్సెల్స్ లో బెల్జియం రాజు ఫిలిప్ ను కలిశారు.",
+          "caption": "On Thursday, PM Modi met Belgium's King Philippe in Brussels.",
+          "visual": {
+            "scene": "handshake",
+            "kick": "MODI MEETS BELGIAN KING"
+          }
+        },
+        {
+          "say": "బుధవారం బెల్జియం ప్రధాని బార్ట్ డి వెవర్ తో చర్చల్లో, ఇరు దేశాల సంబంధాలను వ్యూహాత్మక భాగస్వామ్యంగా పెంచారు.",
+          "caption": "On Wednesday, in talks with Belgian PM Bart De Wever, ties were raised to a Strategic Partnership.",
+          "visual": {
+            "scene": "speaker",
+            "who": "PM Modi",
+            "quote": "Boost trade, semiconductors, defence manufacturing",
+            "kick": "NOW A STRATEGIC PARTNERSHIP"
+          }
+        },
+        {
+          "say": "రెండు వేల ఇరవై ఏడులో, ఇరు దేశాల దౌత్య సంబంధాలకు ఎనభై ఏళ్లు పూర్తవుతాయి.",
+          "caption": "In 2027, the two countries' diplomatic ties will complete 80 years.",
+          "visual": {
+            "scene": "stat",
+            "value": 80,
+            "suffix": " years",
+            "label": "India–Belgium diplomatic ties in 2027",
+            "icon": "globe",
+            "kick": "80 YEARS IN 2027"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Asian Age (PTI), 17 Dec 2026",
+          "url": "https://www.asianage.com/news/current-affairs/pm-modi-meets-belgiums-king-in-key-diplomatic-engagement-2014833"
+        },
+        {
+          "name": "OMMCOM News (IANS), 17 Dec 2026",
+          "url": "https://ommcomnews.com/world-news/pm-modi-belgian-king-philippe-hold-talks-at-the-royal-palace/"
+        },
+        {
+          "name": "Prokerala (IANS), 17 Dec 2026",
+          "url": "https://www.prokerala.com/news/articles/a1850159.html"
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "headline": "Tata Motors to invest ₹4,000 crore in a new Sanand unit",
+      "narration": [
+        {
+          "say": "టాటా మోటార్స్ ప్యాసింజర్ వెహికల్స్, గుజరాత్ లోని సనంద్ లో, సుమారు నాలుగు వేల కోట్ల రూపాయలతో, కొత్త వాహన తయారీ యూనిట్ పెట్టనుంది.",
+          "caption": "Tata Motors Passenger Vehicles, at Sanand in Gujarat, with about ₹4,000 crore, is to set up a new vehicle plant.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "gj",
+              "label": "Sanand",
+              "sublabel": "New Tata Motors unit",
+              "kick": "TATA'S NEW SANAND UNIT"
+            },
+            {
+              "scene": "factory",
+              "value": 4000,
+              "prefix": "₹",
+              "suffix": " cr",
+              "label": "Planned investment",
+              "kick": "₹4,000 CRORE PLAN"
+            }
+          ]
+        },
+        {
+          "say": "బుధవారం గుజరాత్ ప్రభుత్వంతో ఒప్పందం కుదిరింది. సుమారు వెయ్యి ఉద్యోగాలు వస్తాయని అంచనా.",
+          "caption": "On Wednesday an MoU was signed with the Gujarat government. About 1,000 jobs are expected.",
+          "visuals": [
+            {
+              "scene": "handshake",
+              "kick": "MOU SIGNED"
+            },
+            {
+              "scene": "stat",
+              "value": 1000,
+              "label": "Jobs expected",
+              "icon": "people",
+              "kick": "ABOUT 1,000 JOBS"
+            }
+          ]
+        },
+        {
+          "say": "ఈ యూనిట్, రెండు వేల ఇరవై ఎనిమిదిలో పనులు మొదలుపెట్టనుంది.",
+          "caption": "The unit is set to start operations in 2028.",
+          "visual": {
+            "scene": "stat",
+            "text": "2028",
+            "label": "Operations to begin",
+            "icon": "car",
+            "kick": "OPERATIONS FROM 2028"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald, 17 Dec 2026",
+          "url": "https://www.deccanherald.com/business/companies/tata-motors-to-invest-rs-4000-crore-in-new-sanand-unit-4257281"
+        },
+        {
+          "name": "DeshGujarat, 17 Dec 2026",
+          "url": "https://deshgujarat.com/2026/12/17/tata-motors-to-invest-%E2%82%B94000-cr-in-new-sanand-plant-inks-mou-with-gujarat-govt/"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 18 Dec 2026 | Zorawar to Leh, Hyderabad Metro, AP Energy School #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. An Indian Air Force C-17 Globemaster III airlifted the indigenous 25-tonne Zorawar light tank from Chandigarh to Leh, at 10,628 feet, on Wednesday, 16 December. Designed by DRDO's Combat Vehicles Research and Development Establishment with the needs of Ladakh in mind, the tank carries a 105 mm main gun.\n2. At the Green Hydrogen Summit at SRM University-AP in Amaravati on Thursday, Chief Minister N. Chandrababu Naidu urged the Centre to set up an Indian School of Energy in Amaravati on the lines of the Indian School of Business. Union minister Joshi announced that the country's first green hydrogen refuelling station will come up near Bayyavaram in Anakapalli district. Naidu said six green hydrogen projects in the state involve investments of about Rs 1.23 lakh crore, and that Andhra Pradesh targets 1.5 million tonnes of green hydrogen a year.\n3. The Telangana government now fully owns Hyderabad Metro Rail Phase I. Hyderabad Metro Rail Ltd acquired L&T's entire stake in L&T Metro Rail (Hyderabad) for Rs 1,461.47 crore, and the state took on about Rs 13,538 crore of project debt; L&T's filing says the takeover took effect on 15 December. The 69.2-km network has three corridors, and the state plans to build Phase II as a joint venture with the Union government.\n4. PM Narendra Modi met Belgium's King Philippe in Brussels on Thursday, on the final leg of his four-nation tour. On Wednesday, after talks with Belgian Prime Minister Bart De Wever, India and Belgium raised their ties to a Strategic Partnership, with a focus on semiconductors, defence manufacturing, trade, investment, innovation and talent mobility. The two countries mark 80 years of diplomatic relations in 2027.\n5. Tata Motors Passenger Vehicles signed an MoU with the Gujarat government on Wednesday to set up a new vehicle manufacturing unit at Sanand with an investment of about Rs 4,000 crore. The unit is expected to create around 1,000 jobs and to start operations in 2028.",
+    "tags": [
+      "Zorawar light tank",
+      "Indian Air Force",
+      "Leh Ladakh",
+      "Green hydrogen",
+      "Amaravati",
+      "Chandrababu Naidu",
+      "Hyderabad Metro",
+      "Telangana",
+      "PM Modi Belgium",
+      "India Belgium",
+      "Tata Motors Sanand",
+      "Gujarat"
+    ]
+  }
+}
