@@ -1,0 +1,309 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-19",
+  "date_label": "SAT · 19 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "karnataka",
+      "headline": "Karnataka's K M Nataraj recommended as Supreme Court judge",
+      "narration": [
+        {
+          "say": "ಹೆಚ್ಚುವರಿ ಸಾಲಿಸಿಟರ್ ಜನರಲ್ ಕೆ ಎಂ ನಟರಾಜ್ ಅವರನ್ನು, ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ನ್ಯಾಯಮೂರ್ತಿಯಾಗಿ ನೇಮಿಸಲು ಕೊಲಿಜಿಯಂ ಶಿಫಾರಸು ಮಾಡಿದೆ.",
+          "caption": "Additional Solicitor General K M Nataraj, as a Supreme Court judge, has been recommended by the Collegium.",
+          "visual": {
+            "scene": "court",
+            "verdict": "K M Nataraj recommended as SC judge",
+            "kick": "KARNATAKA LAWYER TO SC"
+          }
+        },
+        {
+          "say": "ದಕ್ಷಿಣ ಕನ್ನಡದ ಪುತ್ತೂರು ತಾಲ್ಲೂಕಿನ ಈಶ್ವರಮಂಗಲದವರಾದ ಅವರು, ಮಂಗಳೂರಿನ ನ್ಯಾಯಾಲಯದಲ್ಲಿ ವಕೀಲ ವೃತ್ತಿ ಆರಂಭಿಸಿದರು.",
+          "caption": "From Eshwaramangala in Puttur taluk, Dakshina Kannada, he began his career as a lawyer at a court in Mangaluru.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Dakshina Kannada",
+            "sublabel": "Eshwaramangala, Puttur"
+          }
+        },
+        {
+          "say": "ಕೇಂದ್ರ ಸರ್ಕಾರ ಒಪ್ಪಿದರೆ, ವಕೀಲರ ಸ್ಥಾನದಿಂದ ನೇರವಾಗಿ ಸುಪ್ರೀಂ ಕೋರ್ಟಿಗೆ ಏರುವ ಹನ್ನೆರಡನೇ ವ್ಯಕ್ತಿ ಅವರಾಗುತ್ತಾರೆ.",
+          "caption": "If the Centre approves, he will be the 12th person to go straight from the Bar to the Supreme Court.",
+          "visuals": [
+            {
+              "scene": "court",
+              "verdict": "Awaiting the Centre's approval"
+            },
+            {
+              "scene": "stat",
+              "text": "12TH",
+              "label": "Straight from the Bar",
+              "icon": "people"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald, 18 Dec 2026",
+          "url": "https://www.deccanherald.com/india/k-m-nataraj-from-coastal-karnataka-to-the-cusp-of-the-supreme-court-4259304"
+        },
+        {
+          "name": "Bar & Bench, 18 Dec 2026",
+          "url": "https://www.barandbench.com/news/law-policy/collegium-recommends-appointment-of-asg-km-nataraj-as-supreme-court-judge"
+        },
+        {
+          "name": "The Daily Jagran, 18 Dec 2026",
+          "url": "https://www.thedailyjagran.com/india/news/asg-km-nataraj-set-to-join-elite-club-of-lawyers-elevated-directly-to-sc-in-line-for-cji-post-in-2033-10340438"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "India's men win first-ever World Team Squash bronze",
+      "narration": [
+        {
+          "say": "ವಿಶ್ವ ಸ್ಕ್ವಾಷ್ ತಂಡ ಚಾಂಪಿಯನ್ಶಿಪ್ನಲ್ಲಿ, ಭಾರತದ ಪುರುಷರ ತಂಡ ಮೊದಲ ಬಾರಿಗೆ ಕಂಚಿನ ಪದಕ ಗೆದ್ದಿದೆ.",
+          "caption": "At the World Squash Team Championships, India's men's team has won a bronze medal for the first time.",
+          "visual": {
+            "scene": "trophy",
+            "big": "BRONZE",
+            "label": "India's first-ever medal",
+            "stars": 3,
+            "kick": "SQUASH: FIRST WORLD MEDAL"
+          }
+        },
+        {
+          "say": "ದಕ್ಷಿಣ ಕೊರಿಯಾದಲ್ಲಿ ನಡೆದ ಸೆಮಿಫೈನಲ್ನಲ್ಲಿ, ಭಾರತ ಫ್ರಾನ್ಸ್ ಎದುರು ಒಂದಕ್ಕೆ ಎರಡು ಅಂತರದಿಂದ ಸೋತಿತು. ವೇಲವನ್ ಸೆಂಥಿಲ್ಕುಮಾರ್ ತಮ್ಮ ಪಂದ್ಯವನ್ನು ಗೆದ್ದರು.",
+          "caption": "In the semifinal in South Korea, India lost 1–2 to France. Velavan Senthilkumar won his match.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "text": "IND 1–2 FRA",
+              "label": "Semifinal, Cheongju",
+              "icon": "globe"
+            },
+            {
+              "scene": "trophy",
+              "big": "WIN",
+              "label": "Velavan Senthilkumar",
+              "stars": 1
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Bridge, 18 Dec 2026",
+          "url": "https://thebridge.in/squash/indian-mens-team-clinch-bronze-at-world-squash-team-championships-58723"
+        },
+        {
+          "name": "Deccan Chronicle (PTI), 18 Dec 2026",
+          "url": "https://www.deccanchronicle.com/sports/india-men-clinch-bronze-in-world-squash-team-championships-2015259"
+        },
+        {
+          "name": "The Hawk (IANS), 18 Dec 2026",
+          "url": "https://www.thehawk.in/news/sports/india-men-go-down-to-france-in-world-squash-team-championship-semis-assured-of-bronze"
+        }
+      ]
+    },
+    {
+      "category": "tech",
+      "headline": "Centre to call Meta over WhatsApp's curbs on AI assistants",
+      "narration": [
+        {
+          "say": "ವಾಟ್ಸಾಪ್ನಲ್ಲಿ ಬೇರೆ ಕಂಪನಿಗಳ ಎಐ ಸಹಾಯಕರನ್ನು ತಡೆದ ವಿಚಾರವಾಗಿ, ಮೆಟಾವನ್ನು ಮಾತುಕತೆಗೆ ಕರೆಯುವುದಾಗಿ, ಐಟಿ ಸಚಿವ ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಹೇಳಿದ್ದಾರೆ.",
+          "caption": "Over WhatsApp blocking other companies' AI assistants, Meta will be called in for talks, IT Minister Ashwini Vaishnaw has said.",
+          "visuals": [
+            {
+              "scene": "tech",
+              "kick": "CENTRE TO CALL META"
+            },
+            {
+              "scene": "speaker",
+              "who": "Vaishnaw",
+              "quote": "We will call Meta to discuss its restrictive policy"
+            }
+          ]
+        },
+        {
+          "say": "ಡಿಸೆಂಬರ್ ಹದಿನಾಲ್ಕರಿಂದ, ವಾಟ್ಸಾಪ್ ಬಿಸಿನೆಸ್ ವೇದಿಕೆಯಲ್ಲಿ ಇಂತಹ ಎಐ ಸಹಾಯಕರನ್ನು ಮೆಟಾ ಸ್ಥಗಿತಗೊಳಿಸುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಎಐ ಸಹಾಯಕರಿಗೆ ಅಲ್ಲಿ ಅನುಮತಿ ಇಲ್ಲ ಎಂದು ಮೆಟಾ ಹೇಳಿದೆ.",
+          "caption": "Since December 14, Meta has been switching off such AI assistants on the WhatsApp Business platform. General-purpose AI assistants are not permitted there, Meta says.",
+          "visuals": [
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "14",
+              "event": "AI assistants switched off",
+              "decor": "none"
+            },
+            {
+              "scene": "debate",
+              "left": "IT Ministry",
+              "left_quote": "Why this restrictive policy?",
+              "right": "Meta",
+              "right_quote": "General AI assistants not permitted"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Pioneer, 18 Dec 2026",
+          "url": "https://dailypioneer.com/technology/govt-to-summon-meta-over-whatsapps-curbs-on-rival-ai-assistants-it-minister-ashwini-vaishnaw"
+        },
+        {
+          "name": "Business Upturn, 18 Dec 2026",
+          "url": "https://businessupturn.com/technology/india-will-call-meta-over-its-block-on-rival-ai-agents-on-whatsapp-vaishnaw-says/"
+        },
+        {
+          "name": "News Karnataka (PTI), 18 Dec 2026",
+          "url": "https://newskarnataka.com/technology/government-to-summon-meta-over-whatsapp-ai-assistant-restrictions/18122026/"
+        }
+      ]
+    },
+    {
+      "category": "karnataka",
+      "headline": "Karnataka CM: 25% of panchayat grants for drinking water",
+      "narration": [
+        {
+          "say": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿಗಳು ತಮ್ಮ ಅನುದಾನದಲ್ಲಿ ಶೇಕಡಾ ಇಪ್ಪತ್ತೈದನ್ನು ಕುಡಿಯುವ ನೀರಿಗೆ ಮಾತ್ರ ಬಳಸಬೇಕು ಎಂದು, ಮುಖ್ಯಮಂತ್ರಿ ಡಿ ಕೆ ಶಿವಕುಮಾರ್ ಸೂಚಿಸಿದ್ದಾರೆ.",
+          "caption": "Gram panchayats must use 25% of their grants only for drinking water, CM D K Shivakumar has directed.",
+          "visuals": [
+            {
+              "scene": "water_works",
+              "amount": 25,
+              "prefix": "",
+              "suffix": "%",
+              "label": "Of grants, for drinking water",
+              "place": "Gram panchayat",
+              "kick": "25% GRANTS FOR DRINKING WATER"
+            },
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Manvi, Raichur",
+              "sublabel": "CM D K Shivakumar"
+            }
+          ]
+        },
+        {
+          "say": "ಬರ ಪರಿಹಾರಕ್ಕಾಗಿ ಕೇಂದ್ರದ ಮೇಲೆ ಒತ್ತಡ ಹೇರಲು, ಎಲ್ಲ ಪಕ್ಷಗಳು ಒಂದಾಗಬೇಕು ಎಂದು ಅವರು ಕರೆ ನೀಡಿದರು. ರೈತರಿಗೆ ಯಾವುದೇ ಪಕ್ಷ ಇಲ್ಲ ಎಂದೂ ಹೇಳಿದರು.",
+          "caption": "To press the Centre for drought relief, all parties must unite, he urged. Farmers have no party, he also said.",
+          "visuals": [
+            {
+              "scene": "drought",
+              "temp": ""
+            },
+            {
+              "scene": "speaker",
+              "who": "Shivakumar",
+              "quote": "Farmers have no party"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "KhanList (The Hindu), 18 Dec 2026",
+          "url": "https://khanlist.com/story/use-25-of-grants-for-drinking-water-supply-karnataka-chief-da4ba67b"
+        },
+        {
+          "name": "Samyukta Karnataka, 18 Dec 2026",
+          "url": "https://samyuktakarnataka.in/districts/raichur/25-of-grants-to-panchayats-earmarked-for-drinking-water/"
+        },
+        {
+          "name": "Daily Prabhat (ANI), 18 Dec 2026",
+          "url": "https://www.dailyprabhat.com/karnataka-cm-shivakumar-urges-all-parties-to-unite-press-centre-for-state-drought-relief/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "India vs Sri Lanka ODI series decider in Ahmedabad today",
+      "narration": [
+        {
+          "say": "ಭಾರತ ಮತ್ತು ಶ್ರೀಲಂಕಾ ನಡುವಿನ ಏಕದಿನ ಸರಣಿಯ ನಿರ್ಣಾಯಕ ಮೂರನೇ ಪಂದ್ಯ, ಇಂದು ಮಧ್ಯಾಹ್ನ ಎರಡು ಗಂಟೆಗೆ ಅಹಮದಾಬಾದ್ನಲ್ಲಿ ನಡೆಯಲಿದೆ.",
+          "caption": "The deciding third ODI between India and Sri Lanka is scheduled for 2 pm today in Ahmedabad.",
+          "visuals": [
+            {
+              "scene": "sport",
+              "sport": "cricket",
+              "score": "IND v SL",
+              "kick": "ODI SERIES DECIDER TODAY"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "19",
+              "event": "3rd ODI, Ahmedabad",
+              "decor": "none"
+            }
+          ]
+        },
+        {
+          "say": "ಸರಣಿ ಒಂದಕ್ಕೆ ಒಂದು ಸಮಬಲದಲ್ಲಿದೆ. ಮೊದಲ ಪಂದ್ಯವನ್ನು ಶ್ರೀಲಂಕಾ ಗೆದ್ದರೆ, ಬೆಂಗಳೂರಿನ ಎರಡನೇ ಪಂದ್ಯವನ್ನು ಭಾರತ ತೊಂಬತ್ತಾರು ರನ್ಗಳಿಂದ ಗೆದ್ದಿತ್ತು.",
+          "caption": "The series is level at 1–1. Sri Lanka won the first match, while India won the second, in Bengaluru, by 96 runs.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "text": "1–1",
+              "label": "Series level",
+              "icon": "people"
+            },
+            {
+              "scene": "trophy",
+              "big": "96 RUNS",
+              "label": "India's win in Bengaluru",
+              "stars": 2
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ESPNcricinfo match preview, 18 Dec 2026",
+          "url": "https://www.espn.com/cricket/series/24286/preview/1529237/india-vs-sri-lanka-3rd-odi-24286"
+        },
+        {
+          "name": "Outlook India, 18 Dec 2026",
+          "url": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-3rd-odi-2026-live-streaming-preview-when-and-where-to-watch-on-tv-and-online"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | 19 Dec 2026 | K M Nataraj to SC, Squash Bronze, WhatsApp AI Row #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. K M Nataraj: The Supreme Court Collegium headed by Chief Justice of India Surya Kant, at its meeting on Friday, December 18, recommended Additional Solicitor General K M Nataraj for appointment as a Supreme Court judge directly from the Bar. Nataraj is from Eshwaramangala in Puttur taluk, Dakshina Kannada district, began practising in Mangaluru, served as Additional Advocate General of Karnataka from 2009 to 2013 and has been ASG at the Supreme Court since January 2019. If the Centre clears the appointment, he will be the 12th lawyer elevated directly from the Bar to the Supreme Court.\n2. Squash: India's men's team won bronze at the World Squash Team Championships in Cheongju, South Korea, after losing 1-2 to France in the semifinal on Friday, December 18, in their maiden appearance in the last four. It is India's first medal at the event. Velavan Senthilkumar beat Baptiste Masotti 8-11, 11-9, 11-6, 11-4, while Abhay Singh lost to Victor Crouin and Ramit Tandon lost to Melvil Scianimanico.\n3. WhatsApp and AI assistants: IT Minister Ashwini Vaishnaw said on Friday, December 18, that the government will call Meta \"to discuss why they have come up with a restrictive policy\". Since December 14, Meta has been deactivating third-party general-purpose AI assistants under its WhatsApp Business terms. A Meta spokesperson said general-purpose AI assistants are not permitted to use the WhatsApp Business API.\n4. Karnataka drinking water: CM D K Shivakumar said at Manvi in Raichur district on Friday, December 18, that clear instructions have been issued to gram panchayats to use 25% of the grants released to them exclusively for drinking water supply. Speaking in Haveri district the same day, he urged all parties to unite and press the Centre for drought relief for the state, saying \"Farmers have no party.\"\n5. Cricket: India and Sri Lanka play the deciding third ODI in Ahmedabad today, Saturday, December 19, from 2 pm IST, with the three-match series level at 1-1. Sri Lanka won the first ODI in Visakhapatnam and India won the second in Bengaluru by 96 runs.",
+    "tags": [
+      "K M Nataraj",
+      "Supreme Court judge",
+      "Dakshina Kannada",
+      "World Squash Team Championships",
+      "India squash bronze",
+      "WhatsApp AI assistants",
+      "Meta",
+      "Ashwini Vaishnaw",
+      "Karnataka drinking water",
+      "D K Shivakumar",
+      "India vs Sri Lanka",
+      "Kannada stories"
+    ]
+  }
+}
