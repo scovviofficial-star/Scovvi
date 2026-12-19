@@ -1,0 +1,357 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-19",
+  "date_label": "SAT · 19 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "sports",
+      "headline": "India's men win first-ever world team squash bronze",
+      "narration": [
+        {
+          "say": "శుక్రవారం, దక్షిణ కొరియాలో జరుగుతున్న ప్రపంచ స్క్వాష్ టీమ్ ఛాంపియన్షిప్ లో, భారత పురుషుల జట్టు కాంస్య పతకం గెలిచింది.",
+          "caption": "On Friday, at the World Squash Team Championships in South Korea, India's men's team won a bronze medal.",
+          "visual": {
+            "scene": "trophy",
+            "big": "BRONZE",
+            "label": "World Squash Team Championships",
+            "stars": 3,
+            "kick": "HISTORIC SQUASH BRONZE"
+          }
+        },
+        {
+          "say": "సెమీఫైనల్లో ఫ్రాన్స్ చేతిలో, ఒకటి రెండు తేడాతో ఓడిపోయింది. వేలవన్ సెంథిల్ కుమార్ ఒక్కరే తన మ్యాచ్ గెలిచారు.",
+          "caption": "In the semifinal, India lost to France 1–2. Only Velavan Senthilkumar won his match.",
+          "visual": {
+            "scene": "stat",
+            "text": "1–2",
+            "label": "Semifinal vs France",
+            "icon": "globe",
+            "kick": "SEMIFINAL: LOST TO FRANCE"
+          }
+        },
+        {
+          "say": "ఈ పోటీల్లో భారత్ కు ఇదే మొదటి పతకం.",
+          "caption": "This is India's first medal at this event.",
+          "visual": {
+            "scene": "trophy",
+            "big": "1ST MEDAL",
+            "label": "Cheongju, South Korea",
+            "stars": 1,
+            "kick": "INDIA'S FIRST EVER MEDAL"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle (PTI), 18 Dec 2026",
+          "url": "https://www.deccanchronicle.com/sports/india-men-clinch-bronze-in-world-squash-team-championships-2015259"
+        },
+        {
+          "name": "The Bridge, 18 Dec 2026",
+          "url": "https://thebridge.in/squash/indian-mens-team-clinch-bronze-at-world-squash-team-championships-58723"
+        },
+        {
+          "name": "IANS, 18 Dec 2026",
+          "url": "https://ianslive.in/india-men-go-down-to-france-in-world-squash-team-championship-semis--20261218194026"
+        },
+        {
+          "name": "UNI, 18 Dec 2026",
+          "url": "https://www.uniindia.com/sports/sports-squash-india-lead-men/282122"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Polavaram 90% done, to be completed by end of May 2027",
+      "narration": [
+        {
+          "say": "పోలవరం ప్రాజెక్టు పనులు, తొంభై శాతం పూర్తయ్యాయని, జలవనరుల శాఖ మంత్రి నిమ్మల రామానాయుడు శుక్రవారం చెప్పారు.",
+          "caption": "Polavaram project works are 90% complete, Water Resources Minister Nimmala Ramanaidu said on Friday.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Polavaram",
+              "sublabel": "Minister's site visit",
+              "kick": "POLAVARAM: 90% DONE"
+            },
+            {
+              "scene": "stat",
+              "value": 90,
+              "suffix": "%",
+              "label": "Project works completed",
+              "icon": "water",
+              "kick": "90% WORKS COMPLETE"
+            }
+          ]
+        },
+        {
+          "say": "రెండు వేల ఇరవై ఏడు మే నెలాఖరుకు, గోదావరి పుష్కరాల కంటే ముందే, ప్రాజెక్టు పూర్తవుతుందని తెలిపారు.",
+          "caption": "By the end of May 2027, ahead of the Godavari Pushkarams, the project will be completed, he said.",
+          "visual": {
+            "scene": "calendar",
+            "month": "May",
+            "day": "31",
+            "event": "Completion target · 2027",
+            "decor": "none",
+            "kick": "DEADLINE: END OF MAY 2027"
+          }
+        },
+        {
+          "say": "జూన్ లో ప్రధాని మోదీ, ఈ ప్రాజెక్టును ప్రారంభిస్తారని మంత్రి చెప్పారు.",
+          "caption": "In June, PM Modi will inaugurate the project, the minister said.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Ramanaidu",
+            "quote": "PM Modi to inaugurate Polavaram in June 2027",
+            "kick": "PM TO OPEN IT IN JUNE"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNI, 18 Dec 2026",
+          "url": "https://www.uniindia.com/south-india/admin-ap-polavaram-project-18ms53/282154"
+        },
+        {
+          "name": "The South First, 18 Dec 2026",
+          "url": "https://thesouthfirst.com/andhrapradesh/polavaram-project-to-be-ready-by-may-2027-modi-to-inaugurate-it-in-june-minister-ramanaidu/"
+        },
+        {
+          "name": "Telugu360, 16 Dec 2026",
+          "url": "https://www.telugu360.com/polavaram-to-be-completed-by-may-dedicated-to-nation-in-june-chandrababu-naidu/"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Telangana to build 2,000 flats for Hyderabad auto drivers",
+      "narration": [
+        {
+          "say": "హైదరాబాద్ లో ఆటో డ్రైవర్ల కోసం, ఇందిరమ్మ ఆటో నగర్ పేరుతో, తెలంగాణ ప్రభుత్వం రెండు వేల ఫ్లాట్లు నిర్మించనుంది.",
+          "caption": "In Hyderabad, for auto drivers, under the name Indiramma Auto Nagar, the Telangana government will build 2,000 flats.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "tg",
+              "label": "Hyderabad",
+              "sublabel": "Indiramma Auto Nagar Towers",
+              "kick": "HOMES FOR AUTO DRIVERS"
+            },
+            {
+              "scene": "stat",
+              "value": 2000,
+              "label": "Flats for auto drivers",
+              "icon": "home",
+              "kick": "2,000 FLATS"
+            }
+          ]
+        },
+        {
+          "say": "నాలుగు ప్రాంతాల్లో, ఒక్కో చోట ఐదు వందల ఫ్లాట్లు వస్తాయి. అంచనా వ్యయం, రెండు వందల పదకొండు కోట్ల రూపాయలు.",
+          "caption": "In four areas, 500 flats will come up at each. The estimated cost is ₹211 crore.",
+          "visuals": [
+            {
+              "scene": "city",
+              "label": "Bandlaguda · Gandhamguda · Petbasheerabad · Jalpally",
+              "kick": "500 FLATS IN EACH OF 4 AREAS"
+            },
+            {
+              "scene": "money",
+              "amount": 211,
+              "suffix": " cr",
+              "label": "Estimated cost",
+              "backdrop": "city",
+              "kick": "₹211 CRORE"
+            }
+          ]
+        },
+        {
+          "say": "వచ్చే వారం నుంచి దరఖాస్తులు తీసుకుని, లాటరీ ద్వారా ఎంపిక చేస్తామని, మంత్రులు ఆటో సంఘాలకు శుక్రవారం చెప్పారు.",
+          "caption": "Applications from next week, with selection by lottery, the ministers told auto unions on Friday.",
+          "visual": {
+            "scene": "stat",
+            "text": "LOTTERY",
+            "label": "Applications from next week",
+            "icon": "people",
+            "kick": "APPLY FROM NEXT WEEK"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Siasat, 18 Dec 2026",
+          "url": "https://www.siasat.com/hyderabad-auto-drivers-can-apply-for-2000-flats-next-week-3603979/"
+        },
+        {
+          "name": "The Hans India, 18 Dec 2026",
+          "url": "https://www.thehansindia.com/news/cities/hyderabad/auto-houses-to-be-built-for-auto-drivers-in-hyderabad-1153019"
+        },
+        {
+          "name": "KhanList (The Hindu), 18 Dec 2026",
+          "url": "https://khanlist.com/story/telangana-to-issue-notification-receive-applications-for-efea6983"
+        }
+      ]
+    },
+    {
+      "category": "defence",
+      "headline": "Navy commissions ASW craft Amini and DSC A22 in Vizag",
+      "narration": [
+        {
+          "say": "శుక్రవారం విశాఖపట్నంలో, జలాంతర్గామి నిరోధక నౌక అమినిని, డైవింగ్ సపోర్ట్ నౌక డీఎస్సీ ఏ ఇరవై రెండును, నౌకాదళం సేవల్లోకి చేర్చుకుంది.",
+          "caption": "On Friday in Visakhapatnam, anti-submarine craft Amini and diving support craft DSC A22 were commissioned by the Navy.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ap",
+            "label": "Visakhapatnam",
+            "sublabel": "Naval Dockyard",
+            "kick": "NAVY COMMISSIONS AMINI"
+          }
+        },
+        {
+          "say": "జీఆర్ఎస్ఈ నిర్మిస్తున్న ఎనిమిది నౌకల్లో, అమిని ఐదవది. ఇందులో ఎనభై శాతానికి పైగా స్వదేశీ సామగ్రి ఉంది.",
+          "caption": "Of eight craft being built by GRSE, Amini is the fifth. It has over 80% indigenous content.",
+          "visuals": [
+            {
+              "scene": "warship",
+              "big": "5 OF 8",
+              "label": "ASW shallow water craft · GRSE",
+              "pennant": "P75",
+              "kick": "FIFTH OF EIGHT"
+            },
+            {
+              "scene": "stat",
+              "text": "80%+",
+              "label": "Indigenous content",
+              "icon": "chip",
+              "kick": "OVER 80% MADE IN INDIA"
+            }
+          ]
+        },
+        {
+          "say": "డీఎస్సీ ఏ ఇరవై రెండు, నీటి అడుగున తనిఖీలు, మరమ్మతులు, సాల్వేజ్ పనులకు ఉపయోగపడుతుంది.",
+          "caption": "DSC A22 will help with underwater inspections, repairs and salvage.",
+          "visual": {
+            "scene": "warship",
+            "big": "A22",
+            "label": "Diving Support Craft · Titagarh",
+            "pennant": "A22",
+            "kick": "UNDERWATER REPAIRS, SALVAGE"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "PIB, 17 Dec 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351051&reg=48&lang=2"
+        },
+        {
+          "name": "ThePrint (PTI), 18 Dec 2026",
+          "url": "https://theprint.in/india/navy-commissions-anti-submarine-craft-amini-in-visakhapatnam/3130323/"
+        },
+        {
+          "name": "ETV Bharat (PTI), 18 Dec 2026",
+          "url": "https://www.etvbharat.com/en/bharat/navy-commissions-anti-submarine-craft-amini-in-visakhapatnam-enn26121804108"
+        },
+        {
+          "name": "The Hans India, 19 Dec 2026",
+          "url": "https://www.thehansindia.com/news/cities/visakhapatnam/dsc-a22-and-revived-ins-amini-accommissioned-into-indian-navy-1153142"
+        },
+        {
+          "name": "The Defense Post, 18 Dec 2026",
+          "url": "https://thedefensepost.com/2026/12/18/india-anti-submarine-craft/"
+        }
+      ]
+    },
+    {
+      "category": "national",
+      "headline": "Winter Session from Dec 21; six new bills listed",
+      "narration": [
+        {
+          "say": "పార్లమెంటు శీతాకాల సమావేశాలు, ఈ నెల ఇరవై ఒకటిన మొదలవుతాయి. ఆరు కొత్త బిల్లులు జాబితాలో ఉన్నాయి.",
+          "caption": "Parliament's Winter Session begins on the 21st of this month. Six new bills are listed.",
+          "visual": {
+            "scene": "parliament",
+            "from": 0,
+            "to": 6,
+            "label": "New bills listed · Session Dec 21–30",
+            "kick": "WINTER SESSION FROM DEC 21"
+          }
+        },
+        {
+          "say": "జీఎస్టీ అధికారులకు అరెస్టు అధికారం తొలగించాలని, చాలా రీఫండ్లు మూడు రోజుల్లో ఇవ్వాలని, జీఎస్టీ సవరణ బిల్లులు ప్రతిపాదిస్తున్నాయి.",
+          "caption": "Removing GST officers' power to arrest, and most refunds within three days, are what the GST amendment bills propose.",
+          "visual": {
+            "scene": "money",
+            "amount": 3,
+            "prefix": "",
+            "suffix": " days",
+            "label": "Most GST refunds · proposed",
+            "backdrop": "city",
+            "kick": "GST REFUNDS IN 3 DAYS"
+          }
+        },
+        {
+          "say": "క్రీడాకారులకు నిషేధిత పదార్థాలు సరఫరా చేసేవారికి, ఐదేళ్ల వరకు జైలు శిక్షను, డోపింగ్ నిరోధక బిల్లు ప్రతిపాదిస్తోంది.",
+          "caption": "For those supplying banned substances to athletes, up to five years in jail is what the anti-doping bill proposes.",
+          "visual": {
+            "scene": "stat",
+            "value": 5,
+            "suffix": " yrs",
+            "label": "Max jail for doping suppliers · proposed",
+            "icon": "health",
+            "kick": "TOUGHER ANTI-DOPING LAW"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Outlook India, 18 Dec 2026",
+          "url": "https://www.outlookindia.com/national/parliament-winter-session-2026-six-new-bills-anti-doping-and-gst-amendments"
+        },
+        {
+          "name": "ETV Bharat, 17 Dec 2026",
+          "url": "https://www.etvbharat.com/en/bharat/winter-session-of-parliament-govt-lists-6-new-bills-including-stricter-anti-doping-legislation-enn26121708230"
+        },
+        {
+          "name": "Business Today, 18 Dec 2026",
+          "url": "https://www.businesstoday.in/india/story/parliament-winter-session-2026-gst-banking-reforms-among-6-bills-to-be-taken-up-574188-2026-12-18"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 19 Dec 2026 | Squash Bronze, Polavaram 90%, INS Amini #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. India's men's squash team won bronze at the World Squash Team Championships in Cheongju, South Korea, after losing 1-2 to France in the semifinal on Friday, 18 December. Velavan Senthilkumar beat Baptiste Masotti, while Abhay Singh and Ramit Tandon lost their matches. It is India's first medal at the World Squash Team Championships; the previous best was fifth in 2024.\n2. Andhra Pradesh Water Resources Minister Nimmala Ramanaidu said on Friday, after inspecting the works, that 90 per cent of the Polavaram project works are complete and that the project will be completed by the end of May 2027, before the Godavari Pushkarams. He said Prime Minister Narendra Modi will inaugurate it in June 2027.\n3. The Telangana government will build 2,000 flats for auto-rickshaw drivers in Hyderabad under Indiramma Auto Nagar Towers, 500 at each of four sites: Bandlaguda, Gandhamguda, Petbasheerabad and Jalpally. The estimated cost is Rs 211 crore. Ministers Ponguleti Srinivasa Reddy and Ponnam Prabhakar told auto drivers' unions on Friday that applications will be invited from next week, with beneficiaries chosen by lottery and construction targeted within a year.\n4. The Indian Navy commissioned the anti-submarine warfare shallow water craft Amini and the diving support craft DSC A22 at the Naval Dockyard in Visakhapatnam on Friday, in a ceremony presided over by Vice Admiral Sanjay Bhalla, Flag Officer Commanding-in-Chief, Eastern Naval Command. Amini, named after Amini Island in Lakshadweep, is the fifth of eight such craft built by GRSE and has over 80 per cent indigenous content. DSC A22, built by Titagarh Rail Systems, will support underwater inspections, repairs and salvage.\n5. Parliament's Winter Session is scheduled from 21 to 30 December. The government has listed six new bills, including three GST amendment bills, a National Anti-Doping (Amendment) Bill and a Banking Corporate Governance Reforms Bill. The GST bills propose removing GST officers' power to arrest and settling most refunds within three days; the anti-doping bill proposes up to five years in jail for those supplying banned substances to athletes.",
+    "tags": [
+      "India squash bronze",
+      "World Squash Team Championships",
+      "Polavaram project",
+      "Nimmala Ramanaidu",
+      "Hyderabad auto drivers",
+      "Indiramma Auto Nagar",
+      "INS Amini",
+      "Indian Navy",
+      "Visakhapatnam",
+      "Parliament Winter Session",
+      "GST amendment bill",
+      "Anti-doping bill"
+    ]
+  }
+}
