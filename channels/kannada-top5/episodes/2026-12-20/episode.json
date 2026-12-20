@@ -1,0 +1,312 @@
+{
+  "channel": "kannada-top5",
+  "date": "2026-12-20",
+  "date_label": "SUN · 20 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "ನಮಸ್ಕಾರ, ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದಿನ ಐದು ಪ್ರಮುಖ ವಿಷಯಗಳು ಇಲ್ಲಿವೆ.",
+        "caption": "Welcome to StorySphere Kannada! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "karnataka",
+      "headline": "Wildlife panel clears Mekedatu survey in Cauvery sanctuary",
+      "narration": [
+        {
+          "say": "ಮೇಕೆದಾಟು ಯೋಜನೆಯ ಸಮೀಕ್ಷೆಗೆ, ರಾಷ್ಟ್ರೀಯ ವನ್ಯಜೀವಿ ಮಂಡಳಿಯ ಸ್ಥಾಯಿ ಸಮಿತಿ ಒಪ್ಪಿಗೆ ನೀಡಿದೆ.",
+          "caption": "For the Mekedatu project survey, the National Board for Wildlife's standing committee has given its nod.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "ka",
+            "label": "Mekedatu",
+            "sublabel": "About 110 km from Bengaluru",
+            "kick": "MEKEDATU SURVEY CLEARED"
+          }
+        },
+        {
+          "say": "ಕಾವೇರಿ ವನ್ಯಜೀವಿ ಧಾಮದಲ್ಲಿ, ಮೂವತ್ತು ಮೀಟರ್ ಆಳದವರೆಗಿನ ಇಪ್ಪತ್ತು ಪರೀಕ್ಷಾ ರಂಧ್ರಗಳನ್ನು ಕೊರೆಯಲು ಅನುಮತಿ ಸಿಕ್ಕಿದೆ. ಆದರೆ ಇದು ನಿರ್ಮಾಣಕ್ಕೆ ಅನುಮತಿ ಅಲ್ಲ.",
+          "caption": "In the Cauvery Wildlife Sanctuary, 20 boreholes up to 30 metres deep may be drilled. But this is not permission for construction.",
+          "visuals": [
+            {
+              "scene": "water_works",
+              "amount": 20,
+              "prefix": "",
+              "suffix": "",
+              "label": "Boreholes, up to 30 m deep",
+              "place": "Cauvery Wildlife Sanctuary"
+            },
+            {
+              "scene": "stat",
+              "text": "SURVEY ONLY",
+              "label": "Not for construction",
+              "icon": "water"
+            }
+          ]
+        },
+        {
+          "say": "ತಮಿಳುನಾಡು ಈ ಯೋಜನೆಯನ್ನು ವಿರೋಧಿಸುತ್ತಿದ್ದು, ಕಾವೇರಿ ಕಣಿವೆ ರಾಜ್ಯಗಳ ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ಅನುಮತಿ ನೀಡಬಾರದು ಎಂದು ಕೇಂದ್ರವನ್ನು ಕೋರಿದೆ.",
+          "caption": "Tamil Nadu opposes the project, and has asked the Centre not to approve it without the consent of the Cauvery basin states.",
+          "visual": {
+            "scene": "debate",
+            "left": "Karnataka",
+            "left_quote": "Drinking water reservoir",
+            "right": "Tamil Nadu",
+            "right_quote": "Not without basin states' consent"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald (PTI), 19 Dec 2026",
+          "url": "https://www.deccanherald.com/india/karnataka/wildlife-panel-gives-nod-to-karnatakas-mekedatu-project-survey-4260453"
+        },
+        {
+          "name": "ThePrint (PTI), 19 Dec 2026",
+          "url": "https://theprint.in/india/wildlife-panel-gives-nod-to-karnatakas-mekedatu-project-survey/3131162/"
+        },
+        {
+          "name": "Business Upturn, 19 Dec 2026",
+          "url": "https://businessupturn.com/nation/wildlife-panel-clears-mekedatu-survey-inside-cauvery-sanctuary-says-nod-is-not-for-construction/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "Gill, Kohli tons: India beat Sri Lanka, win ODI series 2-1",
+      "narration": [
+        {
+          "say": "ಅಹಮದಾಬಾದ್ನಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಏಕದಿನ ಪಂದ್ಯದಲ್ಲಿ, ಭಾರತ ಶ್ರೀಲಂಕಾವನ್ನು ಒಂಬತ್ತು ವಿಕೆಟ್ಗಳಿಂದ ಸೋಲಿಸಿ, ಸರಣಿಯನ್ನು ಎರಡಕ್ಕೆ ಒಂದು ಅಂತರದಿಂದ ಗೆದ್ದಿದೆ.",
+          "caption": "In the third ODI in Ahmedabad, India beat Sri Lanka by 9 wickets and won the series 2–1.",
+          "visuals": [
+            {
+              "scene": "sport",
+              "sport": "cricket",
+              "score": "IND 314/1",
+              "kick": "INDIA WIN ODI SERIES 2–1"
+            },
+            {
+              "scene": "trophy",
+              "big": "2–1",
+              "label": "Series won",
+              "stars": 3
+            }
+          ]
+        },
+        {
+          "say": "ಮುನ್ನೂರ ಹನ್ನೆರಡು ರನ್ಗಳ ಗುರಿ ಬೆನ್ನಟ್ಟಿದ ಭಾರತದ ಪರ, ಶುಭಮನ್ ಗಿಲ್ ಔಟಾಗದೆ ನೂರ ಎಪ್ಪತ್ತೆರಡು, ವಿರಾಟ್ ಕೊಹ್ಲಿ ಔಟಾಗದೆ ನೂರ ಏಳು ರನ್ ಗಳಿಸಿದರು.",
+          "caption": "Chasing 312, for India, Shubman Gill made 172 not out and Virat Kohli 107 not out.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "text": "172*",
+              "label": "Shubman Gill, not out",
+              "icon": "people"
+            },
+            {
+              "scene": "trophy",
+              "big": "107*",
+              "label": "Virat Kohli, not out",
+              "stars": 2
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Onmanorama, 19 Dec 2026",
+          "url": "https://www.onmanorama.com/sports/cricket/2026/12/19/india-vs-sri-lanka-live-score-3rd-odi-live-score-match-highlights-rohit-sharma-virat-kohli.html"
+        },
+        {
+          "name": "The Hawk (IANS), 19 Dec 2026",
+          "url": "https://www.thehawk.in/news/sports/cricket/3rd-odi-unbeaten-tons-from-gill-and-kohli-seal-indias-2-1-series-win-over-sri-lanka"
+        },
+        {
+          "name": "Yahoo Sports, 19 Dec 2026",
+          "url": "https://sports.yahoo.com/general/articles/shubman-gill-virat-kohlis-273-214400325.html"
+        }
+      ]
+    },
+    {
+      "category": "national",
+      "headline": "Winter Session from Monday; Opposition seeks SIR debate",
+      "narration": [
+        {
+          "say": "ಸಂಸತ್ತಿನ ಚಳಿಗಾಲದ ಅಧಿವೇಶನ ಸೋಮವಾರದಿಂದ ಡಿಸೆಂಬರ್ ಮೂವತ್ತರವರೆಗೆ ನಡೆಯಲಿದೆ. ಅದಕ್ಕೂ ಮುನ್ನ ಇಂದು ಸರ್ವಪಕ್ಷ ಸಭೆ ನಿಗದಿಯಾಗಿದೆ.",
+          "caption": "Parliament's Winter Session runs from Monday to December 30. Before that, an all-party meeting is scheduled for today.",
+          "visuals": [
+            {
+              "scene": "parliament",
+              "from": 0,
+              "to": 543,
+              "label": "Winter Session",
+              "kick": "WINTER SESSION FROM MONDAY"
+            },
+            {
+              "scene": "calendar",
+              "month": "December",
+              "day": "20",
+              "event": "All-party meeting",
+              "decor": "none"
+            }
+          ]
+        },
+        {
+          "say": "ಎಸ್ಐಆರ್ ಮತ್ತು ಬುಡಕಟ್ಟು ಜನರ ಹಕ್ಕುಗಳ ಬಗ್ಗೆ ಚರ್ಚೆ ಬೇಕು ಎಂದು, ಖರ್ಗೆ ಮತ್ತು ರಾಹುಲ್ ಗಾಂಧಿ ಪ್ರಧಾನಿಗೆ ಪತ್ರ ಬರೆದಿದ್ದಾರೆ. ಸರ್ಕಾರ ಆರು ಹೊಸ ಮಸೂದೆಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡಿದೆ.",
+          "caption": "A debate on SIR and tribal rights is needed, Kharge and Rahul Gandhi have written to the PM. The government has listed six new bills.",
+          "visuals": [
+            {
+              "scene": "speaker",
+              "who": "Opposition",
+              "quote": "Debate SIR and tribal rights in Parliament"
+            },
+            {
+              "scene": "stat",
+              "value": 6,
+              "label": "New bills listed by the government",
+              "icon": "people"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "India TV, 19 Dec 2026",
+          "url": "https://www.indiatvnews.com/news/india/jal-jungle-zameen-rahul-kharge-write-to-pm-modi-seek-debate-on-sir-tribal-rights-in-winter-session-2026-12-19-1062308"
+        },
+        {
+          "name": "The Federal, 19 Dec 2026",
+          "url": "https://thefederal.com/category/news/kharge-rahul-urge-pm-modi-to-allow-sir-debate-claim-massive-disenfranchisement-266715"
+        },
+        {
+          "name": "The Pioneer, 19 Dec 2026",
+          "url": "https://dailypioneer.com/india/kharge-rahul-gandhi-write-to-pm-modi-seeking-debate-on-tribal-unrest-sir-in-winter-session"
+        }
+      ]
+    },
+    {
+      "category": "weather",
+      "headline": "Karnataka to stay dry till Dec 25; colder nights ahead",
+      "narration": [
+        {
+          "say": "ಕರ್ನಾಟಕದಲ್ಲಿ ಡಿಸೆಂಬರ್ ಇಪ್ಪತ್ತೈದರವರೆಗೆ ಒಣ ಹವೆ ಇರುವ ಸಾಧ್ಯತೆ ಇದೆ. ಒಳನಾಡಿನಲ್ಲಿ ಕನಿಷ್ಠ ತಾಪಮಾನ ಎರಡರಿಂದ ಮೂರು ಡಿಗ್ರಿ ಇಳಿಯಬಹುದು.",
+          "caption": "Karnataka is likely to stay dry till December 25. In the interior, minimum temperatures may fall by 2 to 3 degrees.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ka",
+              "label": "Karnataka",
+              "sublabel": "Dry till December 25",
+              "kick": "DRY TILL DEC 25, COLDER NIGHTS"
+            },
+            {
+              "scene": "weather",
+              "kind": "cold"
+            }
+          ]
+        },
+        {
+          "say": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ಕನಿಷ್ಠ ತಾಪಮಾನ ಸುಮಾರು ಹದಿನಾರು ಡಿಗ್ರಿ ಇರುವ ನಿರೀಕ್ಷೆ ಇದೆ.",
+          "caption": "In Bengaluru, the minimum is expected to be about 16 degrees.",
+          "visual": {
+            "scene": "stat",
+            "value": 16,
+            "suffix": "°C",
+            "label": "Bengaluru minimum",
+            "icon": "down"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Bengaluru Live, 19 Dec 2026",
+          "url": "https://thebengalurulive.com/karnataka-weather-december-19-25-dry-minimum-temperature-fall-bay-of-bengal-depression/"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "headline": "India women beat South Africa by 130 runs, seal ODI series",
+      "narration": [
+        {
+          "say": "ಕೇಪ್ ಟೌನ್ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ ಏಕದಿನ ಪಂದ್ಯದಲ್ಲಿ, ಭಾರತ ಮಹಿಳಾ ತಂಡ ದಕ್ಷಿಣ ಆಫ್ರಿಕಾವನ್ನು ನೂರ ಮೂವತ್ತು ರನ್ಗಳಿಂದ ಸೋಲಿಸಿ, ಸರಣಿಯಲ್ಲಿ ಎರಡಕ್ಕೆ ಸೊನ್ನೆ ಮುನ್ನಡೆ ಪಡೆದಿದೆ.",
+          "caption": "In the second ODI in Cape Town, India's women beat South Africa by 130 runs and took a 2–0 series lead.",
+          "visuals": [
+            {
+              "scene": "sport",
+              "sport": "cricket",
+              "score": "IND 366/5",
+              "kick": "WOMEN SEAL SERIES IN SA"
+            },
+            {
+              "scene": "trophy",
+              "big": "130 RUNS",
+              "label": "Win at Newlands",
+              "stars": 3
+            }
+          ]
+        },
+        {
+          "say": "ಹರ್ಮನ್ಪ್ರೀತ್ ಕೌರ್ ತೊಂಬತ್ತೆಂಟು ರನ್ ಗಳಿಸಿದರೆ, ಸಯಾಲಿ ಸತ್ಘರೆ ನಾಲ್ಕು ವಿಕೆಟ್ ಪಡೆದರು.",
+          "caption": "Harmanpreet Kaur made 98, while Sayali Satghare took 4 wickets.",
+          "visuals": [
+            {
+              "scene": "stat",
+              "text": "98",
+              "label": "Harmanpreet Kaur",
+              "icon": "people"
+            },
+            {
+              "scene": "trophy",
+              "big": "4/43",
+              "label": "Sayali Satghare",
+              "stars": 2
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Outlook India, 20 Dec 2026",
+          "url": "https://www.outlookindia.com/sports/cricket/india-vs-south-africa-womens-2nd-odi-2026-match-report"
+        },
+        {
+          "name": "The Tribune (ANI), 20 Dec 2026",
+          "url": "https://www.tribuneindia.com/news/cape-town-cricket/india-women-register-130-run-victory-over-south-africa-in-second-odi-take-2-0-lead-in-series"
+        },
+        {
+          "name": "NationPress, 20 Dec 2026",
+          "url": "https://www.nationpress.com/sports/satghares-4-43-seals-indias-2-0-series-win"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ಇಂತಹ ಕಥೆಗಳಿಗಾಗಿ ಪ್ರತಿದಿನ ಸ್ಟೋರಿಸ್ಫಿಯರ್ ಅನ್ನು ಸಬ್ಸ್ಕ್ರೈಬ್ ಮಾಡಿ.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Kannada | 20 Dec 2026 | Mekedatu Survey Nod, Gill-Kohli Tons, Women Win #Shorts",
+    "description": "Today's top 5 stories from India, told in Kannada.\n\n1. Mekedatu: The Standing Committee of the National Board for Wildlife has cleared survey and investigation work for Karnataka's planned Mekedatu reservoir and drinking-water project on the Cauvery, about 110 km from Bengaluru, according to the minutes of its November 23 meeting reported on December 19. It allows 20 boreholes, each six inches in diameter and up to 30 metres deep, inside the Cauvery Wildlife Sanctuary, subject to safeguards and the outcome of proceedings pending before the Supreme Court. The committee said the approval is confined strictly to survey and investigation and is not permission for construction or submergence. Tamil Nadu opposes the project; its Chief Minister had urged the Prime Minister in November not to grant approvals without the consent of the Cauvery basin states.\n2. Cricket: India beat Sri Lanka by nine wickets in the third ODI at the Narendra Modi Stadium, Ahmedabad, on Saturday, December 19, to win the series 2-1. Chasing 312, India made 314 for 1 in 47.2 overs. Shubman Gill scored 172 not out off 157 balls and Virat Kohli 107 not out off 111 balls, in an unbroken stand of 273. Sri Lanka had made 311 for 5, with Kusal Mendis scoring a century.\n3. Parliament: The Winter Session of Parliament runs from Monday, December 21, to December 30, and an all-party meeting has been called for today, December 20. Leaders of the Opposition Mallikarjun Kharge and Rahul Gandhi wrote to PM Narendra Modi on December 19 seeking a debate on the Special Intensive Revision (SIR) of electoral rolls and on tribal rights. The government has listed six new bills for the session, including a stricter anti-doping law.\n4. Karnataka weather: Karnataka is likely to stay dry till December 25, and minimum temperatures over interior Karnataka are likely to fall by 2 to 3 degrees Celsius, per the Meteorological Centre in Bengaluru. Bengaluru's minimum is expected around 16°C, with fog or mist likely in some areas early in the morning. A low-pressure area over the Bay of Bengal is likely to intensify into a depression around December 21.\n5. Women's cricket: India beat South Africa by 130 runs in the second ODI at Newlands, Cape Town, on Saturday, December 19, to take an unbeatable 2-0 lead in the three-match series. India made 366 for 5, with Harmanpreet Kaur scoring 98, Richa Ghosh 79 not out, Shafali Verma 75 and Smriti Mandhana 66. Sayali Satghare took 4 for 43 as South Africa were all out for 236. The third ODI is on December 22 in Bloemfontein.",
+    "tags": [
+      "Mekedatu",
+      "Cauvery Wildlife Sanctuary",
+      "India vs Sri Lanka",
+      "Shubman Gill",
+      "Virat Kohli",
+      "Winter Session",
+      "Parliament",
+      "Karnataka weather",
+      "Bengaluru weather",
+      "India women cricket",
+      "Harmanpreet Kaur",
+      "Kannada stories"
+    ]
+  }
+}
