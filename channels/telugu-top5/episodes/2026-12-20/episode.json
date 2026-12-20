@@ -1,0 +1,319 @@
+{
+  "channel": "telugu-top5",
+  "date": "2026-12-20",
+  "date_label": "SUN · 20 DEC 2026",
+  "intro": {
+    "narration": [
+      {
+        "say": "నమస్కారం, స్టోరీస్ఫియర్ తెలుగుకు స్వాగతం. ఇవాళ్టి ఐదు ముఖ్యమైన విశేషాలు ఇవే.",
+        "caption": "Welcome to StorySphere Telugu! Here are today's top 5 stories."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "sports",
+      "headline": "Gill, Kohli tons seal 2-1 ODI series win over Sri Lanka",
+      "narration": [
+        {
+          "say": "శనివారం అహ్మదాబాద్ లో జరిగిన మూడో వన్డేలో, శ్రీలంకపై భారత్ తొమ్మిది వికెట్ల తేడాతో గెలిచి, సిరీస్ ను రెండు ఒకటి తేడాతో సొంతం చేసుకుంది.",
+          "caption": "On Saturday in Ahmedabad, in the third ODI, India beat Sri Lanka by nine wickets and took the series 2–1.",
+          "visuals": [
+            {
+              "scene": "sport",
+              "sport": "cricket",
+              "score": "IND 314/1",
+              "kick": "INDIA WIN BY 9 WICKETS"
+            },
+            {
+              "scene": "trophy",
+              "big": "2–1",
+              "label": "ODI series vs Sri Lanka",
+              "stars": 3,
+              "kick": "SERIES WON"
+            }
+          ]
+        },
+        {
+          "say": "శ్రీలంక మూడు వందల పదకొండు పరుగులు చేయగా, భారత్ పదహారు బంతులు మిగిలి ఉండగానే లక్ష్యాన్ని ఛేదించింది.",
+          "caption": "Sri Lanka made 311, and India chased the target with 16 balls to spare.",
+          "visual": {
+            "scene": "stat",
+            "text": "311/5",
+            "label": "Sri Lanka's total",
+            "icon": "globe",
+            "kick": "CHASE DONE, 16 BALLS LEFT"
+          }
+        },
+        {
+          "say": "శుభ్ మన్ గిల్ నూట డెబ్బై రెండు, విరాట్ కోహ్లీ నూట ఏడు పరుగులతో నాటౌట్ గా నిలిచి, రెండు వందల డెబ్బై మూడు పరుగుల భాగస్వామ్యం నెలకొల్పారు.",
+          "caption": "Shubman Gill made 172 and Virat Kohli 107, both not out, in a stand of 273 runs.",
+          "visuals": [
+            {
+              "scene": "trophy",
+              "big": "172*",
+              "label": "Gill 172* · Kohli 107*",
+              "stars": 2,
+              "kick": "TWO CENTURIES"
+            },
+            {
+              "scene": "stat",
+              "value": 273,
+              "label": "Unbeaten stand · Gill & Kohli",
+              "icon": "people",
+              "kick": "273-RUN PARTNERSHIP"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald (PTI), 19 Dec 2026",
+          "url": "https://www.deccanherald.com/sports/cricket/india-win-odi-series-against-sri-lanka-as-kohli-gill-score-centuries-4260848"
+        },
+        {
+          "name": "Daily Jagran, 19 Dec 2026",
+          "url": "https://www.thedailyjagran.com/cricket/news/ind-vs-sl-3rd-odi-kohli-gill-centuries-power-india-to-9wicket-win-clinch-series-2-1-10340575"
+        }
+      ]
+    },
+    {
+      "category": "andhra",
+      "headline": "Tirumala Vaikunta Dwara Darshan opens, runs Dec 20-29",
+      "narration": [
+        {
+          "say": "ఇవాళ వైకుంఠ ఏకాదశి. తిరుమలలో వైకుంఠ ద్వార దర్శనాలు, ఈ నెల ఇరవై నుంచి ఇరవై తొమ్మిది వరకు, పది రోజులు జరుగుతాయి.",
+          "caption": "Today is Vaikunta Ekadasi. At Tirumala, Vaikunta Dwara Darshan runs from the 20th to the 29th of this month, for ten days.",
+          "visuals": [
+            {
+              "scene": "map_zoom",
+              "state": "ap",
+              "label": "Tirumala",
+              "sublabel": "Vaikunta Dwara Darshan",
+              "kick": "VAIKUNTA EKADASI TODAY"
+            },
+            {
+              "scene": "calendar",
+              "month": "Dec",
+              "day": "20",
+              "event": "Vaikunta Dwara Darshan · Dec 20–29",
+              "decor": "lamps",
+              "kick": "10 DAYS OF DARSHAN"
+            }
+          ]
+        },
+        {
+          "say": "మొదటి రెండు రోజుల కోసం, ముప్పై మూడు లక్షల మందికి పైగా భక్తులు లక్కీ డిప్ లో నమోదు చేసుకున్నారు.",
+          "caption": "For the first two days, over 33 lakh devotees registered for the lucky dip.",
+          "visual": {
+            "scene": "stat",
+            "text": "33 LAKH+",
+            "label": "Lucky dip registrations · first 2 days",
+            "icon": "people",
+            "kick": "33 LAKH+ REGISTERED"
+          }
+        },
+        {
+          "say": "మిగిలిన ఎనిమిది రోజులు, రోజుకు సుమారు ఎనభై ఐదు వేల మందికి దర్శనం ఉంటుందని టీటీడీ తెలిపింది.",
+          "caption": "For the remaining eight days, about 85,000 devotees a day will have darshan, TTD said.",
+          "visual": {
+            "scene": "temple",
+            "kick": "ABOUT 85,000 A DAY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "UNI, 19 Dec 2026",
+          "url": "https://www.uniindia.com/south-india/religion-tirumala-vaikunta-dwara-darshan-eo/282579"
+        },
+        {
+          "name": "The Hans India, 19 Dec 2026",
+          "url": "https://www.thehansindia.com/andhra-pradesh/ttd-reviews-vaikuntha-ekadashi-arrangements-1153362"
+        },
+        {
+          "name": "TTD News (official release), 16 Dec 2026",
+          "url": "https://news.tirumala.org/extensive-arrangements-at-61-ttd-temples-for-vaikunta-ekadasi-_-%E0%B0%B5%E0%B1%88%E0%B0%95%E0%B1%81%E0%B0%82%E0%B0%A0-%E0%B0%8F%E0%B0%95%E0%B0%BE%E0%B0%A6%E0%B0%B6%E0%B0%BF%E0%B0%95%E0%B0%BF/"
+        }
+      ]
+    },
+    {
+      "category": "tech",
+      "headline": "Govt to call Meta over WhatsApp block on rival AI bots",
+      "narration": [
+        {
+          "say": "వాట్సాప్ లో ఇతర ఏఐ అసిస్టెంట్లను అడ్డుకోవడంపై, మెటాను పిలిచి చర్చిస్తామని, కేంద్ర మంత్రి అశ్విని వైష్ణవ్ శుక్రవారం చెప్పారు.",
+          "caption": "Over blocking rival AI assistants on WhatsApp, the government will call Meta for talks, Union Minister Ashwini Vaishnaw said on Friday.",
+          "visual": {
+            "scene": "speaker",
+            "who": "Vaishnaw",
+            "quote": "We will call Meta to discuss its restrictive policy",
+            "kick": "GOVT TO CALL META"
+          }
+        },
+        {
+          "say": "పద్నాలుగో తేదీ నుంచి ఇతర ఏఐ అసిస్టెంట్లను నిలిపివేసిన మెటా, పదహారున సొంత ఏజెంట్ మ్యూస్ ను భారత్ లో ప్రారంభించింది.",
+          "caption": "From the 14th, Meta cut off rival AI assistants, and on the 16th it launched its own agent, Muse, in India.",
+          "visuals": [
+            {
+              "scene": "calendar",
+              "month": "Dec",
+              "day": "14",
+              "event": "Rival AI assistants cut off",
+              "decor": "none",
+              "kick": "RIVAL AI BOTS CUT OFF"
+            },
+            {
+              "scene": "tech",
+              "label": "Meta's own AI agent 'Muse' · launched Dec 16",
+              "kick": "META LAUNCHES MUSE"
+            }
+          ]
+        },
+        {
+          "say": "మెటా విధానం ప్రకారం, జనరల్ పర్పస్ ఏఐ అసిస్టెంట్లు, వాట్సాప్ బిజినెస్ ఏపీఐని వాడకూడదు.",
+          "caption": "Under Meta's policy, general-purpose AI assistants may not use the WhatsApp Business API.",
+          "visual": {
+            "scene": "debate",
+            "left": "Government",
+            "left_quote": "Why this restrictive policy?",
+            "right": "Meta",
+            "right_quote": "Business API not for general AI bots",
+            "kick": "TWO SIDES"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint, 19 Dec 2026",
+          "url": "https://theprint.in/tech/meta-whatsapp-ai-ban-rival-assistants/3131143/"
+        },
+        {
+          "name": "YourStory (PTI), 19 Dec 2026",
+          "url": "https://yourstory.com/2026/12/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw"
+        },
+        {
+          "name": "Business Upturn, 18 Dec 2026",
+          "url": "https://businessupturn.com/technology/india-will-call-meta-over-its-block-on-rival-ai-agents-on-whatsapp-vaishnaw-says/"
+        }
+      ]
+    },
+    {
+      "category": "telangana",
+      "headline": "Telangana CM seeks NTPC help to source surplus power",
+      "narration": [
+        {
+          "say": "హైదరాబాద్ లో శనివారం, ఎన్టీపీసీ ఛైర్మన్ గుర్దీప్ సింగ్, ముఖ్యమంత్రి రేవంత్ రెడ్డిని కలిశారు.",
+          "caption": "In Hyderabad on Saturday, NTPC Chairman Gurdeep Singh met Chief Minister Revanth Reddy.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "tg",
+            "label": "Hyderabad",
+            "sublabel": "NTPC chief meets CM",
+            "kick": "TELANGANA'S POWER PUSH"
+          }
+        },
+        {
+          "say": "పొరుగు రాష్ట్రాల నుంచి మిగులు విద్యుత్ సరఫరాలో, సహకరించాలని ఎన్టీపీసీని సీఎం కోరారు.",
+          "caption": "In getting surplus power from neighbouring states, the CM sought NTPC's help.",
+          "visual": {
+            "scene": "speaker",
+            "who": "CM Revanth",
+            "quote": "Help us get surplus power from neighbouring states",
+            "kick": "SURPLUS POWER SOUGHT"
+          }
+        },
+        {
+          "say": "నాగార్జున సాగర్ సహా, నాలుగు ప్రాజెక్టుల్లో ఫ్లోటింగ్ సోలార్ ను పరిశీలించాలని, అధికారులను ఆదేశించారు.",
+          "caption": "Including Nagarjuna Sagar, at four projects, floating solar should be studied, he told officials.",
+          "visual": {
+            "scene": "stat",
+            "text": "4 PROJECTS",
+            "label": "Floating solar · incl. Nagarjuna Sagar",
+            "icon": "bolt",
+            "kick": "FLOATING SOLAR STUDY"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI), 19 Dec 2026",
+          "url": "https://theprint.in/india/cm-revanth-reddy-seeks-ntpcs-cooperation-for-additional-power-supply/3131527/"
+        }
+      ]
+    },
+    {
+      "category": "weather",
+      "headline": "Snow likely in J&K, Himachal; dense fog in UP, Bihar",
+      "narration": [
+        {
+          "say": "ఆదివారం, జమ్మూ కాశ్మీర్, హిమాచల్ ఎత్తైన ప్రాంతాల్లో మంచు కురిసే అవకాశం ఉందని అంచనా.",
+          "caption": "On Sunday, in the higher reaches of Jammu and Kashmir and Himachal, snowfall is likely, forecasts say.",
+          "visual": {
+            "scene": "weather",
+            "kind": "cold",
+            "kick": "SNOW LIKELY IN THE HILLS"
+          }
+        },
+        {
+          "say": "ఉత్తర ప్రదేశ్, బీహార్ లో దట్టమైన పొగమంచు ఉండొచ్చు. దీంతో రోడ్డు, రైలు, విమాన ప్రయాణాలపై ప్రభావం పడొచ్చు.",
+          "caption": "In Uttar Pradesh and Bihar, dense fog is likely, which could affect road, rail and air travel.",
+          "visual": {
+            "scene": "map_zoom",
+            "state": "up",
+            "label": "Uttar Pradesh",
+            "sublabel": "Dense fog likely · also Bihar",
+            "kick": "DENSE FOG: UP, BIHAR"
+          }
+        },
+        {
+          "say": "ఢిల్లీలో కనిష్ఠ ఉష్ణోగ్రత, తొమ్మిది డిగ్రీల సెల్సియస్ ఉండొచ్చని అంచనా.",
+          "caption": "In Delhi, the minimum temperature is forecast at 9 degrees Celsius.",
+          "visual": {
+            "scene": "stat",
+            "text": "9°C",
+            "label": "Delhi minimum · forecast",
+            "icon": "down",
+            "kick": "DELHI: 9°C MINIMUM"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "News24, 20 Dec 2026",
+          "url": "https://news24online.com/photos/india/weather-today-december-20-2026-heavy-rain-alert-in-9-states-cold-wave-dense-fog-in-delhi-ncr-up-snowfall-in-kashmir-himachal-check-full-imd-forecast-964496"
+        },
+        {
+          "name": "The Sunday Guardian, 20 Dec 2026",
+          "url": "https://sundayguardianlive.com/trending/india-weather-today-imd-predicts-heavy-snowfall-in-kashmir-rain-in-himachal-pradesh-uttarakhand-dense-fog-across-up-bihar-check-forecast-advisory-338568/"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": [
+      {
+        "say": "ఇలాంటి కథల కోసం ప్రతిరోజూ స్టోరీస్ఫియర్ ను సబ్ స్క్రైబ్ చేయండి.",
+        "caption": "Subscribe to StorySphere for stories like this every day."
+      }
+    ]
+  },
+  "youtube": {
+    "title": "StorySphere Telugu | 20 Dec 2026 | Gill-Kohli Tons, Tirumala Darshan, Meta Call #Shorts",
+    "description": "Today's top 5 stories from India, told in Telugu.\n\n1. India beat Sri Lanka by nine wickets in the third ODI in Ahmedabad on Saturday, 19 December, to win the three-match series 2-1. Sri Lanka made 311 for 5, with Kusal Mendis scoring 108 and Dasun Shanaka 79 not out. India reached 314 for 1 with 16 balls to spare: Shubman Gill made 172 not out and Virat Kohli 107 not out in an unbeaten second-wicket stand of 273. Jasprit Bumrah took 2 for 63.\n2. Vaikunta Ekadasi is today, Sunday 20 December, and Vaikunta Dwara Darshan at Tirumala is scheduled from 20 to 29 December. TTD said over 33 lakh devotees registered for the lucky dip for the first two days, that 1.59 lakh devotees would be selected through it, and that around 85,000 devotees a day would have darshan on the remaining eight days. TTD EO Muddada Ravichandra inspected the token verification arrangements on Saturday.\n3. Union IT Minister Ashwini Vaishnaw said on Friday, 18 December: \"We will call Meta to discuss why they have come up with a restrictive policy\", after WhatsApp began cutting off third-party general-purpose AI assistants from 14 December. Meta launched its own AI agent, Muse, in India on 16 December. Meta's position is that general-purpose AI assistants are not permitted to use the WhatsApp Business API. No date has been set for the talks.\n4. Telangana Chief Minister A. Revanth Reddy on Saturday sought NTPC's cooperation in the supply of surplus power from neighbouring states, when NTPC Chairman and MD Gurdeep Singh called on him in Hyderabad. He told officials to study floating solar plants at the Nagarjuna Sagar, SRSP, Yellampalli and Devadula projects, and asked for power-supply plans for AI and data centres.\n5. Weather forecasts for Sunday, 20 December, say snowfall is likely in the higher reaches of Jammu and Kashmir and Himachal Pradesh, and dense fog is likely in Uttar Pradesh and Bihar, which could affect road, rail and air travel. Delhi's minimum temperature is forecast at about 9 degrees Celsius.",
+    "tags": [
+      "India vs Sri Lanka",
+      "Shubman Gill",
+      "Virat Kohli",
+      "Tirumala",
+      "Vaikunta Ekadasi",
+      "Vaikunta Dwara Darshan",
+      "TTD",
+      "Meta WhatsApp AI",
+      "Ashwini Vaishnaw",
+      "Revanth Reddy",
+      "NTPC",
+      "Cold wave fog"
+    ]
+  }
+}
