@@ -28,7 +28,15 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const id = process.argv[2] ?? 'ballari', c = await one('SELECT ST_Y(centre::geometry) lat, ST_X(centre::geometry) lng FROM cities WHERE id=$1', [id]);
   if (!c) throw new Error('No such city: ' + id);
   const box = `(around:7000,${c.lat},${c.lng})`, query = `[out:json][timeout:90];(nwr["name"]["amenity"~"^(${Object.keys(AMENITY).join('|')})$"]${box};nwr["name"]["shop"]${box};nwr["name"]["tourism"~"^(hotel|guest_house|attraction|museum)$"]${box};nwr["name"]["leisure"~"^(fitness_centre|park)$"]${box};nwr["name"]["historic"]${box};);out center tags;`;
-  const r = await fetch('https://overpass-api.de/api/interpreter', { method: 'POST', headers: { 'User-Agent': 'KnownMyCity/1.0', 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(query) });
-  if (!r.ok) throw new Error('OpenStreetMap answered ' + r.status + '. Try again in a few minutes.');
-  const e = (await r.json() as any).elements; console.log(`${e.length} places found, ${await save(id, e, process.argv.includes('--approve') ? 'approved' : 'pending')} added`); await pool.end();
+  // The main public server first, then a mirror of the same data. OVERPASS_URL uses one server of your own choice instead.
+  const servers = process.env.OVERPASS_URL ? [process.env.OVERPASS_URL] : ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter'];
+  let found: any, why = '';
+  for (const url of servers) try {
+    const r = await fetch(url, { method: 'POST', signal: AbortSignal.timeout(100000), headers: { 'User-Agent': 'KnownMyCity/1.0', 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(query) });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const j = await r.json() as any; if (j.remark) throw new Error(j.remark);   // a remark means the answer was cut short
+    found = j; console.log('Using ' + new URL(url).host); break;
+  } catch (x: any) { why = x.cause?.code ?? x.message; console.error(new URL(url).host + ' failed: ' + why); }
+  if (!found) throw new Error('OpenStreetMap could not be reached (' + why + '). Try again in a few minutes.');
+  const e = found.elements; console.log(`${e.length} places found, ${await save(id, e, process.argv.includes('--approve') ? 'approved' : 'pending')} added`); await pool.end();
 }

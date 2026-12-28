@@ -28,10 +28,11 @@ Works and tested: onboarding, home, news, Shorts, directory, search, events, job
 Content: 87 places, 15 stories (1 pending), 5 jobs, 1 event, 2 photo Shorts of the fort. Gyms and salons are empty.
 Nine food and hotel listings came from yappe.in, which may copy Google. Confirm them with the owners or replace them.
 
-Written, never run against the live service: OpenStreetMap import, Google Places, Google Maps, R2/S3 uploads.
+OpenStreetMap import: run live once in a throwaway database (222 found, 207 new, all pending). The places are not in the repo; run it again on the real database.
+Written, never run against the live service: Google Places, Google Maps, R2/S3 uploads.
 
 ## Next
-1. Run `npm run import:places` in `api/`, then approve places in the dashboard.
+1. Once the real database exists, run `npm run import:places` in `api/`, then approve places in the dashboard.
 2. Add `GOOGLE_PLACES_KEY` and test live Google results.
 3. Add the owner's own clients as complete listings (address, hours, photos, video).
 4. Flutter app on the same API (the original brief asked for Flutter; the chat could not reach pub.dev). Then push notifications, payments, password reset, video conversion.

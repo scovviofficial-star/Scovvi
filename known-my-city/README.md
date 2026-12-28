@@ -29,7 +29,7 @@ Tests need an empty database seeded with `--demo`: `DATABASE_URL=... JWT_SECRET=
 ## Add hundreds more places from OpenStreetMap
     cd api && npm run import:places
 
-This asks OpenStreetMap for shops, restaurants, clinics, hotels and more within 7 km of the city centre. New places wait in the dashboard for a Business Manager; add `--approve` to put them live at once. Running it again adds only what is new. The licence allows storing the data if you credit "© OpenStreetMap contributors", which each listing does. The import logic is tested, but it has not yet been run against the live service.
+This asks OpenStreetMap for shops, restaurants, clinics, hotels and more within 7 km of the city centre. New places wait in the dashboard for a Business Manager; add `--approve` to put them live at once. Running it again adds only what is new. The licence allows storing the data if you credit "© OpenStreetMap contributors", which each listing does. First run on 28 December 2026: 222 places found, 207 new. If the main server cannot be reached the import tries a mirror; `OVERPASS_URL` picks a server of your own. Behind a proxy, set `NODE_USE_ENV_PROXY=1`.
 
 ## Google and Justdial
 - **Google:** set `GOOGLE_PLACES_KEY` (Places API New, billing on) and Explore shows live Google results with ratings, phone numbers and open or closed. Google's terms forbid saving them, so they stay on screen only. `GOOGLE_PLACES_DAILY` caps the searches in a day. Without a key the same button opens Google Maps.
