@@ -1,0 +1,37 @@
+import { useEffect, useRef, useState } from 'react';
+import { ArrowLeft, Bookmark, Flag, Heart, MapPin, MessageCircle, Play, Plus, Send, Share2, Store, Volume2, VolumeX } from 'lucide-react';
+import { media, req, track } from './api'; import { page, photo, PHOTOS } from './photos'; import { ago } from './i18n'; import { Art, Avatar, Demo, Empty, Load, Ok, Sheet, Spon, explain, useApp, useLoad } from './ui';
+const LN: Record<string, string> = { kn: 'ಕನ್ನಡ', en: 'English', te: 'తెలుగు', hi: 'हिन्दी' };
+export default function Shorts({ first }: { first?: number }) {
+  const { city, t, go, back, need } = useApp(), s = useLoad(() => req('GET', `/c/${city.id}/shorts`), [city.id]), [now, setNow] = useState(0), [muted, setMuted] = useState(true), box = useRef<HTMLDivElement>(null), begin = useRef(first);
+  const items: any[] = s.data ? (begin.current ? [...s.data].sort((a, b) => +(b.id === begin.current) - +(a.id === begin.current)) : s.data) : [];
+  useEffect(() => { const k = (e: KeyboardEvent) => { if ((e.target as HTMLElement).closest?.('input,textarea,[role=dialog]')) return; const d = e.key === 'ArrowDown' ? 1 : e.key === 'ArrowUp' ? -1 : 0; if (d) { e.preventDefault(); box.current?.children[now + d]?.scrollIntoView({ behavior: 'smooth' }); } }; addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, [now]);
+  return <div className="shorts"><div className="shead">{first ? <button className="ic" onClick={back} aria-label="Back"><ArrowLeft /></button> : null}<h1>{t('shorts')}</h1><span className="sp" /><button className="ic" onClick={() => setMuted(!muted)} aria-label={muted ? 'Turn sound on' : 'Turn sound off'}>{muted ? <VolumeX /> : <Volume2 />}</button><button className="ic" onClick={() => need() && go('upload')} aria-label={t('upload')}><Plus /></button></div>
+    <Load s={s} skeleton={<div className="reel wait" />}>{() => items.length ? <div className="reels" ref={box}>{items.map((x, i) => <Reel key={x.id} x={x} active={i === now} near={Math.abs(i - now) < 2} muted={muted} onSeen={() => setNow(i)} />)}</div> : <div className="reel"><Empty title={t('empty')}><button className="btn main" onClick={() => need() && go('upload')}>{t('upload')}</button></Empty></div>}</Load></div>;
+}
+function Reel({ x, active, near, muted, onSeen }: { x: any; active: boolean; near: boolean; muted: boolean; onSeen: () => void }) {
+  const { t, go, mark, has, share, report, need, city } = useApp(), v = useRef<HTMLVideoElement>(null), el = useRef<HTMLElement>(null), [paused, setPaused] = useState(false), [p, setP] = useState(0), [talk, setTalk] = useState(false), [extra, setExtra] = useState(0), [pop, setPop] = useState(0), tap = useRef<any>(0), seen = useRef(onSeen); seen.current = onSeen;
+  const liked = has('like', 'shorts', x.id), [delta, setDelta] = useState(0), likes = x.likes + delta, like = async () => { const d = liked ? -1 : 1; if (await mark('like', 'shorts', x.id)) setDelta(n => n + d); }, follows = has('follow', 'users', x.user_id);
+  useEffect(() => { const o = new IntersectionObserver(e => e[0].isIntersecting && seen.current(), { threshold: .6 }); o.observe(el.current!); return () => o.disconnect(); }, []);
+  useEffect(() => { const e = v.current; if (!e) return; if (active) { setPaused(false); e.currentTime = 0; e.play().catch(() => setPaused(true)); track(city.id, 'play', 'shorts', x.id); } else e.pause(); }, [active, near]);
+  const toggle = () => { const e = v.current; if (!e) return; if (e.paused) { e.play().catch(() => {}); setPaused(false); } else { e.pause(); setPaused(true); } };
+  const press = () => { if (tap.current) { clearTimeout(tap.current); tap.current = 0; if (!liked) like(); setPop(n => n + 1); } else tap.current = setTimeout(() => { tap.current = 0; toggle(); }, 230); };
+  return <section className="reel" ref={el} aria-label={x.title}>
+    <div className="stage"><Art kind={x.art} />{near && <video ref={v} src={media(x.video_url)} loop playsInline muted={muted} preload={active ? 'auto' : 'metadata'} onTimeUpdate={e => setP(e.currentTarget.currentTime / (e.currentTarget.duration || 1))} />}
+      <button className="tapper" onClick={press} aria-label={paused ? 'Play' : 'Pause'}>{paused && <Play size={64} fill="currentColor" />}{pop > 0 && <Heart key={pop} className="pop" size={110} fill="currentColor" />}</button>
+      <div className="rail">
+        <button aria-pressed={liked} onClick={like} aria-label={t('like')}><Heart fill={liked ? 'currentColor' : 'none'} /><span>{likes}</span></button>
+        <button onClick={() => setTalk(true)} aria-label={t('comments')}><MessageCircle /><span>{x.comments + extra}</span></button>
+        <button aria-pressed={has('save', 'shorts', x.id)} onClick={() => mark('save', 'shorts', x.id)}><Bookmark fill={has('save', 'shorts', x.id) ? 'currentColor' : 'none'} /><span>{t('save')}</span></button>
+        <button onClick={() => share('shorts-' + x.id, x.title)}><Share2 /><span>{t('share')}</span></button><button onClick={() => report('shorts', x.id)}><Flag /><span>{t('report')}</span></button></div>
+      <div className="cap"><div className="tags">{x.sponsored && <Spon />}{x.is_demo && <Demo />}{x.official_news && <span className="tag news">{t('news')}</span>}<span className="tag">{LN[x.lang]}</span></div>
+        <div className="by"><button className="plain" onClick={() => go('creator-' + x.user_id)}><Avatar name={x.creator} size={36} /><b>{x.creator}</b>{x.verified_creator && <Ok />}</button><button className="chip" aria-pressed={follows} onClick={() => mark('follow', 'users', x.user_id)}>{t(follows ? 'following' : 'follow')}</button></div>
+        <h2>{x.title}</h2><p>{x.description}</p>{x.place && <span className="place"><MapPin size={15} />{x.place}</span>}{x.video_url.startsWith('clips/') && <a className="cc" href={page(x.art)} target="_blank" rel="noopener">{t('illustration')}: {PHOTOS[photo(x.art)].by}, {PHOTOS[photo(x.art)].lic}</a>}{x.business_id && <button className="chip" onClick={() => go('businesses-' + x.business_id)}><Store size={17} />{t('visit')}</button>}</div>
+      <i className="prog" style={{ transform: `scaleX(${p})` }} /></div>
+    {talk && <Comments x={x} close={() => setTalk(false)} added={() => setExtra(n => n + 1)} need={need} />}</section>;
+}
+function Comments({ x, close, added, need }: any) {
+  const { t, lang, toast, report } = useApp(), s = useLoad(() => req('GET', `/shorts/${x.id}/comments`), [x.id]), [b, setB] = useState('');
+  return <Sheet title={t('comments')} onClose={close}><Load s={s}>{l => l.length ? <ul className="comments">{l.map((c: any) => <li key={c.id}><Avatar name={c.name} size={34} /><div><b>{c.name}</b> <small>{ago(c.created_at, lang)}</small>{c.is_demo && <Demo />}<p>{c.body}</p></div><button className="ic" aria-label={t('report')} onClick={() => report('comments', c.id)}><Flag size={16} /></button></li>)}</ul> : <Empty title={t('noComments')} />}</Load>
+    <form className="say" onSubmit={async e => { e.preventDefault(); if (!b.trim() || !need()) return; try { const c = await req('POST', `/shorts/${x.id}/comments`, { body: b }); setB(''); if (c.status === 'pending') toast(t('held')); else { added(); s.reload(); } } catch (x) { toast(explain(x)); } }}><input value={b} onChange={e => setB(e.target.value)} maxLength={500} placeholder={t('addComment')} aria-label={t('addComment')} /><button className="ic solid" aria-label={t('post')}><Send size={20} /></button></form></Sheet>;
+}

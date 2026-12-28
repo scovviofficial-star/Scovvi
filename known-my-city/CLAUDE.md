@@ -1,0 +1,40 @@
+# Known My City: notes for Claude Code
+Hyperlocal city app, "Your City. Your Stories." First city: Ballari, Karnataka. Built in a claude.ai chat; this file carries over what that chat knew. Setup commands are in README.md.
+
+## Layout
+- `api/`: Express 4, TypeScript, PostgreSQL + PostGIS. Routes in `src/app.ts`, reads and search in `src/content.ts`, news feeds in `src/ingest.ts`, place import in `src/osm.ts`, schema in `db/001_init.sql`.
+- `web/`: React 18 + Vite. Screens in `src/screens.tsx`, `shorts.tsx`, `account.tsx`; dashboard in `admin.tsx`; words in `i18n.ts` (en|kn|te|hi).
+- Shared by both: `api/src/roles.ts`, `intent.ts`, `hours.ts`, `seed-data.ts`.
+- Preview mode (`npm run dev:demo`) has no server: `web/src/demo.ts` answers the same routes from `seed-data.ts` in the browser. When you add or change an API route, change `demo.ts` too, and raise its storage key (`kmc-real-N`) when the seed data changes.
+
+## Check your work
+- `npx tsc --noEmit -p .` in `api/` and `npx tsc --noEmit` in `web/`.
+- 16 API tests need an empty database seeded with `--demo` (invented records in `src/fixtures.ts`, for tests only).
+- Never edit `001_init.sql` once a live database exists; add `002_*.sql`.
+
+## Rules the owner set, or the law sets
+- Real data only. Never invent businesses, news, reviews, ratings, view counts, jobs or events. Leave a section empty instead. Each record keeps its `source_url`.
+- No AI-made pictures. Real photos with their credit (`web/src/photos.ts`), or a category icon.
+- News: our own headline and short summary, publisher name, date and link. No copied text or photos without written permission. Serious stories wait for an editor.
+- Do not scrape Justdial or Google. Google results come from the Places API, shown live with "Google Maps" credit and never saved, except the place id. Never draw them on a non-Google map.
+- OpenStreetMap data may be saved; keep the "(c) OpenStreetMap contributors" credit.
+- Sponsored items are always labelled. No buttons that do nothing.
+- Every content row has a `city_id`. A new city needs no code change.
+- Look: background #101010, orange #FF7A24, purple #8425C5, white and soft grey.
+- Keep keys in `api/.env`. Never commit them or put them in chat.
+
+## State on 28 December 2026
+Works and tested: onboarding, home, news, Shorts, directory, search, events, jobs, accounts, claims, reviews, dashboard with roles, four languages.
+Content: 87 places, 15 stories (1 pending), 5 jobs, 1 event, 2 photo Shorts of the fort. Gyms and salons are empty.
+Nine food and hotel listings came from yappe.in, which may copy Google. Confirm them with the owners or replace them.
+
+Written, never run against the live service: OpenStreetMap import, Google Places, Google Maps, R2/S3 uploads.
+
+## Next
+1. Run `npm run import:places` in `api/`, then approve places in the dashboard.
+2. Add `GOOGLE_PLACES_KEY` and test live Google results.
+3. Add the owner's own clients as complete listings (address, hours, photos, video).
+4. Flutter app on the same API (the original brief asked for Flutter; the chat could not reach pub.dev). Then push notifications, payments, password reset, video conversion.
+5. Hosting: API and database, web files, storage bucket.
+6. Before launch: publisher permissions, native check of Kannada, Telugu and Hindi, legal review.
+Open question for the owner: is the name "Known My City" or "Know My City"?

@@ -1,0 +1,7 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment: { POSTGRES_USER: kmc, POSTGRES_PASSWORD: "${DB_PASSWORD:-kmc}", POSTGRES_DB: kmc }
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["db:/var/lib/postgresql/data"]
+volumes: { db: {} }
