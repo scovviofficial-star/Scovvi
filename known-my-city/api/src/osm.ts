@@ -2,10 +2,10 @@
 //   node --env-file=.env --import tsx src/osm.ts ballari            adds new places for a Business Manager to approve
 //   node --env-file=.env --import tsx src/osm.ts ballari --approve  puts them live at once
 import { pathToFileURL } from 'node:url';
-import { one, pool, q } from './db.js';
+import { one, pool, q } from './db.js'; import { addCategories } from './import.js';
 type Tags = Record<string, string>;
-const AMENITY: Tags = { restaurant:'restaurant', fast_food:'restaurant', cafe:'cafe', ice_cream:'cafe', hospital:'hospital', clinic:'clinic', doctors:'clinic', dentist:'clinic', pharmacy:'pharmacy', college:'college', university:'college', school:'school', bank:'bank', cinema:'cinema' };
-const SHOP: Tags = { clothes:'clothing', boutique:'clothing', tailor:'clothing', shoes:'clothing', supermarket:'supermarket', convenience:'supermarket', mall:'mall', department_store:'mall', hairdresser:'salon', beauty:'salon', electronics:'electronics', mobile_phone:'electronics', computer:'electronics', car:'automobile', motorcycle:'automobile', car_repair:'mechanic', motorcycle_repair:'mechanic', travel_agency:'travel', hardware:'construction', chemist:'pharmacy' };
+const AMENITY: Tags = { restaurant:'restaurant', fast_food:'restaurant', cafe:'cafe', ice_cream:'cafe', hospital:'hospital', clinic:'clinic', doctors:'clinic', dentist:'clinic', pharmacy:'pharmacy', college:'college', university:'college', school:'school', bank:'bank', cinema:'cinema', fuel:'fuel', post_office:'courier', police:'government', townhall:'government', place_of_worship:'worship' };
+const SHOP: Tags = { clothes:'clothing', boutique:'clothing', tailor:'tailor', jewelry:'jewellery', furniture:'furniture', optician:'optician', books:'books', stationery:'books', gift:'gifts', florist:'gifts', bakery:'bakery', confectionery:'bakery', laundry:'laundry', dry_cleaning:'laundry', pet:'pets', sports:'sports', bicycle:'sports', copyshop:'printing', photo:'photographer', shoes:'clothing', supermarket:'supermarket', convenience:'supermarket', mall:'mall', department_store:'mall', hairdresser:'salon', beauty:'salon', electronics:'electronics', mobile_phone:'electronics', computer:'electronics', car:'automobile', motorcycle:'automobile', car_repair:'mechanic', motorcycle_repair:'mechanic', travel_agency:'travel', hardware:'construction', chemist:'pharmacy' };
 export const category = (t: Tags) => AMENITY[t.amenity] ?? SHOP[t.shop] ?? ({ hotel:'hotel', guest_house:'hotel', attraction:'sights', museum:'sights' } as Tags)[t.tourism] ?? (t.historic ? 'sights' : t.leisure === 'fitness_centre' ? 'gym' : t.leisure === 'park' ? 'sights' : t.office === 'estate_agent' ? 'realestate' : t.shop ? 'other' : null);
 export function toBusiness(e: any) {
   const t: Tags = e.tags ?? {}, c = category(t), lat = e.lat ?? e.center?.lat, lng = e.lon ?? e.center?.lon, name = t['name:en'] ?? t.name;
@@ -26,7 +26,7 @@ export async function save(city: string, elements: any[], status = 'pending') {
 }
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const id = process.argv[2] ?? 'ballari', c = await one('SELECT ST_Y(centre::geometry) lat, ST_X(centre::geometry) lng FROM cities WHERE id=$1', [id]);
-  if (!c) throw new Error('No such city: ' + id);
+  if (!c) throw new Error('No such city: ' + id); await addCategories();
   const box = `(around:7000,${c.lat},${c.lng})`, query = `[out:json][timeout:90];(nwr["name"]["amenity"~"^(${Object.keys(AMENITY).join('|')})$"]${box};nwr["name"]["shop"]${box};nwr["name"]["tourism"~"^(hotel|guest_house|attraction|museum)$"]${box};nwr["name"]["leisure"~"^(fitness_centre|park)$"]${box};nwr["name"]["historic"]${box};);out center tags;`;
   // The main public server first, then a mirror of the same data. OVERPASS_URL uses one server of your own choice instead.
   const servers = process.env.OVERPASS_URL ? [process.env.OVERPASS_URL] : ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter'];

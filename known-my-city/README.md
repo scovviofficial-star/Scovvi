@@ -31,6 +31,16 @@ Tests need an empty database seeded with `--demo`: `DATABASE_URL=... JWT_SECRET=
 
 This asks OpenStreetMap for shops, restaurants, clinics, hotels and more within 7 km of the city centre. New places wait in the dashboard for a Business Manager; add `--approve` to put them live at once. Running it again adds only what is new. The licence allows storing the data if you credit "© OpenStreetMap contributors", which each listing does. First run on 28 December 2026: 222 places found, 207 new. If the main server cannot be reached the import tries a mirror; `OVERPASS_URL` picks a server of your own. Behind a proxy, set `NODE_USE_ENV_PROXY=1`.
 
+## Add places from Overture Maps
+```
+cd api && npm run import:overture                # places Overture is at least 70% sure of
+npm run import:overture -- --min 0.5             # the less certain ones too
+```
+Reads the file saved in `api/data`, so it needs no internet or key. New places wait in the dashboard; places already listed are skipped. For fresh data or another city, run `api/scripts/overture.py` (instructions at its top).
+
+## Add places from a spreadsheet
+Dashboard, Listings, Upload spreadsheet. Save the sheet as CSV with these columns: `name, category, address, phone, whatsapp, lat, lng, opens, closes, closed_on, description`. Only the first three are required. Rows with a problem are listed with the reason, and the rest wait for approval.
+
 ## Google and Justdial
 - **Google:** set `GOOGLE_PLACES_KEY` (Places API New, billing on) and Explore shows live Google results with ratings, phone numbers and open or closed. Google's terms forbid saving them, so they stay on screen only. `GOOGLE_PLACES_DAILY` caps the searches in a day. Without a key the same button opens Google Maps.
 - **Justdial:** no import. Copying its listings needs a written licence. If you get one, load them like any other listing with `source: 'partner'`.

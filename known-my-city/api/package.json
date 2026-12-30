@@ -13,6 +13,7 @@
     "start:local": "node --env-file=.env --import tsx src/server.ts",
     "seed:local": "node --env-file=.env --import tsx src/seed.ts",
     "import:places": "node --env-file=.env --import tsx src/osm.ts ballari",
+    "import:overture": "node --env-file=.env --import tsx src/import.ts",
     "test": "tsx --test test/api.test.ts"
   },
   "dependencies": {

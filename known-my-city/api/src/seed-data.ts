@@ -50,6 +50,27 @@ export const categories = [
     bank|Banks|ಬ್ಯಾಂಕ್|బ్యాంకులు|बैंक
     cinema|Cinemas|ಸಿನಿಮಾ|సినిమా హాళ్లు|सिनेमा
     sights|Places to visit|ಪ್ರೇಕ್ಷಣೀಯ ಸ್ಥಳ|చూడదగిన ప్రదేశాలు|घूमने की जगहें
+    electrician|Electricians|ಎಲೆಕ್ಟ್ರಿಷಿಯನ್|ఎలక్ట్రీషియన్లు|इलेक्ट्रीशियन
+    plumber|Plumbers|ಪ್ಲಂಬರ್|ప్లంబర్లు|प्लंबर
+    tailor|Tailors|ಟೈಲರ್|టైలర్లు|दर्ज़ी
+    repair|Phone and appliance repair|ಮೊಬೈಲ್ ಮತ್ತು ಉಪಕರಣ ದುರಸ್ತಿ|ఫోన్, ఉపకరణాల రిపేర్|फ़ोन और उपकरण मरम्मत
+    homeservice|Home services|ಮನೆ ಸೇವೆ|గృహ సేవలు|घरेलू सेवाएं
+    laundry|Laundry|ಲಾಂಡ್ರಿ|లాండ్రీ|लॉन्ड्री
+    bakery|Bakeries and sweets|ಬೇಕರಿ ಮತ್ತು ಸಿಹಿ ತಿಂಡಿ|బేకరీలు, స్వీట్లు|बेकरी और मिठाई
+    jewellery|Jewellery|ಆಭರಣ|నగలు|आभूषण
+    furniture|Furniture|ಪೀಠೋಪಕರಣ|ఫర్నిచర్|फ़र्नीचर
+    optician|Opticians|ಕನ್ನಡಕ ಅಂಗಡಿ|కళ్లద్దాల షాపులు|चश्मे की दुकान
+    books|Books and stationery|ಪುಸ್ತಕ ಮತ್ತು ಸ್ಟೇಷನರಿ|పుస్తకాలు, స్టేషనరీ|किताबें और स्टेशनरी
+    gifts|Gifts and flowers|ಉಡುಗೊರೆ ಮತ್ತು ಹೂವು|బహుమతులు, పూలు|उपहार और फूल
+    sports|Sports|ಕ್ರೀಡೆ|క్రీడలు|खेल
+    pets|Pets|ಸಾಕುಪ್ರಾಣಿ|పెంపుడు జంతువులు|पालतू जानवर
+    photographer|Photographers|ಫೋಟೋಗ್ರಾಫರ್|ఫోటోగ్రాఫర్లు|फ़ोटोग्राफ़र
+    printing|Printing|ಮುದ್ರಣ|ప్రింటింగ్|प्रिंटिंग
+    courier|Courier and post|ಕೊರಿಯರ್ ಮತ್ತು ಅಂಚೆ|కొరియర్, పోస్ట్|कूरियर और डाक
+    finance|Finance and insurance|ಹಣಕಾಸು ಮತ್ತು ವಿಮೆ|ఫైనాన్స్, బీమా|वित्त और बीमा
+    fuel|Petrol pumps|ಪೆಟ್ರೋಲ್ ಬಂಕ್|పెట్రోల్ బంకులు|पेट्रोल पंप
+    government|Government offices|ಸರ್ಕಾರಿ ಕಚೇರಿ|ప్రభుత్వ కార్యాలయాలు|सरकारी कार्यालय
+    worship|Places of worship|ಪೂಜಾ ಸ್ಥಳ|ప్రార్థనా స్థలాలు|पूजा स्थल
     other|Other|ಇತರೆ|ఇతరాలు|अन्य`).map(c => ({ ...c, kind: 'business', sensitive: false })),
   ...rows(`festival|Festivals|ಹಬ್ಬ|పండుగలు|त्योहार
     concert|Concerts|ಸಂಗೀತ|సంగీతం|संगीत

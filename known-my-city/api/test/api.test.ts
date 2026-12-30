@@ -111,3 +111,25 @@ test('Google results: off without a key, live and unsaved with one, capped per d
   finally { globalThis.fetch = real; delete process.env.GOOGLE_PLACES_KEY; }
   assert.equal(+(await one('SELECT count(*) n FROM businesses'))!.n, n);
 });
+test('Overture import: maps types, skips repeats and other names for the same place', async () => {
+  const { fromOverture, newOnly, overtureCategory } = await import('../src/places.js'), { savePlaces, addCategories } = await import('../src/import.js'); await addCategories();
+  const r = (id: string, name: string, basic: string, score = .9, o = {}) => ({ id, name, type: '', basic, score, lat: 15.17, lng: 76.95, ...o });
+  assert.equal(overtureCategory({ type: 'electrician', basic: 'home_service' }), 'electrician'); assert.equal(overtureCategory({ type: 'x', basic: 'manufacturer' }), null);
+  const l = fromOverture([r('1', 'Ovt Cycle Mart', 'sporting_goods_store'), r('2', 'Ovt Cycle Mart', 'sporting_goods_store', .8), r('3', 'Ovt Doubtful', 'cafe', .55), r('4', 'Sirivaram', 'historic_site'), r('5', 'Ovt Mills', 'manufacturer'), r('6', 'Ovt Pump', 'gas_station', .75, { phone: '+91 98765 00001' })], 'Ballari');
+  assert.deepEqual(l.map(x => x.name), ['Ovt Cycle Mart', 'Ovt Cycle Mart', 'Ovt Pump']); assert.equal(newOnly(l, []).length, 2);
+  assert.deepEqual(await savePlaces('ballari', l, 'overture'), { added: 2, skipped: 1 }); assert.deepEqual(await savePlaces('ballari', l, 'overture'), { added: 0, skipped: 3 });
+  assert.equal(newOnly([{ ...l[2], external_id: null, name: 'Ovt Pump Station', lat: 15.1, lng: 76.9 }], [l[2]] as any).length, 0);   // same phone, much the same name, wrong pin
+  assert.ok(!(await call('GET', '/c/ballari/businesses?category=fuel')).b.length);
+});
+test('spreadsheet: reads real files, explains bad rows, waits for approval, bulk decision keeps to its city', async () => {
+  const { readSheet } = await import('../src/places.js'), cats = (await call('GET', '/categories')).b;
+  const s = readSheet('\uFEFFName,Category,Address,Phone,Lat,Lng,Opens,Closes,Closed on\r\n"Sheet ""A"" Tailors",Tailors,"1st Cross, Gandhi Nagar",08392-111111,,,9:30 AM,8:30 pm,sun\r\nSheet B,plumber,Moka Road,9.19E+11,,,,,\nSheet C,wizard,Moka Road,,,,,,\nSheet D,plumber,Moka Road,,15.1,,,,\n\nSheet E,plumber,Moka Road,,15.11,76.91,,,', cats);
+  assert.deepEqual(s.good.map(x => x.name), ['Sheet "A" Tailors', 'Sheet E']); assert.deepEqual(s.bad.map(x => x.row), [3, 4, 5]); assert.deepEqual(s.good[0].hours.mon, [['09:30', '20:30']]); assert.deepEqual(s.good[0].hours.sun, []);
+  assert.match(readSheet('shop,area\nA,B', cats).bad[0].why, /name, category, address/);
+  const up = (who: string) => call('POST', '/admin/businesses/import', { city_id: 'ballari', rows: s.good }, who); assert.equal((await up('reader')).s, 403); assert.equal((await up('editor')).s, 403);
+  assert.deepEqual((await up('biz')).b, { added: 2, skipped: 0 }); assert.deepEqual((await up('biz')).b, { added: 0, skipped: 2 });
+  assert.equal((await call('POST', '/admin/businesses/import', { city_id: 'ballari', rows: [{ ...s.good[0], name: 'X1', category: 'nope' }] }, 'biz')).s, 400);
+  const p = (await call('GET', '/admin/businesses?status=pending&category=plumber', undefined, 'biz')).b; assert.deepEqual(p.map((x: any) => x.name), ['Sheet E']); const bulk = (who: string) => call('POST', '/admin/businesses/bulk', { city_id: 'ballari', ids: [p[0].id], status: 'approved' }, who);
+  assert.equal((await bulk('mod')).s, 403); assert.equal((await bulk('hosa')).b.changed, 0); assert.equal((await bulk('biz')).b.changed, 1);
+  assert.equal((await call('GET', '/c/ballari/search?q=plumber')).b.businesses[0].name, 'Sheet E');
+});

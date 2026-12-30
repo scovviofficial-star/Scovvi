@@ -4,6 +4,7 @@ import { checkPassword, hashPassword, issue, needStaff, needUser, readUser, revo
 import { home, isKind, list, search } from './content.js';
 import { one, q, tx } from './db.js';
 import { canonicalUrl, runAll, urlHash } from './ingest.js';
+import { savePlaces } from './import.js';
 import { can, RESOURCES } from './roles.js';
 import { DIR, MAX, presign, saveLocal, TYPES, usingS3 } from './storage.js';
 
@@ -160,6 +161,7 @@ const HIDE = "- 'password_hash' - 'location' - 'centre'";
 admin.get('/:resource', H(async req => {
   const r = res(req), c = r.city ? scope(req, req.query.city as string) : null, args: any[] = [Math.min(Number(req.query.limit) || 100, 200), Number(req.query.offset) || 0], w: string[] = [];
   if (c) w.push(`t.city_id=$${args.push(c)}`); if (req.query.status) w.push(`t.status::text=$${args.push(String(req.query.status))}`);
+  if (req.query.category && r.columns.includes('category')) w.push(`t.category=$${args.push(String(req.query.category))}`);
   if (req.query.q) w.push(`(to_jsonb(t) - 'password_hash' - 'email')::text ILIKE $${args.push('%' + String(req.query.q).slice(0, 80).replace(/[\\%_]/g, '\\$&') + '%')}`);
   const geo = r.table === 'businesses' ? ",'lat',ST_Y(t.location::geometry),'lng',ST_X(t.location::geometry)" : r.table === 'cities' ? ",'lat',ST_Y(t.centre::geometry),'lng',ST_X(t.centre::geometry)" : '';
   const joins = ['shorts','comments','reviews','reports','claims'].includes(r.table) ? ",'user_name',(SELECT name FROM users WHERE id=t.user_id)" : '';
@@ -183,6 +185,13 @@ async function checkNews(row: any) {
   if (!sums.some(t => t.length >= 20)) throw new Fail(422, 'summary_required');
   if (row.source_excerpt) for (const t of sums) if ((await one('SELECT similarity($1,$2) s', [t, row.source_excerpt]))!.s > 0.7) throw new Fail(422, 'summary_copies_source');
 }
+const listings = (req: Request) => { if (!can(req.user!.role, 'businesses')) throw new Fail(403, 'not_allowed_for_role'); const c = scope(req, req.body?.city_id); if (!c) throw new Fail(400, 'city_required'); return c; };
+/** Rows from a staff spreadsheet. They always wait for approval, and places we already list are skipped. */
+const Row = z.object({ name: z.string().trim().min(2).max(100), category: z.string().regex(/^[a-z]+$/), address: z.string().trim().min(3).max(300), phone: z.string().max(20).nullish(), whatsapp: z.string().max(20).nullish(), lat: z.number().min(-90).max(90).nullable(), lng: z.number().min(-180).max(180).nullable(), description: z.record(z.string(), z.string().max(1000)).default({}), hours: z.record(z.string(), z.array(z.tuple([z.string().regex(/^\d\d:\d\d$/), z.string().regex(/^\d\d:\d\d$/)]))).default({}) });
+admin.post('/businesses/import', H(async req => { const c = listings(req), rows = z.array(Row).min(1).max(100).parse(req.body.rows), out = await savePlaces(c, rows.map(r => ({ ...r, phone: r.phone ?? null })), 'direct'); await audit(req, c, 'import', 'businesses', null, out); return out; }));
+/** One decision for many listings. Leaves out anything a person sent in themselves: those need a look, and an answer. */
+admin.post('/businesses/bulk', H(async req => { const c = listings(req), b = z.object({ ids: z.array(z.number().int()).min(1).max(200), status: z.enum(['approved', 'rejected']) }).parse(req.body);
+  const done = await q("UPDATE businesses SET status=$1 WHERE id=ANY($2) AND city_id=$3 AND status='pending' AND owner_id IS NULL RETURNING id", [b.status, b.ids, c]); await audit(req, c, b.status, 'businesses', null, { ids: done.map(x => x.id) }); return { changed: done.length }; }));
 admin.post('/:resource', H(async req => {
   const { r, out } = pick(req); if (!r.create) throw new Fail(405, 'not_allowed');
   if (r.city) { out.city_id = scope(req, req.body.city_id); if (!out.city_id) throw new Fail(400, 'city_required'); }

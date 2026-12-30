@@ -2,16 +2,20 @@
 import * as seed from '../../api/src/seed-data';
 import { openNow } from '../../api/src/hours';
 import { parseIntent, range } from '../../api/src/intent';
+import { fromOverture, newOnly, type Place, type Raw } from '../../api/src/places';
+import overture from '../../api/data/overture-ballari.json';
 import { can, RESOURCES, type Role } from '../../api/src/roles';
 type Row = Record<string, any>;
-const KEY = 'kmc-real-2', DAY = 864e5, iso = (ms: number) => new Date(ms).toISOString();
+const KEY = 'kmc-real-3', DAY = 864e5, iso = (ms: number) => new Date(ms).toISOString();
 const at = (d: number, h: number) => { const x = new Date(Date.now() + 198e5 + d * DAY); x.setUTCHours(h, 0, 0, 0); return +x - 198e5; };
 function fresh(): Record<string, Row[]> {
   const c = (r: readonly any[]) => r.map(x => { const { days, day_from, day_to, starts, ends, day, hour, hours, ...o } = x; if (days != null) o.created_at = iso(Date.now() - (days + .1) * DAY); else o.created_at = iso(Date.now());
     if (day_from != null) { o.starts_on = iso(Date.now() + day_from * DAY).slice(0, 10); o.ends_on = iso(Date.now() + day_to * DAY).slice(0, 10); } if (starts || day != null) { o.starts_at = starts ?? iso(at(day, hour)); o.ends_at = ends ?? iso(at(day, hour) + hours * 36e5); } else if (hours) o.hours = hours; return structuredClone(o); });
-  return { ...Object.fromEntries(['cities','languages','categories','news','news_sources','users','businesses','reviews','shorts','comments','events','jobs','plans','subscriptions','promotions','notifications'].map(k => [k, c((seed as any)[k])])), claims: [], reports: [], marks: [], analytics: [], me: [] };
+  const businesses = c(seed.businesses);
+  return { businesses: [...businesses, ...listing(newOnly(fromOverture(overture.places as Raw[], 'Ballari'), businesses as any), 'ballari', 'overture', businesses.length + 1)], ...Object.fromEntries(['cities','languages','categories','news','news_sources','users','reviews','shorts','comments','events','jobs','plans','subscriptions','promotions','notifications'].map(k => [k, c((seed as any)[k])])), claims: [], reports: [], marks: [], analytics: [], me: [] };
 }
-let db = fresh();
+const listing = (l: Place[], city_id: string, source: string, id: number): Row[] => [...l].reverse().map((x, i) => ({ id: id + i, city_id, source, status: 'pending', art: 'shop', description: {}, hours: {}, products: [], offers: [], photos: [], verified: false, owner_id: null, views: 0, is_demo: false, created_at: iso(Date.now()), ...x }));
+let db = fresh(); try { localStorage.removeItem('kmc-real-2'); } catch { /* storage is optional */ }
 try { const s = JSON.parse(localStorage.getItem(KEY) ?? 'null'); if (s) { db = { ...db, ...s }; db.shorts = db.shorts.filter(x => !x.video_url.startsWith('blob:')); } } catch { /* storage is optional */ }
 const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch { /* storage is optional */ } };
 export const resetDemo = () => { try { localStorage.removeItem(KEY); } catch { /* */ } db = fresh(); };
@@ -52,7 +56,9 @@ function admin(m: string, name: string, id: string | undefined, q: Row, b: Row):
     return { queue: { ...Object.fromEntries(['news','shorts','businesses','claims','events','jobs','comments','promotions'].map(t => [t, n(t)])), reports: n('reports', 'open') }, totals: Object.fromEntries(['users','news','shorts','businesses','events','jobs'].map(t => [t, db[t].filter(mine).length])), days: DAYS().map(day => ({ day, n: a.filter(x => x.at === day).length })), actions: Object.entries(g).map(([name, n]) => ({ name, n })).sort((x, y) => y.n - x.n) }; }
   if (name === 'ingest') { if (!can(session.role, 'news_sources')) throw new E(403, 'not_allowed_for_role'); return []; }
   const r = RESOURCES[name]; if (!r) throw new E(404, 'not_found'); if (!can(session.role, name)) throw new E(403, 'not_allowed_for_role');
-  if (m === 'GET') return db[name].filter(x => (!r.city || mine(x)) && (!q.status || x.status === q.status) && (!q.q || JSON.stringify(x).toLowerCase().includes(String(q.q).toLowerCase()))).map((x): Row => ({ ...x, user_name: x.user_id ? (get('users', x.user_id) ?? db.me[0])?.name : undefined, business_name: x.business_id ? get('businesses', x.business_id)?.name : undefined })).sort((a, c) => typeof a.id === 'number' ? c.id - a.id : 0);
+  if (name === 'businesses' && id === 'import') { const c = b.city_id || city || 'ballari', l = newOnly(b.rows as Place[], db.businesses.filter(x => x.city_id === c) as any); db.businesses.push(...listing(l, c, 'direct', nextId('businesses'))); return { added: l.length, skipped: b.rows.length - l.length }; }
+  if (name === 'businesses' && id === 'bulk') { let n = 0; for (const x of db.businesses) if (b.ids.includes(x.id) && mine(x) && x.status === 'pending' && !x.owner_id) { x.status = b.status; n++; } return { changed: n }; }
+  if (m === 'GET') return db[name].filter(x => (!r.city || mine(x)) && (!q.category || x.category === q.category) && (!q.status || x.status === q.status) && (!q.q || JSON.stringify(x).toLowerCase().includes(String(q.q).toLowerCase()))).map((x): Row => ({ ...x, user_name: x.user_id ? (get('users', x.user_id) ?? db.me[0])?.name : undefined, business_name: x.business_id ? get('businesses', x.business_id)?.name : undefined })).sort((a, c) => typeof a.id === 'number' ? c.id - a.id : 0).slice(+q.offset || 0, (+q.offset || 0) + (+q.limit || 100));
   const v = Object.fromEntries(Object.entries(b).filter(([k]) => r.columns.includes(k)).map(([k, x]) => [k, x === '' ? null : x]));
   if (r.locked?.some(k => k in v) && session.role !== 'super_admin') throw new E(403, 'super_admin_only');
   for (const k of ['url','apply_url','homepage','feed_url']) if (v[k] && !/^https?:\/\//.test(v[k])) throw new E(400, 'bad_link');

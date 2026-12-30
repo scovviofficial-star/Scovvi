@@ -14,7 +14,9 @@ const CATEGORY: [string, RegExp][] = [
   ['clothing', /\b(cloth(?:es|ing)|jeans|sarees?|garments)\b|ಬಟ್ಟೆ|బట్టలు|कपड़े/giu], ['salon', /\b(salons?|parlou?rs?|haircut)\b|ಸಲೂನ್|సెలూన్|सैलून/giu],
   ['gym', /\b(gyms?|fitness)\b|ಜಿಮ್|జిమ్|जिम/giu], ['college', /\bcolleges?\b|ಕಾಲೇಜು\S*|కళాశాల\S*|कॉलेज/giu], ['mechanic', /\b(mechanics?|garages?|puncture)\b|ಮೆಕ್ಯಾನಿಕ್|మెకానిక్|मैकेनिक/giu],
   ['school', /\b(schools?|coaching)\b|ಶಾಲೆ\S*|పాఠశాల\S*|स्कूल/giu], ['bank', /\b(banks?|atms?)\b|ಬ್ಯಾಂಕ್|బ్యాంక్|बैंक/giu], ['cinema', /\b(cinemas?|theatres?|movies?)\b|ಸಿನಿಮಾ|సినిమా|सिनेमा/giu], ['sights', /\b(tourist places?|places to visit|sightseeing)\b|ಪ್ರೇಕ್ಷಣೀಯ\S*/giu],
-  ['supermarket', /\b(supermarkets?|grocer(?:y|ies))\b|ಸೂಪರ್ ?ಮಾರ್ಕೆಟ್|సూపర్ ?మార్కెట్|सुपरमार्केट/giu], ['electronics', /\b(electronics|mobiles?|phones?)\b|ಮೊಬೈಲ್|మొబైల్|मोबाइल/giu],
+  ['supermarket', /\b(supermarkets?|grocer(?:y|ies))\b|ಸೂಪರ್ ?ಮಾರ್ಕೆಟ್|సూపర్ ?మార్కెట్|सुपरमार्केट/giu], ['electrician', /\b(electricians?|wiring)\b|ಎಲೆಕ್ಟ್ರಿಷಿಯನ್|ఎలక్ట్రీషియన్|इलेक्ट्रीशियन/giu], ['plumber', /\b(plumbers?|plumbing)\b|ಪ್ಲಂಬರ್|ప్లంబర్|प्लंबर/giu], ['tailor', /\b(tailors?|stitching)\b|ಟೈಲರ್|టైలర్|दर्ज़ी/giu], ['repair', /\b(repairs?|service cent(?:re|er)s?)\b|ದುರಸ್ತಿ|రిపేర్|मरम्मत/giu],
+  ['jewellery', /\b(jewell?er(?:y|s)?|gold)\b|ಆಭರಣ|నగలు|आभूषण/giu], ['bakery', /\b(baker(?:y|ies)|sweets?|cakes?)\b|ಬೇಕರಿ|బేకరీ|बेकरी/giu], ['furniture', /\bfurniture\b|ಪೀಠೋಪಕರಣ|ఫర్నిచర్|फ़र्नीचर/giu], ['fuel', /\b(petrol|diesel|fuel)( ?(?:pumps?|bunks?|stations?))?\b|ಪೆಟ್ರೋಲ್ ಬಂಕ್|పెట్రోల్ బంకు|पेट्रोल पंप/giu], ['worship', /\b(temples?|mosques?|church(?:es)?)\b|ದೇವಸ್ಥಾನ|దేవాలయం|मंदिर/giu],
+  ['electronics', /\b(electronics|mobiles?|phones?)\b|ಮೊಬೈಲ್|మొబైల్|मोबाइल/giu],
 ];
 const STOP = new Set('store stores shop shops best top good popular famous near nearby me in at the a an of for and to on this my around all any latest find show s'.split(' '));
 export function parseIntent(raw: string, cityWords: string[] = []): Intent {
