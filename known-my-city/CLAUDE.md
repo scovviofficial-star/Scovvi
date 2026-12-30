@@ -20,7 +20,7 @@ Hyperlocal city app, "Your City. Your Stories." First city: Ballari, Karnataka. 
 - OpenStreetMap data may be saved; keep the "(c) OpenStreetMap contributors" credit.
 - Sponsored items are always labelled. No buttons that do nothing.
 - Every content row has a `city_id`. A new city needs no code change.
-- Look: background #101010, orange #FF7A24, purple #8425C5, white and soft grey.
+- Look: simple, premium glass (owner's request, 30 December 2026). Background #101010 with a fixed orange and purple glow, see-through cards, real blur only on things that float (bars, sheets, photo captions). Orange #FF7A24 for the main button and active tab only; purple #8425C5 for the glow and the add button; white and soft grey for the rest. Tokens are at the top of `web/src/app.css`. Write `-webkit-backdrop-filter` before `backdrop-filter`, or the build drops the standard one.
 - Keep keys in `api/.env`. Never commit them or put them in chat.
 
 ## State on 28 December 2026

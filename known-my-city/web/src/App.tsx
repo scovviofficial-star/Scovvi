@@ -1,7 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Bell, Bookmark, Briefcase, CalendarDays, Camera, Check, Clapperboard, Compass, House, LayoutDashboard, LifeBuoy, LocateFixed, LogIn, LogOut, Menu, Newspaper, Rss, Search, Settings, ShieldCheck, Store, UserRound } from 'lucide-react';
+import { Bell, Bookmark, Briefcase, CalendarDays, Camera, Check, ChevronDown, Clapperboard, Compass, House, LayoutDashboard, LifeBuoy, LocateFixed, LogIn, LogOut, Menu, Newspaper, Rss, Search, Settings, ShieldCheck, Store, UserRound } from 'lucide-react';
 import { DEMO, logout, req, track } from './api'; import { pickText, tr, type Lang } from './i18n';
-import { App, Art, Avatar, Logo, Mark, Sheet, useApp, type Ctx } from './ui'; import * as S from './screens'; import * as A from './account'; import Shorts from './shorts';
+import { App, Art, Avatar, Mark, Sheet, useApp, type Ctx } from './ui'; import * as S from './screens'; import * as A from './account'; import Shorts from './shorts';
 const Admin = lazy(() => import('./admin'));
 const read = (k: string, d: any) => { try { return JSON.parse(localStorage.getItem('kmc-' + k) ?? 'null') ?? d; } catch { return d; } }, write = (k: string, v: any) => { try { localStorage.setItem('kmc-' + k, JSON.stringify(v)); } catch { /* */ } };
 const LANGS: [Lang, string, string][] = [['kn','ಕನ್ನಡ','Kannada'],['en','English','English'],['te','తెలుగు','Telugu'],['hi','हिन्दी','Hindi']];
@@ -43,8 +43,8 @@ export default function Root() {
   const nav: [string, any][] = [['home', House], ['news', Newspaper], ['shorts', Clapperboard], ['explore', Compass], ['events', CalendarDays]];
   return <App.Provider value={ctx}>
     {name === 'shorts' ? <Shorts first={id || undefined} key={ctx.city.id} /> : <>
-      {root && <header className="top"><div className="bar"><button className="ic" onClick={() => setDrawer(true)} aria-label="Menu"><Menu /></button><button className="plain" onClick={() => go('home')} aria-label="Known My City"><Logo size={27} /></button><span className="sp" />
-        <button className="ic" onClick={() => go('search')} aria-label={t('search', { city: ctx.tx(ctx.city.name) })}><Search /></button><button className="ic" onClick={() => go('notifications')} aria-label={t('notifications')}><Bell /></button><button className="plain" onClick={() => go(ctx.user ? 'profile' : 'signin')} aria-label={t('myProfile')}>{ctx.user ? <Avatar name={ctx.user.name} size={36} /> : <span className="avatar off"><UserRound size={19} /></span>}</button></div></header>}
+      {root && <header className="top"><div className="bar"><button className="city" onClick={() => setCityPick(true)} aria-label={`${ctx.tx(ctx.city.name)}. ${t('pickCity')}`}><Mark size={26} /><span>{ctx.tx(ctx.city.name)}</span><ChevronDown size={19} /></button><span className="sp" />
+        <button className="ic" onClick={() => go('search')} aria-label={t('search', { city: ctx.tx(ctx.city.name) })}><Search size={21} /></button><button className="ic" onClick={() => setDrawer(true)} aria-label="Menu">{ctx.user ? <Avatar name={ctx.user.name} size={34} /> : <Menu size={21} />}</button></div></header>}
       <main className={root ? '' : 'inner'}>{explore ? <S.Explore category={explore[1]} key={explore[1]} /> : (screens[name] ?? screens.home)()}</main></>}
     {(root || name === 'shorts') && <nav className="tabs">{nav.map(([k, I]) => <button key={k} aria-current={tab === k ? 'page' : undefined} onClick={() => tab !== k || !root ? go(k) : scrollTo({ top: 0, behavior: 'smooth' })}><I size={22} /><span>{t(k)}</span></button>)}</nav>}
     {drawer && <Drawer close={() => setDrawer(false)} />}{cityPick && <Sheet title={t('pickCity')} onClose={() => setCityPick(false)}><Cities pick={c => { ctx.set({ city: c }); setCityPick(false); }} /></Sheet>}
@@ -67,9 +67,8 @@ function Picker({ value, options, onPick }: { value: string; options: [string, s
 function Onboarding({ done }: { done: () => void }) {
   const c = useApp(), [n, setN] = useState(0), { t, city, lang } = c;
   const next = <button className="btn main" onClick={() => setN(n + 1)}>{t('next')}</button>;
-  return <div className={'onb s' + n}>{n > 0 && <div className="steps" aria-label={`Step ${n} of 3`}>{[1, 2, 3].map(i => <i key={i} className={i <= n ? 'on' : ''} />)}</div>}
-    {n === 0 && <><Art kind="city" className="hero" /><div className="intro"><Mark size={58} /><h1>Known<br />My City</h1><p>{t('tagline')}</p><button className="btn main" onClick={() => setN(1)}>{t('start')}</button><div className="mini">{LANGS.map(([k, a]) => <button key={k} aria-pressed={lang === k} onClick={() => c.set({ lang: k })}>{a}</button>)}</div></div></>}
+  return <div className={'onb s' + n}>{n > 0 && <div className="steps" aria-label={`Step ${n} of 2`}>{[1, 2].map(i => <i key={i} className={i <= n ? 'on' : ''} />)}</div>}
+    {n === 0 && <><Art kind="city" className="hero" /><div className="intro"><Mark size={46} /><h1>Known My City</h1><p>{t('tagline')}</p><button className="btn main" onClick={() => setN(1)}>{t('start')}</button><div className="mini">{LANGS.map(([k, a]) => <button key={k} aria-pressed={lang === k} onClick={() => c.set({ lang: k })}>{a}</button>)}</div></div></>}
     {n === 1 && <section><h1>{t('pickCity')}</h1><p>{t('pickCityBody')}</p><Picker value={city.id} onPick={v => c.set({ city: v })} options={c.cities.map(x => [x.id, c.tx(x.name), t(x.live ? 'live' : 'soon')])} />{next}</section>}
-    {n === 2 && <section><h1>{t('pickLang')}</h1><Picker value={lang} onPick={v => c.set({ lang: v })} options={LANGS} />{next}</section>}
-    {n === 3 && <section className="loc"><span className="pulse"><LocateFixed size={44} /></span><h1>{t('locTitle')}</h1><p>{t('locBody')}</p><button className="btn main" onClick={async () => { if (!await c.locate()) c.toast(t('locFail')); done(); }}>{t('locOn')}</button><button className="btn" onClick={done}>{t('locOff')}</button></section>}</div>;
+    {n === 2 && <section className="loc"><span className="pulse"><LocateFixed size={44} /></span><h1>{t('locTitle')}</h1><p>{t('locBody')}</p><button className="btn main" onClick={async () => { if (!await c.locate()) c.toast(t('locFail')); done(); }}>{t('locOn')}</button><button className="btn" onClick={done}>{t('locOff')}</button></section>}</div>;
 }
