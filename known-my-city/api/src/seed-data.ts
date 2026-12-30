@@ -234,10 +234,22 @@ export const businesses = [
 export const reviews: any[] = [], comments: any[] = [], promotions: any[] = [], subscriptions: any[] = [];
 
 // Photo films made from openly licensed pictures of Ballari Fort. Real footage comes from your creators.
-export const shorts = [
+export const shorts: any[] = [
   { title: 'Ballari at golden hour, from the fort', description: 'The whole city from the ramparts, as the light turns.', art: 'city' },
   { title: 'Along the walls of Ballari Fort', description: 'The rampart path on the granite hill.', art: 'fort' },
 ].map((s, i) => ({ id: i + 1, city_id: 'ballari', user_id: 1, business_id: 1, place: 'Ballari Fort', lang: 'en', topic: 'explore', official_news: false, views: 0, is_demo: false, ...s, video_url: `clips/${s.art}.mp4`, status: 'approved', days: i }));
+// Other people's videos, played in YouTube's own player with their credit. Titles and channels as YouTube gave them on 30 December 2026. The wide ones wait for the owner's decision.
+const Y = (youtube_id: string, channel: string, at: string, title: string, topic: string, place = '', wide = false) => ({ youtube_id, channel, channel_url: 'https://www.youtube.com/@' + at, title, topic, place, wide });
+shorts.push(...[
+  Y('S_dHoZdn7nM', 'Shudh Desi Foodies', 'ShudhDesiFoodies', 'Best breakfast in Bellary | Reddy Hotel Ballari #shorts', 'food', 'Reddy Hotel'),
+  Y('FvXAmIf-Bqk', 'STM Anantapur', 'STManantapur', 'Bellary Durgamma || Ballari Durgamma Temple #bellary #ballari #viral #shorts #durgammatemple', 'explore'),
+  Y('g4mPjmNJA_M', 'TheFoodQuest India', 'TheFoodQuestIndia', 'Ballari’s famous Mandakki Oggarane-40 year old eatery #bellaryfood #ballari #mandakki #bellarystreet', 'food'),
+  Y('VPPw5HwWK_w', 'Shudh Desi Foodies', 'ShudhDesiFoodies', 'Best evening snacks in Bellary | Pampa Idli Bandi Ballari', 'food', 'Pampa Idli Bandi'),
+  Y('x8gsGG97VVM', 'Thippesh vlogs', 'Thippeshvlogs', 'Bellary Durga temple puja #bellarydurgamma #kanakadurga #dharmasthala #travel #nature #hindutemple', 'explore'),
+  Y('uzBPThTIuBM', 'Avinash Ballari Rider', 'AvinashBallariRider', 'View of The BELLARY FORT. Avinash Ballari Rider.', 'explore', 'Ballari Fort', true),
+  Y('iuxsYhgNG84', 'Avinash Ballari Rider', 'AvinashBallariRider', 'S.N Pet Bridge Night View. Daily Observation Bellary.', 'explore', '', true),
+  Y('ysAESCmqWrM', 'TheFoodQuest India', 'TheFoodQuestIndia', 'Making of Ballari Special Cycle Khova - a famous sweet started in 1942 #cyclekhova #ballari', 'food', '', true),
+].map((v, i) => ({ id: i + 3, city_id: 'ballari', user_id: null, business_id: null, description: '', lang: 'en', official_news: false, views: 0, is_demo: false, art: 'city', ...v, video_url: 'https://www.youtube.com/shorts/' + v.youtube_id, thumb_url: `https://i.ytimg.com/vi/${v.youtube_id}/${v.wide ? 'hqdefault' : 'hq2'}.jpg`, status: v.wide ? 'pending' : 'approved', days: 1 + i / 100 })));
 export const events = [
   { id: 1, city_id: 'ballari', category: 'college', title: L('South Zone inter-university sports event|ದಕ್ಷಿಣ ವಲಯ ಅಂತರ ವಿಶ್ವವಿದ್ಯಾಲಯ ಕ್ರೀಡಾಕೂಟ'), description: L('Listed for VSK University, Ballari in the Association of Indian Universities calendar. Check the calendar for the sport and daily schedule.'), venue: 'Vijayanagara Sri Krishnadevaraya University', starts: '2027-01-06T03:30:00Z', ends: '2027-01-10T12:30:00Z', price: '', url: 'https://aiu.ac.in/wp-content/uploads/docs/2026/12/Updated-AIU-Sports-Cal-2026-27-24.12.2026.pdf', art: 'stadium', status: 'approved', is_demo: false },
 ];

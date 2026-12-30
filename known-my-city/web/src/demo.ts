@@ -6,7 +6,7 @@ import { fromOverture, newOnly, type Place, type Raw } from '../../api/src/place
 import overture from '../../api/data/overture-ballari.json';
 import { can, RESOURCES, type Role } from '../../api/src/roles';
 type Row = Record<string, any>;
-const KEY = 'kmc-real-3', DAY = 864e5, iso = (ms: number) => new Date(ms).toISOString();
+const KEY = 'kmc-real-4', DAY = 864e5, iso = (ms: number) => new Date(ms).toISOString();
 const at = (d: number, h: number) => { const x = new Date(Date.now() + 198e5 + d * DAY); x.setUTCHours(h, 0, 0, 0); return +x - 198e5; };
 function fresh(): Record<string, Row[]> {
   const c = (r: readonly any[]) => r.map(x => { const { days, day_from, day_to, starts, ends, day, hour, hours, ...o } = x; if (days != null) o.created_at = iso(Date.now() - (days + .1) * DAY); else o.created_at = iso(Date.now());
@@ -15,7 +15,7 @@ function fresh(): Record<string, Row[]> {
   return { businesses: [...businesses, ...listing(newOnly(fromOverture(overture.places as Raw[], 'Ballari'), businesses as any), 'ballari', 'overture', businesses.length + 1)], ...Object.fromEntries(['cities','languages','categories','news','news_sources','users','reviews','shorts','comments','events','jobs','plans','subscriptions','promotions','notifications'].map(k => [k, c((seed as any)[k])])), claims: [], reports: [], marks: [], analytics: [], me: [] };
 }
 const listing = (l: Place[], city_id: string, source: string, id: number): Row[] => [...l].reverse().map((x, i) => ({ id: id + i, city_id, source, status: 'pending', art: 'shop', description: {}, hours: {}, products: [], offers: [], photos: [], verified: false, owner_id: null, views: 0, is_demo: false, created_at: iso(Date.now()), ...x }));
-let db = fresh(); try { localStorage.removeItem('kmc-real-2'); } catch { /* storage is optional */ }
+let db = fresh(); try { localStorage.removeItem('kmc-real-3'); } catch { /* storage is optional */ }
 try { const s = JSON.parse(localStorage.getItem(KEY) ?? 'null'); if (s) { db = { ...db, ...s }; db.shorts = db.shorts.filter(x => !x.video_url.startsWith('blob:')); } } catch { /* storage is optional */ }
 const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch { /* storage is optional */ } };
 export const resetDemo = () => { try { localStorage.removeItem(KEY); } catch { /* */ } db = fresh(); };
@@ -31,7 +31,7 @@ const user = () => db.me[0] ?? (() => { throw new E(401, 'sign_in_required'); })
 function list(kind: string, city: string, o: Row = {}): Row[] {
   let r = db[kind].filter(x => x.city_id === city && x.status === 'approved').map(({ source_excerpt, submitted_by, ...x }): Row => {
     if (kind === 'businesses') { const v = db.reviews.filter(y => y.business_id === x.id && y.status === 'approved'); return { ...x, claimed: !!x.owner_id, rating: v.length ? Math.round(v.reduce((n, y) => n + y.rating, 0) / v.length * 10) / 10 : 0, reviews: v.length, open: Object.keys(x.hours ?? {}).length ? openNow(x.hours) : null, sponsored: sponsored(kind, x.id), ...(o.lat != null && x.lat != null && { metres: metres(x, +o.lat, +o.lng) }) }; }
-    if (kind === 'shorts') { const u = get('users', x.user_id) ?? db.me[0] ?? {}; return { ...x, creator: u.name, handle: u.handle, verified_creator: !!u.verified_creator, likes: count('like', kind, x.id), comments: db.comments.filter(c => c.short_id === x.id && c.status === 'approved').length, sponsored: sponsored(kind, x.id) }; }
+    if (kind === 'shorts') { const u = get('users', x.user_id) ?? db.me[0] ?? {}; return { ...x, creator: x.channel ?? u.name, handle: u.handle, verified_creator: !x.channel && !!u.verified_creator, likes: count('like', kind, x.id), comments: db.comments.filter(c => c.short_id === x.id && c.status === 'approved').length, sponsored: sponsored(kind, x.id) }; }
     return { ...x, sponsored: sponsored(kind, x.id) }; });
   if (kind === 'events' && !o.ids) r = r.filter(x => +new Date(x.ends_at ?? x.starts_at) > Date.now());
   if (kind === 'jobs' && !o.ids) r = r.filter(x => !x.closes_at || x.closes_at >= new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10));   // closing dates are Indian dates
@@ -56,6 +56,7 @@ function admin(m: string, name: string, id: string | undefined, q: Row, b: Row):
     return { queue: { ...Object.fromEntries(['news','shorts','businesses','claims','events','jobs','comments','promotions'].map(t => [t, n(t)])), reports: n('reports', 'open') }, totals: Object.fromEntries(['users','news','shorts','businesses','events','jobs'].map(t => [t, db[t].filter(mine).length])), days: DAYS().map(day => ({ day, n: a.filter(x => x.at === day).length })), actions: Object.entries(g).map(([name, n]) => ({ name, n })).sort((x, y) => y.n - x.n) }; }
   if (name === 'ingest') { if (!can(session.role, 'news_sources')) throw new E(403, 'not_allowed_for_role'); return []; }
   const r = RESOURCES[name]; if (!r) throw new E(404, 'not_found'); if (!can(session.role, name)) throw new E(403, 'not_allowed_for_role');
+  if (name === 'shorts' && id === 'youtube') throw new E(501, 'youtube_unavailable');
   if (name === 'businesses' && id === 'import') { const c = b.city_id || city || 'ballari', l = newOnly(b.rows as Place[], db.businesses.filter(x => x.city_id === c) as any); db.businesses.push(...listing(l, c, 'direct', nextId('businesses'))); return { added: l.length, skipped: b.rows.length - l.length }; }
   if (name === 'businesses' && id === 'bulk') { let n = 0; for (const x of db.businesses) if (b.ids.includes(x.id) && mine(x) && x.status === 'pending' && !x.owner_id) { x.status = b.status; n++; } return { changed: n }; }
   if (m === 'GET') return db[name].filter(x => (!r.city || mine(x)) && (!q.category || x.category === q.category) && (!q.status || x.status === q.status) && (!q.q || JSON.stringify(x).toLowerCase().includes(String(q.q).toLowerCase()))).map((x): Row => ({ ...x, user_name: x.user_id ? (get('users', x.user_id) ?? db.me[0])?.name : undefined, business_name: x.business_id ? get('businesses', x.business_id)?.name : undefined })).sort((a, c) => typeof a.id === 'number' ? c.id - a.id : 0).slice(+q.offset || 0, (+q.offset || 0) + (+q.limit || 100));

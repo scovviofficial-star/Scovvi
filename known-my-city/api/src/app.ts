@@ -5,7 +5,7 @@ import { home, isKind, list, search } from './content.js';
 import { one, q, tx } from './db.js';
 import { canonicalUrl, runAll, urlHash } from './ingest.js';
 import { savePlaces } from './import.js';
-import { can, RESOURCES } from './roles.js';
+import { can, RESOURCES } from './roles.js'; import { addVideos, find, readLinks } from './youtube.js';
 import { DIR, MAX, presign, saveLocal, TYPES, usingS3 } from './storage.js';
 
 export const app = express();
@@ -70,7 +70,7 @@ v1.post('/track', limit(600), H(async req => {
 }));
 // Live Google results. Google's terms: show them with "Google Maps" credit, never save them, never draw them on another map.
 let googleDay = '', googleUsed = 0;
-v1.get('/config', H(async () => ({ google: !!process.env.GOOGLE_PLACES_KEY })));
+v1.get('/config', H(async () => ({ google: !!process.env.GOOGLE_PLACES_KEY, youtube: !!process.env.YOUTUBE_KEY })));
 v1.get('/places/search', limit(40), H(async req => {
   if (!process.env.GOOGLE_PLACES_KEY) throw new Fail(501, 'places_not_configured');
   const text = z.string().trim().min(2).max(100).parse(req.query.q), day = new Date().toISOString().slice(0, 10);
@@ -192,6 +192,13 @@ admin.post('/businesses/import', H(async req => { const c = listings(req), rows 
 /** One decision for many listings. Leaves out anything a person sent in themselves: those need a look, and an answer. */
 admin.post('/businesses/bulk', H(async req => { const c = listings(req), b = z.object({ ids: z.array(z.number().int()).min(1).max(200), status: z.enum(['approved', 'rejected']) }).parse(req.body);
   const done = await q("UPDATE businesses SET status=$1 WHERE id=ANY($2) AND city_id=$3 AND status='pending' AND owner_id IS NULL RETURNING id", [b.status, b.ids, c]); await audit(req, c, b.status, 'businesses', null, { ids: done.map(x => x.id) }); return { changed: done.length }; }));
+/** YouTube videos, from pasted links or a search. They wait for approval like any other Short. */
+admin.post('/shorts/youtube', H(async req => {
+  if (!can(req.user!.role, 'shorts')) throw new Fail(403, 'not_allowed_for_role'); const c = scope(req, req.body?.city_id); if (!c) throw new Fail(400, 'city_required');
+  const b = z.object({ links: z.string().max(10000).optional(), search: z.string().trim().min(3).max(80).optional() }).parse(req.body); if (b.search && !process.env.YOUTUBE_KEY) throw new Fail(501, 'youtube_not_configured');
+  try { const ids = b.search ? await find(b.search) : readLinks(b.links ?? '').slice(0, 50); if (!ids.length && !b.search) throw new Fail(400, 'no_youtube_links'); const out = await addVideos(c, ids, !!b.search); await audit(req, c, 'add_youtube', 'shorts', null, { search: b.search, ...out }); return out; }
+  catch (e: any) { if (e instanceof Fail || e.code) throw e; throw new Fail(e.message === 'youtube_limit' ? 429 : 502, e.message === 'youtube_limit' ? 'youtube_limit' : 'youtube_unavailable'); }
+}));
 admin.post('/:resource', H(async req => {
   const { r, out } = pick(req); if (!r.create) throw new Fail(405, 'not_allowed');
   if (r.city) { out.city_id = scope(req, req.body.city_id); if (!out.city_id) throw new Fail(400, 'city_required'); }

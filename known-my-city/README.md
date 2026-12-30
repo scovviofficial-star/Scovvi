@@ -73,3 +73,6 @@ Written but not tried against the live service: Cloudflare R2 or S3 uploads, Goo
 - A lawyer reviews the draft privacy policy, and your duties as a news aggregator and video host under the IT Rules.
 - Confirm each starter listing with its owner, and check that Naukri and the listing sites are happy to be linked.
 - Social links: fill in `SOCIAL` in `web/src/account.tsx`.
+
+## Add YouTube Shorts
+Dashboard, Shorts, Add from YouTube. Paste one or more links; the title and creator are filled in and the videos wait for approval. To search YouTube from the same place, create a YouTube Data API v3 key in Google Cloud and put it in `api/.env` as `YOUTUBE_KEY`. Videos always play in YouTube's own player.

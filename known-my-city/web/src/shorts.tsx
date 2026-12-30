@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, Bookmark, Flag, Heart, MapPin, MessageCircle, Play, Plus, Send, Share2, Store, Volume2, VolumeX } from 'lucide-react';
+import { ArrowLeft, Bookmark, ChevronDown, Flag, Heart, MapPin, MessageCircle, Play, Plus, Send, Share2, Store, Volume2, VolumeX } from 'lucide-react';
 import { media, req, track } from './api'; import { page, photo, PHOTOS } from './photos'; import { ago } from './i18n'; import { Art, Avatar, Demo, Empty, Load, Ok, Sheet, Spon, explain, useApp, useLoad } from './ui';
 const LN: Record<string, string> = { kn: 'ಕನ್ನಡ', en: 'English', te: 'తెలుగు', hi: 'हिन्दी' };
 export default function Shorts({ first }: { first?: number }) {
   const { city, t, go, back, need } = useApp(), s = useLoad(() => req('GET', `/c/${city.id}/shorts`), [city.id]), [now, setNow] = useState(0), [muted, setMuted] = useState(true), box = useRef<HTMLDivElement>(null), begin = useRef(first);
   const items: any[] = s.data ? (begin.current ? [...s.data].sort((a, b) => +(b.id === begin.current) - +(a.id === begin.current)) : s.data) : [];
   useEffect(() => { const k = (e: KeyboardEvent) => { if ((e.target as HTMLElement).closest?.('input,textarea,[role=dialog]')) return; const d = e.key === 'ArrowDown' ? 1 : e.key === 'ArrowUp' ? -1 : 0; if (d) { e.preventDefault(); box.current?.children[now + d]?.scrollIntoView({ behavior: 'smooth' }); } }; addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, [now]);
-  return <div className="shorts"><div className="shead">{first ? <button className="ic" onClick={back} aria-label="Back"><ArrowLeft /></button> : null}<h1>{t('shorts')}</h1><span className="sp" /><button className="ic" onClick={() => setMuted(!muted)} aria-label={muted ? 'Turn sound on' : 'Turn sound off'}>{muted ? <VolumeX /> : <Volume2 />}</button><button className="ic" onClick={() => need() && go('upload')} aria-label={t('upload')}><Plus /></button></div>
+  return <div className={'shorts' + (items[now]?.youtube_id ? ' on-yt' : '')}><div className="shead">{first ? <button className="ic" onClick={back} aria-label="Back"><ArrowLeft /></button> : null}<h1>{t('shorts')}</h1><span className="sp" /><button className="ic" onClick={() => setMuted(!muted)} aria-label={muted ? 'Turn sound on' : 'Turn sound off'}>{muted ? <VolumeX /> : <Volume2 />}</button><button className="ic" onClick={() => need() && go('upload')} aria-label={t('upload')}><Plus /></button></div>
     <Load s={s} skeleton={<div className="reel wait" />}>{() => items.length ? <div className="reels" ref={box}>{items.map((x, i) => <Reel key={x.id} x={x} active={i === now} near={Math.abs(i - now) < 2} muted={muted} onSeen={() => setNow(i)} />)}</div> : <div className="reel"><Empty title={t('empty')}><button className="btn main" onClick={() => need() && go('upload')}>{t('upload')}</button></Empty></div>}</Load></div>;
 }
 function Reel({ x, active, near, muted, onSeen }: { x: any; active: boolean; near: boolean; muted: boolean; onSeen: () => void }) {
@@ -16,19 +16,34 @@ function Reel({ x, active, near, muted, onSeen }: { x: any; active: boolean; nea
   useEffect(() => { const e = v.current; if (!e) return; if (active) { setPaused(false); e.currentTime = 0; e.play().catch(() => setPaused(true)); track(city.id, 'play', 'shorts', x.id); } else e.pause(); }, [active, near]);
   const toggle = () => { const e = v.current; if (!e) return; if (e.paused) { e.play().catch(() => {}); setPaused(false); } else { e.pause(); setPaused(true); } };
   const press = () => { if (tap.current) { clearTimeout(tap.current); tap.current = 0; if (!liked) like(); setPop(n => n + 1); } else tap.current = setTimeout(() => { tap.current = 0; toggle(); }, 230); };
-  return <section className="reel" ref={el} aria-label={x.title}>
-    <div className="stage"><Art kind={x.art} />{near && <video ref={v} src={media(x.video_url)} loop playsInline muted={muted} preload={active ? 'auto' : 'metadata'} onTimeUpdate={e => setP(e.currentTarget.currentTime / (e.currentTarget.duration || 1))} />}
-      <button className="tapper" onClick={press} aria-label={paused ? 'Play' : 'Pause'}>{paused && <Play size={64} fill="currentColor" />}{pop > 0 && <Heart key={pop} className="pop" size={110} fill="currentColor" />}</button>
-      <div className="rail">
+  const next = () => el.current?.nextElementSibling?.scrollIntoView({ behavior: 'smooth' });
+  const rail = () => <div className={'rail' + (x.youtube_id ? ' flat' : '')}>
         <button aria-pressed={liked} onClick={like} aria-label={t('like')}><Heart fill={liked ? 'currentColor' : 'none'} /><span>{likes}</span></button>
         <button onClick={() => setTalk(true)} aria-label={t('comments')}><MessageCircle /><span>{x.comments + extra}</span></button>
         <button aria-pressed={has('save', 'shorts', x.id)} aria-label={t('save')} onClick={() => mark('save', 'shorts', x.id)}><Bookmark fill={has('save', 'shorts', x.id) ? 'currentColor' : 'none'} /></button>
-        <button aria-label={t('share')} onClick={() => share('shorts-' + x.id, x.title)}><Share2 /></button><button aria-label={t('report')} onClick={() => report('shorts', x.id)}><Flag /></button></div>
+        <button aria-label={t('share')} onClick={() => share('shorts-' + x.id, x.title)}><Share2 /></button><button aria-label={t('report')} onClick={() => report('shorts', x.id)}><Flag /></button>{x.youtube_id && <button onClick={next} aria-label={t('nextVid')}><ChevronDown /></button>}</div>;
+  if (x.youtube_id) return <section className="reel yt" ref={el} aria-label={x.title}><div className="stage"><YouTube x={x} active={active} muted={muted} />
+    <div className="ytinfo"><h2>{x.title}</h2><div className="by"><a href={x.channel_url} target="_blank" rel="noopener"><Avatar name={x.creator} size={30} /><b>{x.creator}</b></a><a className="chip" href={x.video_url} target="_blank" rel="noopener">{t('watchYt')}</a></div>{rail()}</div></div>
+    {talk && <Comments x={x} close={() => setTalk(false)} added={() => setExtra(n => n + 1)} need={need} />}</section>;
+  return <section className="reel" ref={el} aria-label={x.title}>
+    <div className="stage"><Art kind={x.art} />{near && <video ref={v} src={media(x.video_url)} loop playsInline muted={muted} preload={active ? 'auto' : 'metadata'} onTimeUpdate={e => setP(e.currentTarget.currentTime / (e.currentTarget.duration || 1))} />}
+      <button className="tapper" onClick={press} aria-label={paused ? 'Play' : 'Pause'}>{paused && <Play size={64} fill="currentColor" />}{pop > 0 && <Heart key={pop} className="pop" size={110} fill="currentColor" />}</button>
+      {rail()}
       <div className="cap"><div className="tags">{x.sponsored && <Spon />}{x.is_demo && <Demo />}{x.official_news && <span className="tag news">{t('news')}</span>}<span className="tag">{LN[x.lang]}</span></div>
         <div className="by"><button className="plain" onClick={() => go('creator-' + x.user_id)}><Avatar name={x.creator} size={36} /><b>{x.creator}</b>{x.verified_creator && <Ok />}</button><button className="chip" aria-pressed={follows} onClick={() => mark('follow', 'users', x.user_id)}>{t(follows ? 'following' : 'follow')}</button></div>
         <h2>{x.title}</h2><p>{x.description}</p>{x.place && <span className="place"><MapPin size={15} />{x.place}</span>}{x.video_url.startsWith('clips/') && <a className="cc" href={page(x.art)} target="_blank" rel="noopener">{t('illustration')}: {PHOTOS[photo(x.art)].by}, {PHOTOS[photo(x.art)].lic}</a>}{x.business_id && <button className="chip" onClick={() => go('businesses-' + x.business_id)}><Store size={17} />{t('visit')}</button>}</div>
       <i className="prog" style={{ transform: `scaleX(${p})` }} /></div>
     {talk && <Comments x={x} close={() => setTalk(false)} added={() => setExtra(n => n + 1)} need={need} />}</section>;
+}
+/** YouTube's own player, with nothing drawn over it. Only the video on screen is loaded. If the player cannot open, the person gets a link instead. */
+function YouTube({ x, active, muted }: { x: any; active: boolean; muted: boolean }) {
+  const { t } = useApp(), f = useRef<HTMLIFrameElement>(null), [bad, setBad] = useState(false), [src, setSrc] = useState(''), quiet = useRef(muted); quiet.current = muted;
+  const tell = (m: any) => f.current?.contentWindow?.postMessage(JSON.stringify(m), 'https://www.youtube-nocookie.com');
+  useEffect(() => { if (!active) return setSrc(''); setBad(false); setSrc(`https://www.youtube-nocookie.com/embed/${x.youtube_id}?${new URLSearchParams({ autoplay: '1', mute: quiet.current ? '1' : '0', playsinline: '1', rel: '0', loop: '1', playlist: x.youtube_id, enablejsapi: '1', origin: location.origin })}`);
+    const wait = setTimeout(() => setBad(true), 9000), hear = (e: MessageEvent) => { if (e.source !== f.current?.contentWindow || !/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin)) return; clearTimeout(wait); try { if (JSON.parse(e.data).event === 'onError') setBad(true); } catch { /* not for us */ } }, stop = (e: SecurityPolicyViolationEvent) => { if (/youtube/.test(e.blockedURI)) setBad(true); };
+    addEventListener('message', hear); document.addEventListener('securitypolicyviolation', stop); return () => { clearTimeout(wait); removeEventListener('message', hear); document.removeEventListener('securitypolicyviolation', stop); }; }, [active, x.youtube_id]);
+  useEffect(() => { if (src) tell({ event: 'command', func: muted ? 'mute' : 'unMute', args: [] }); }, [muted]);
+  return <div className="ytbox"><div className={'ytp' + (x.wide ? ' wide' : '')}>{src && !bad ? <iframe ref={f} src={src} title={x.title} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" onLoad={() => { tell({ event: 'listening', id: 1 }); tell({ event: 'command', func: 'addEventListener', args: ['onError'] }); }} /> : <><img src={x.thumb_url} alt="" loading="lazy" onError={e => { e.currentTarget.style.display = 'none'; }} />{bad && <a className="btn main" href={x.video_url} target="_blank" rel="noopener"><Play size={18} fill="currentColor" />{t('watchYt')}</a>}</>}</div></div>;
 }
 function Comments({ x, close, added, need }: any) {
   const { t, lang, toast, report } = useApp(), s = useLoad(() => req('GET', `/shorts/${x.id}/comments`), [x.id]), [b, setB] = useState('');

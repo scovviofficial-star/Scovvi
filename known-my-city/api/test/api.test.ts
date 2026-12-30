@@ -133,3 +133,17 @@ test('spreadsheet: reads real files, explains bad rows, waits for approval, bulk
   assert.equal((await bulk('mod')).s, 403); assert.equal((await bulk('hosa')).b.changed, 0); assert.equal((await bulk('biz')).b.changed, 1);
   assert.equal((await call('GET', '/c/ballari/search?q=plumber')).b.businesses[0].name, 'Sheet E');
 });
+test('YouTube: reads links, credits the creator, waits for approval, takes down removed videos', async () => {
+  const { readLinks, recheck } = await import('../src/youtube.js'), { q } = await import('../src/db.js'), real = globalThis.fetch; let gone = false;
+  assert.deepEqual(readLinks('https://youtube.com/shorts/AAAAAAAAAA1?si=x\nhttps://youtu.be/AAAAAAAAAA2 https://m.youtube.com/watch?app=m&v=AAAAAAAAAA3 https://youtu.be/AAAAAAAAAA2 https://evil.example/AAAAAAAAAA4'), ['AAAAAAAAAA1', 'AAAAAAAAAA2', 'AAAAAAAAAA3']);
+  globalThis.fetch = (async (u: any, o: any) => { const s = String(u); if (!s.startsWith('https://www.youtube.com/oembed')) return real(u, o); if (gone || s.includes('AAAAAAAAAA2')) return new Response('', { status: 401 });
+    return Response.json({ title: 'Test clip', author_name: 'Test Channel', author_url: s.includes('AAAAAAAAAA3') ? 'javascript:alert(1)' : 'https://www.youtube.com/@test', thumbnail_url: 'https://i.ytimg.com/vi/x/hq2.jpg', width: 113, height: 200 }); }) as any;
+  try {
+    const add = (who: string, links = 'https://youtu.be/AAAAAAAAAA1 https://youtu.be/AAAAAAAAAA2 https://youtu.be/AAAAAAAAAA3') => call('POST', '/admin/shorts/youtube', { city_id: 'ballari', links }, who), live = async () => (await call('GET', '/c/ballari/shorts')).b.filter((x: any) => x.youtube_id);
+    assert.equal((await add('biz')).s, 403); assert.equal((await add('mod', 'hello')).s, 400); assert.equal((await call('POST', '/admin/shorts/youtube', { city_id: 'ballari', search: 'Ballari food' }, 'mod')).s, 501);
+    assert.deepEqual((await add('mod')).b, { added: 2, already: 0, unusable: 1 }); assert.equal((await add('mod')).b.already, 2); assert.equal((await live()).length, 0);
+    const p = (await call('GET', '/admin/shorts?status=pending', undefined, 'mod')).b.filter((x: any) => x.youtube_id); assert.equal(p.find((x: any) => x.youtube_id.endsWith('3')).channel_url, '');
+    assert.equal((await call('PATCH', '/admin/shorts/' + p[0].id, { status: 'approved' }, 'mod')).s, 200); assert.equal((await live())[0].creator, 'Test Channel');
+    await recheck(); assert.equal((await live()).length, 1); gone = true; await q("UPDATE shorts SET checked_at=now()-interval '8 days' WHERE youtube_id IS NOT NULL"); await recheck(); assert.equal((await live()).length, 0);
+  } finally { globalThis.fetch = real; }
+});

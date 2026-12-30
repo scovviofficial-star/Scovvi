@@ -50,6 +50,8 @@ addComment|Add a comment|ಕಾಮೆಂಟ್ ಬರೆಯಿರಿ|కామ�
 noComments|No comments yet. Start the conversation.|ಇನ್ನೂ ಕಾಮೆಂಟ್ ಇಲ್ಲ. ನೀವೇ ಪ್ರಾರಂಭಿಸಿ.|ఇంకా కామెంట్లు లేవు. మీరే మొదలుపెట్టండి.|अभी कोई टिप्पणी नहीं। आप शुरू करें।
 held|Your comment will appear after a check.|ಪರಿಶೀಲನೆಯ ನಂತರ ಕಾಮೆಂಟ್ ಕಾಣಿಸುತ್ತದೆ.|పరిశీలన తర్వాత కామెంట్ కనిపిస్తుంది.|जाँच के बाद टिप्पणी दिखेगी।
 post|Post|ಪೋಸ್ಟ್|పోస్ట్|पोस्ट
+watchYt|Watch on YouTube|YouTube ನಲ್ಲಿ ನೋಡಿ|YouTubeలో చూడండి|YouTube पर देखें
+nextVid|Next video|ಮುಂದಿನ ವಿಡಿಯೋ|తర్వాతి వీడియో|अगला वीडियो
 visit|See the business|ವ್ಯಾಪಾರ ನೋಡಿ|వ్యాపారం చూడండి|कारोबार देखें
 follow|Follow|ಫಾಲೋ|ఫాలో|फ़ॉलो
 following|Following|ಫಾಲೋ ಮಾಡುತ್ತಿದ್ದೀರಿ|ఫాలో అవుతున్నారు|फ़ॉलो कर रहे हैं

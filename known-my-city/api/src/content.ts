@@ -10,15 +10,15 @@ const SELECT: Record<Kind, string> = {
     coalesce(r.rating,0)::float rating, coalesce(r.reviews,0)::int reviews, ${SPONSORED('businesses','n.id')} sponsored
     FROM businesses n LEFT JOIN LATERAL (SELECT round(avg(rating),1) rating, count(*) reviews FROM reviews WHERE business_id=n.id AND status='approved') r ON true`,
   shorts: `n.id,n.city_id,n.title,n.description,n.video_url,n.art,n.place,n.lang,n.topic,n.official_news,n.business_id,n.views,n.is_demo,n.created_at,n.user_id,
-    u.name creator,u.handle,u.verified_creator,(SELECT count(*)::int FROM marks WHERE action='like' AND target_type='shorts' AND target_id=n.id) likes,
-    (SELECT count(*)::int FROM comments WHERE short_id=n.id AND status='approved') comments, ${SPONSORED('shorts','n.id')} sponsored FROM shorts n JOIN users u ON u.id=n.user_id AND u.status='active'`,
+    n.youtube_id,n.channel_url,n.thumb_url,n.wide,coalesce(n.channel,u.name) creator,u.handle,coalesce(u.verified_creator,false) verified_creator,(SELECT count(*)::int FROM marks WHERE action='like' AND target_type='shorts' AND target_id=n.id) likes,
+    (SELECT count(*)::int FROM comments WHERE short_id=n.id AND status='approved') comments, ${SPONSORED('shorts','n.id')} sponsored FROM shorts n LEFT JOIN users u ON u.id=n.user_id`,
   events: `n.id,n.city_id,n.category,n.title,n.description,n.venue,ST_Y(n.location::geometry) lat,ST_X(n.location::geometry) lng,n.starts_at,n.ends_at,n.price,n.url,n.art,n.is_demo, ${SPONSORED('events','n.id')} sponsored FROM events n`,
   jobs: 'n.id,n.city_id,n.title,n.company,n.about_company,n.description,n.job_type,n.salary,n.area,n.contact,n.apply_url,n.closes_at,n.is_demo,n.created_at FROM jobs n',
 };
 const ORDER: Record<Kind, string> = { news: 'n.published_at DESC', businesses: 'sponsored DESC, rating DESC, reviews DESC, n.id', shorts: 'n.created_at DESC, n.id', events: 'n.starts_at', jobs: 'n.created_at DESC' };
 const TEXT: Record<Kind, string> = {
   news: "n.title::text||' '||n.summary::text||' '||n.publisher||' '||n.category", businesses: "n.name||' '||n.description::text||' '||n.category||' '||n.address||' '||n.products::text",
-  shorts: "n.title||' '||n.description||' '||n.place||' '||n.topic||' '||u.name", events: "n.title::text||' '||n.description::text||' '||n.venue||' '||n.category", jobs: "n.title||' '||n.company||' '||n.description||' '||n.area" };
+  shorts: "n.title||' '||n.description||' '||n.place||' '||n.topic||' '||coalesce(n.channel,u.name)", events: "n.title::text||' '||n.description::text||' '||n.venue||' '||n.category", jobs: "n.title||' '||n.company||' '||n.description||' '||n.area" };
 const LIVE: Partial<Record<Kind, string>> = { events: 'coalesce(n.ends_at,n.starts_at) > now()', jobs: `(n.closes_at IS NULL OR n.closes_at >= (now() AT TIME ZONE 'Asia/Kolkata')::date)` };
 export const isKind = (k: string): k is Kind => k in SELECT;
 
@@ -29,6 +29,7 @@ export async function list(kind: Kind, city: string, o: Opts = {}) {
   if (o.category && kind !== 'shorts' && kind !== 'jobs') where.push(`n.category=${$(o.category)}`);
   if (o.ids) where.push(`n.id=ANY(${$(o.ids)})`);
   if (o.top) where.push('n.top');
+  if (kind === 'shorts') where.push("(n.youtube_id IS NOT NULL OR u.status='active')");
   if (o.user && kind === 'shorts') where.push(`n.user_id=${$(o.user)}`);
   for (const t of o.terms ?? []) where.push(`(${TEXT[kind]}) ILIKE ${$('%' + t.replace(/[\\%_]/g, '\\$&') + '%')}`);
   if (o.when && (kind === 'events' || kind === 'news')) { const [a,b] = range(o.when), c = kind === 'events' ? 'n.starts_at' : 'n.published_at'; where.push(`${c} < ${$(b)} AND ${kind === 'events' ? 'coalesce(n.ends_at,n.starts_at)' : c} >= ${$(a)}`); }
